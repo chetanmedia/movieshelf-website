@@ -94,7 +94,7 @@ Great for anyone who enjoys watching film history unfold across a wall, and for 
 
 ### 8. Spine color
 
-It photographs beautifully and is almost impossible to search. Use it for a display shelf of favorites, not for the whole collection.
+It photographs beautifully and is almost impossible to search. Use it for a display shelf of favorites, not for the whole collection. Steelbooks are the obvious candidates, and our [steelbook display ideas](/blog/steelbook-display-ideas/) cover how to show them face out.
 
 ### 9. Watched vs. unwatched (or favorites first)
 

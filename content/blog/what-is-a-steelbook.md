@@ -159,7 +159,7 @@ Record the exact edition, retailer and condition while you still have the box an
 
 ## How do you store steelbooks so they don't dent or scratch?
 
-Metal is tougher than plastic in some ways and much more fragile in others. A cracked plastic case costs a dollar to replace; a dented steelbook is permanent. These habits prevent most of the damage collectors complain about:
+Metal is tougher than plastic in some ways and much more fragile in others. A cracked plastic case costs a dollar to replace; a dented steelbook is permanent. These habits prevent most of the damage collectors complain about, and our [steelbook display ideas](/blog/steelbook-display-ideas/) guide covers showing them off face out without risking the print:
 
 :::checklist Steelbook care routine
 - **Store them upright**, packed snugly on the shelf so they can't slide and clack together.

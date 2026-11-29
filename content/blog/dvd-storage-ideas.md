@@ -67,7 +67,7 @@ Count your discs by format, multiply by the per-foot figure above, then add 25% 
 
 ## What are the best DVD storage ideas for small collections?
 
-Under about 200 discs, you can treat the collection as part of the room rather than storage.
+Under about 200 discs, you can treat the collection as part of the room rather than storage. If your favorites are steelbooks, our guide to [steelbook display ideas](/blog/steelbook-display-ideas/) compares ledges, frames and cube shelves for them.
 
 :::cards
 ### 1. Media console with drawers
