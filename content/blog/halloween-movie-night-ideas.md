@@ -145,7 +145,7 @@ Theme 15 is the most fun to argue about afterward. Set it up like this:
 
 ## What Halloween movie nights can only collectors do?
 
-These are the themes streaming can't offer, because they depend on the specific discs, editions and extras you own.
+These are the themes streaming can't offer, because they depend on the specific discs, editions and extras you own. Once the season is over, the same approach powers our [theme movie night ideas](/blog/theme-movie-night-ideas/), from original-vs-remake nights to shelf roulette.
 
 :::cards
 ### 23. 4K showcase

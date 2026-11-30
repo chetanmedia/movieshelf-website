@@ -162,7 +162,7 @@ Put ten candidates in a folder, let someone pick a number, and commit to whateve
 - Best saved for a weekend
 :::
 
-If you still want a scare or two, our [Halloween movie night ideas](/blog/halloween-movie-night-ideas/) has 31 themes, and many work just as well in November.
+If you still want a scare or two, our [Halloween movie night ideas](/blog/halloween-movie-night-ideas/) has 31 themes, and many work just as well in November. For themes that work in any season, try these [30 theme movie night ideas with double-feature pairings](/blog/theme-movie-night-ideas/).
 
 ## How do you make a home movie night feel cozy?
 
