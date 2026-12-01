@@ -85,7 +85,7 @@ Vertically. Upright storage is the one point every care guide agrees on, and it'
 - Stacks topple when you pull from the middle
 :::
 
-Leave a finger's width of slack on each shelf. Cases packed in too tight twist when you pull them out, which is how most hubs and spines crack. If you have already lost a few, our guide to [DVD case replacement](/blog/dvd-case-replacement/) covers the exact sizes to buy.
+Leave a finger's width of slack on each shelf. Cases packed in too tight twist when you pull them out, which is how most hubs and spines crack. If you have already lost a few, our guide to [DVD case replacement](/blog/dvd-case-replacement/) covers the exact sizes to buy, and collectors in Australia can find local options in our guide to [replacement Blu-ray cases in Australia](/blog/replacement-blu-ray-cases-australia/).
 
 {{app-cta}}
 

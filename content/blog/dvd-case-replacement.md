@@ -158,7 +158,7 @@ You have three realistic sources, each suited to a different job.
 | Packaging suppliers | Packs of 10 to 100 standard DVD, Blu-ray or 4K cases | Listed thickness in mm and hub type |
 | Marketplaces and big-box stores | One-off replacements in a hurry | Reviews mentioning broken hubs or wrong sizes |
 
-Boutique labels are the easiest win. Vinegar Syndrome sells [clear Blu-ray and black 4K cases](https://vinegarsyndrome.com/products/blu-ray-cases-2-disc-clear-viva-elite) in 1-, 2- and 3-disc sizes, and Severin sells black Blu-ray and 4K cases in single to 4-disc sizes, each for a few dollars. Buying a small pack also covers the next crack.
+Boutique labels are the easiest win. Vinegar Syndrome sells [clear Blu-ray and black 4K cases](https://vinegarsyndrome.com/products/blu-ray-cases-2-disc-clear-viva-elite) in 1-, 2- and 3-disc sizes, and Severin sells black Blu-ray and 4K cases in single to 4-disc sizes, each for a few dollars. Buying a small pack also covers the next crack. If you collect in Australia, our guide to [replacement Blu-ray cases in Australia](/blog/replacement-blu-ray-cases-australia/) covers local sources and how to keep postage from costing more than the cases.
 
 ## How do you keep cases from cracking in the first place?
 
