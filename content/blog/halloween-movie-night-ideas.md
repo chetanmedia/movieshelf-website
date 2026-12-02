@@ -88,7 +88,7 @@ Classic horror is where many collections are deepest, thanks to studio box sets 
 
 :::cards
 ### 7. Universal Monsters
-*Dracula* (1931), *Frankenstein* (1931) and *The Wolf Man* (1941). All three run short, so a triple feature still ends early.
+*Dracula* (1931), *Frankenstein* (1931) and *The Wolf Man* (1941). All three run short, so a triple feature still ends early. If you're missing one, our guide to [Universal Monsters Blu-ray and 4K collections](/blog/universal-monsters-blu-ray-collection/) compares the box sets.
 ### 8. Hammer Horror
 *The Curse of Frankenstein* (1957) and *Horror of Dracula* (1958): Peter Cushing and Christopher Lee in color, with plenty of red.
 ### 9. Black-and-white chills

@@ -146,7 +146,7 @@ Is the upgrade worth it? The Paramount discs for the original and Part 2 both ca
 
 ## How do you build a complete Friday the 13th collection without buying twice?
 
-Most fans end up with a mixed shelf: a box set for the films that are only on Blu-ray and 4K discs for the rest. Here's an order that avoids wasted money:
+Most fans end up with a mixed shelf: a box set for the films that are only on Blu-ray and 4K discs for the rest. The classic [Universal Monsters collections](/blog/universal-monsters-blu-ray-collection/) work the same way. Here's an order that avoids wasted money:
 
 :::steps
 ### Catalog what you already own
