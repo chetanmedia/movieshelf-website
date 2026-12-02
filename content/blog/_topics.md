@@ -52,7 +52,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 37a | 2026-12-01 | replacement blu ray cases australia | — | — | where to buy blu ray cases australia, replacement dvd cases australia, blu ray case size mm (from Search Console: 82 impr at pos 30 landing on dvd-case-replacement, which converts 4 of 17 visitors) | Replacement Blu-ray and DVD Cases in Australia: Sizes and Where to Buy | Collecting | done 2026-12-01 |
 | 37 | 2026-12-01 | universal monsters blu ray collection | 210 | 20 | — | Universal Monsters on Blu-ray and 4K: Which Set to Buy | Collecting | done 2026-12-02 |
 | 41 | 2026-12-02 | steelbook protector | 590 | 18 | steelbook collection | Steelbook Protectors: Do You Need Them? | Collecting | todo |
-| 42 | 2026-12-03 | godfather 4k vs blu ray | 20 | 5 | — | The Godfather: 4K vs Blu-ray Compared | Formats | todo |
+| 51 | 2026-12-03 | tv shows dvd collection | 110 | 10 | tv show dvd collection, complete series dvd | How to Collect and Catalog TV Series on DVD and Blu-ray | Organizing | todo |
 | 43 | 2026-12-04 | christmas movie night ideas | 260 | 19 | christmas vacation 4k vs blu ray | Christmas Movie Night Ideas From Your Own Shelf | Watching | todo |
 | 44 | 2026-12-05 | dolby atmos blu ray movies | 70 | 22 | dolby atmos blu ray, best dolby atmos blu ray movies | The Best Dolby Atmos Blu-rays to Show Off Your System | Formats | todo |
 | 45 | 2026-12-06 | 4k steelbook | 1600 | 21 | steelbook movies, 4k steelbook collection | Collecting 4K Steelbooks: Editions, Prices and Pitfalls | Collecting | todo |
@@ -61,7 +61,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 48 | 2026-12-09 | blu ray slipcover | 260 | 27 | — | Blu-ray Slipcovers: Why Collectors Care and How to Protect Them | Collecting | todo |
 | 49 | 2026-12-10 | streaming 4k vs blu ray | 20 | 6 | — | 4K Streaming vs 4K Blu-ray: Bitrate, HDR and Audio Compared | Formats | todo |
 | 50 | 2026-12-11 | alien 4k vs blu ray | 20 | 5 | aliens 4k vs blu ray | Alien: 4K vs Blu-ray Compared | Formats | todo |
-| 51 | 2026-12-12 | tv shows dvd collection | 110 | 10 | tv show dvd collection, complete series dvd | How to Collect and Catalog TV Series on DVD and Blu-ray | Organizing | todo |
+| 42 | 2026-12-12 | godfather 4k vs blu ray | 20 | 5 | — | The Godfather: 4K vs Blu-ray Compared | Formats | todo |
 | 52 | 2026-12-13 | how to track dvds you lent out *(long-tail)* | — | — | — | How to Keep Track of DVDs You've Lent Out | Organizing | todo |
 | 53 | 2026-12-14 | will uk blu ray play in us | 30 | 29 | uk blu ray region | Will UK Blu-rays Play in the US? | Formats | todo |
 | 54 | 2026-12-15 | how to clean dvd player lens | 140 | 27 | how to clean dvd player that skips | How to Clean a DVD or Blu-ray Player Lens | Gear | todo |
