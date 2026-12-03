@@ -51,7 +51,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 39 | 2026-11-30 | theme movie night ideas | 320 | 25 | movie night ideas for adults | Themed Movie Nights: 30 Ideas Using Films You Already Own | Watching | done 2026-11-30 |
 | 37a | 2026-12-01 | replacement blu ray cases australia | — | — | where to buy blu ray cases australia, replacement dvd cases australia, blu ray case size mm (from Search Console: 82 impr at pos 30 landing on dvd-case-replacement, which converts 4 of 17 visitors) | Replacement Blu-ray and DVD Cases in Australia: Sizes and Where to Buy | Collecting | done 2026-12-01 |
 | 37 | 2026-12-01 | universal monsters blu ray collection | 210 | 20 | — | Universal Monsters on Blu-ray and 4K: Which Set to Buy | Collecting | done 2026-12-02 |
-| 41 | 2026-12-02 | steelbook protector | 590 | 18 | steelbook collection | Steelbook Protectors: Do You Need Them? | Collecting | todo |
+| 41 | 2026-12-02 | steelbook protector | 590 | 18 | steelbook collection | Steelbook Protectors: Do You Need Them? | Collecting | done 2026-12-03 |
 | 51 | 2026-12-03 | tv shows dvd collection | 110 | 10 | tv show dvd collection, complete series dvd | How to Collect and Catalog TV Series on DVD and Blu-ray | Organizing | todo |
 | 43 | 2026-12-04 | christmas movie night ideas | 260 | 19 | christmas vacation 4k vs blu ray | Christmas Movie Night Ideas From Your Own Shelf | Watching | todo |
 | 44 | 2026-12-05 | dolby atmos blu ray movies | 70 | 22 | dolby atmos blu ray, best dolby atmos blu ray movies | The Best Dolby Atmos Blu-rays to Show Off Your System | Formats | todo |

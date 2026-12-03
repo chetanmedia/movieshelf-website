@@ -151,6 +151,8 @@ The metal and the print are what you are paying for, and both mark easily. Five 
 - Light displays with LED strips, which run cool, rather than hot bulbs
 :::
 
+Not sure whether to use soft sleeves or hard cases? Our [steelbook protectors guide](/blog/steelbook-protectors/) compares them and covers which plastics to avoid.
+
 Damp rooms are the other risk. A basement or garage is a poor home for any disc, for the same reasons it's bad for discs, and a steelbook adds metal to the list of things humidity can harm.
 
 :::note Sealed or opened?

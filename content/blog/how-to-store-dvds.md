@@ -136,7 +136,7 @@ If you do go caseless, keep a few empty cases around. A disc you lend out, or on
 
 Most of the same rules apply, with a few format-specific habits:
 
-- **Steelbooks:** the disc is safe on its hub, but the steel dents and scuffs. Store them upright with a little slack, and use clear protector sleeves if you care about display condition. Our [steelbook guide](/blog/what-is-a-steelbook/) covers editions and care.
+- **Steelbooks:** the disc is safe on its hub, but the steel dents and scuffs. Store them upright with a little slack, and use clear protector sleeves if you care about display condition (see [soft sleeves vs hard cases for steelbooks](/blog/steelbook-protectors/)). Our [steelbook guide](/blog/what-is-a-steelbook/) covers editions and care.
 - **Box sets:** fold-out digipaks often hold discs in cardboard slots. Avoid sliding discs in and out of paper sleeves more than you need to, and store heavy sets upright on a low shelf.
 - **4K UHD:** physically, a 4K disc is as tough as any Blu-ray. Treat it the same, and keep any included Blu-ray and digital code leaflet in the same case.
 

@@ -164,7 +164,7 @@ Metal is tougher than plastic in some ways and much more fragile in others. A cr
 :::checklist Steelbook care routine
 - **Store them upright**, packed snugly on the shelf so they can't slide and clack together.
 - **Never stack them loose** in a pile. The bottom ones scuff, and corners dent when the pile tips.
-- **Use clear steelbook protectors.** Soft sleeves or hard plastic cases sized for steelbooks, with or without a J-card.
+- **Use clear steelbook protectors.** Soft sleeves or hard plastic cases sized for steelbooks, with or without a J-card. Our guide to [steelbook protectors](/blog/steelbook-protectors/) explains which kind to buy and how to get the size right.
 - **Keep the J-card and slipcover** in the protector with the case.
 - **Hold them by the edges** to avoid fingerprints on matte finishes.
 - **Keep them out of direct sun and damp rooms** to protect the print and the metal.
