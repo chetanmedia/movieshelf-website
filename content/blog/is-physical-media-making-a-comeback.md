@@ -3,7 +3,7 @@ title: "Is Physical Media Making a Comeback? What the Numbers Say"
 seoTitle: "Is Physical Media Making a Comeback? 2026 Sales Data Explained"
 description: "Is physical media making a comeback? US disc sales are still falling, but 4K Blu-ray grew 12% in 2025 and kept climbing in 2026. Here's what the data shows."
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-04
 author: Chetan Nagaraja
 category: Collecting
 tags: [physical media comeback, is physical media dying, 4K Blu-ray sales, DVD sales, Blu-ray sales, collecting]
@@ -43,6 +43,7 @@ Plenty of articles say "physical media is back" and stop there. This one shows t
 - **Premium discs are growing.** 4K UHD rose 12% in 2025, and total Blu-ray spending grew 5.5% in Q2 2026.
 - **Streaming still dominates**, at more than 90% of US home entertainment spending.
 - **It's a collector comeback**, driven by 4K, steelbooks and boutique labels, plus used discs the sales data doesn't count.
+- **Collecting again?** Catalog what you own before the next sale so you never buy the same film twice. Movieshelf scans the barcode and saves the exact edition, free for up to 25 titles.
 
 </div>
 
@@ -144,7 +145,7 @@ Steelbooks and boutique limited editions often go out of print quickly. If a rel
 ### Check the used market
 Thrift stores and secondhand shops are full of Blu-rays people sold off when they switched to streaming. It's the cheapest way to build a collection.
 ### Keep track of what you own
-The more editions you buy, the easier it is to buy the same film twice. A catalog you can check on your phone in a store solves that.
+The more editions you buy, the easier it is to buy the same film twice. A catalog you can check on your phone in a store solves that. Our comparison of the [best movie collection apps](/blog/movie-collection-app/) covers the options, and the guide to [cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) shows how to set one up in an evening.
 :::
 
 {{phone:scan|Scan as you shop|Movieshelf scans DVD, Blu-ray and 4K UHD barcodes, up to 10 at a time, so you can check what you own and record the exact edition before you buy.}}
