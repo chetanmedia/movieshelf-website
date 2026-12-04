@@ -131,7 +131,7 @@ Add a small "to watch" shelf at eye level so blind buys don't vanish into the ma
 The best shelving system is the one that tells you where a new disc goes without thinking.
 :::
 
-For most collections, the hybrid that holds up looks like this: **4K, then Blu-ray, then DVD, each alphabetical, with box sets and TV on the bottom shelf and one or two special sections** (a label run, a franchise, a horror block) on top.
+For most collections, the hybrid that holds up looks like this: **4K, then Blu-ray, then DVD, each alphabetical, with box sets and TV on the bottom shelf and one or two special sections** (a label run, a franchise, a horror block) on top. If TV makes up a big part of your shelves, our [TV show DVD collection guide](/blog/tv-shows-dvd-collection/) shows how to shelve and catalog every season.
 
 :::shelf Format first, then A to Z. A franchise stays together inside the run.
 - Arrival | uhd

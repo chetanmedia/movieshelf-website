@@ -129,7 +129,7 @@ TV sets follow the same logic, with one wrinkle: how you bought them.
 - Track missing seasons on a wishlist, not as empty entries
 :::
 
-Either way, keep the seasons in order on the shelf and in the catalog. A note like "Season 3, disc 2 missing" is far more useful than discovering it halfway through a rewatch.
+Either way, keep the seasons in order on the shelf and in the catalog. A note like "Season 3, disc 2 missing" is far more useful than discovering it halfway through a rewatch. For choosing between season sets and complete series boxes in the first place, see our guide to [building and cataloging a TV show DVD collection](/blog/tv-shows-dvd-collection/).
 
 ## What about bonus discs, combo packs and digital codes?
 

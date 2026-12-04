@@ -130,7 +130,7 @@ The simplest fix is to decide in advance. Keep an **upgrade list** with the exac
 
 ## How do you handle box sets without double-buying?
 
-Box sets cause more accidental duplicates than anything else, because the films inside are invisible from the outside. The [Alien Anthology](https://en.wikipedia.org/wiki/Alien_(franchise)) Blu-ray set, for example, includes all four original films, so buying *Aliens* on its own later gets you a second copy.
+Box sets cause more accidental duplicates than anything else, because the films inside are invisible from the outside. The [Alien Anthology](https://en.wikipedia.org/wiki/Alien_(franchise)) Blu-ray set, for example, includes all four original films, so buying *Aliens* on its own later gets you a second copy. TV works the same way: a complete series box duplicates every season you already own, which is why our [TV show DVD collection guide](/blog/tv-shows-dvd-collection/) tracks seasons release by release.
 
 The fix is in how you record the set:
 
