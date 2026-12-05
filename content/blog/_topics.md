@@ -53,7 +53,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 37 | 2026-12-01 | universal monsters blu ray collection | 210 | 20 | — | Universal Monsters on Blu-ray and 4K: Which Set to Buy | Collecting | done 2026-12-02 |
 | 41 | 2026-12-02 | steelbook protector | 590 | 18 | steelbook collection | Steelbook Protectors: Do You Need Them? | Collecting | done 2026-12-03 |
 | 51 | 2026-12-03 | tv shows dvd collection | 110 | 10 | tv show dvd collection, complete series dvd | How to Collect and Catalog TV Series on DVD and Blu-ray | Organizing | done 2026-12-04 |
-| 43 | 2026-12-04 | christmas movie night ideas | 260 | 19 | christmas vacation 4k vs blu ray | Christmas Movie Night Ideas From Your Own Shelf | Watching | todo |
+| 43 | 2026-12-04 | christmas movie night ideas | 260 | 19 | christmas vacation 4k vs blu ray | Christmas Movie Night Ideas From Your Own Shelf | Watching | done 2026-12-05 |
 | 44 | 2026-12-05 | dolby atmos blu ray movies | 70 | 22 | dolby atmos blu ray, best dolby atmos blu ray movies | The Best Dolby Atmos Blu-rays to Show Off Your System | Formats | todo |
 | 52 | 2026-12-06 | how to track dvds you lent out *(long-tail)* | — | — | — | How to Keep Track of DVDs You've Lent Out | Organizing | todo |
 | 46 | 2026-12-07 | blu ray vs dvd player | 260 | 34 | — | Can a Blu-ray Player Play DVDs? Compatibility Explained | Gear | todo |

@@ -178,7 +178,7 @@ These themes are built around how a film is made, not what it's about. They work
 
 ## What theme movie nights can only collectors do?
 
-Owning discs opens up themes streaming can't offer: different cuts, different formats, labels, extras and the physical shelf itself. If you want seasonal ideas instead, our [fall movie night ideas](/blog/fall-movie-night-ideas/) and [Halloween movie night themes](/blog/halloween-movie-night-ideas/) cover those.
+Owning discs opens up themes streaming can't offer: different cuts, different formats, labels, extras and the physical shelf itself. If you want seasonal ideas instead, our [fall movie night ideas](/blog/fall-movie-night-ideas/), [Halloween movie night themes](/blog/halloween-movie-night-ideas/) and [Christmas movie night ideas](/blog/christmas-movie-night-ideas/) cover those.
 
 :::cards
 ### 26. Cut vs cut
