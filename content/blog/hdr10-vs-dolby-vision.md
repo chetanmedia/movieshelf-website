@@ -155,7 +155,7 @@ Check the back of the case for the Dolby Vision or HDR10+ logo, usually in the t
 
 ## How do you keep track of which discs have Dolby Vision?
 
-Once you own more than a few dozen 4K discs, it gets hard to remember which ones are Dolby Vision, which are HDR10+ and which are HDR10 only. That's worth knowing when you upgrade your TV or player, or when you want a demo disc for a friend's new OLED.
+Once you own more than a few dozen 4K discs, it gets hard to remember which ones are Dolby Vision, which are HDR10+ and which are HDR10 only. That's worth knowing when you upgrade your TV or player, or when you want a demo disc for a friend's new OLED. The same goes for sound: our pick of the [best Dolby Atmos Blu-ray movies](/blog/dolby-atmos-blu-ray-movies/) lists which edition of each demo disc has the Atmos track.
 
 The easiest fix is to record the HDR format alongside the format and edition in your catalog. In Movieshelf, every entry already stores whether it's a DVD, Blu-ray or 4K UHD, and you can add a custom field such as "HDR: Dolby Vision" to any title.
 

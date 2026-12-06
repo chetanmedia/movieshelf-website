@@ -84,7 +84,7 @@ Four times the pixels shows up as texture: fabric, skin, film grain and distant 
 Bigger discs and higher bitrates leave more room for film grain and fast motion, so you get fewer compression artifacts in dark or busy scenes.
 :::
 
-Audio is the one area that often *doesn't* change. Regular Blu-rays can carry lossless Dolby TrueHD, Dolby Atmos and DTS:X too, and many 4K releases reuse the same soundtrack. Occasionally a film gets a new Atmos mix only on the 4K edition, so check the audio specs on the back of the case.
+Audio is the one area that often *doesn't* change. Regular Blu-rays can carry lossless Dolby TrueHD, Dolby Atmos and DTS:X too, and many 4K releases reuse the same soundtrack. Occasionally a film gets a new Atmos mix only on the 4K edition, so check the audio specs on the back of the case. Our guide to the [best Dolby Atmos Blu-ray movies](/blog/dolby-atmos-blu-ray-movies/) notes which editions carry Atmos for twelve popular demo discs.
 
 :::pullquote
 Resolution sells the 4K disc, but HDR is what makes people stop and stare.

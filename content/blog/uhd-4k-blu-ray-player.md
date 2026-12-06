@@ -140,7 +140,7 @@ Then match your setup to a player:
 ### Check what HDR your TV supports
 Look up the model number. If it lists Dolby Vision, a player with Dolby Vision is worth it. If it's a Samsung, prioritize HDR10+ and save money.
 ### Check your sound system
-An Atmos receiver or soundbar works with any UHD player. If your receiver can't pass 4K HDR video, pick a player with a separate audio-only HDMI output, like the DP-UB820.
+An Atmos receiver or soundbar works with any UHD player. If your receiver can't pass 4K HDR video, pick a player with a separate audio-only HDMI output, like the DP-UB820. Once it's hooked up, our list of the [best Dolby Atmos Blu-ray movies](/blog/dolby-atmos-blu-ray-movies/) gives you a demo scene to check that Atmos is really coming through.
 ### Decide whether you buy imports
 4K discs play anywhere, but a UK Blu-ray or a Region 2 DVD won't play on a standard US player. Heavy import buyers should look at [region-free Blu-ray players](/blog/best-region-free-blu-ray-player/).
 ### Count your other disc formats
