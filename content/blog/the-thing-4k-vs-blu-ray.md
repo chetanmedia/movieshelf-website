@@ -1,9 +1,9 @@
 ---
 title: "The Thing 4K vs Blu-ray: Which Edition Should You Own?"
-seoTitle: "The Thing 4K vs Blu-ray Compared: Which Edition to Buy"
-description: "The Thing 4K vs Blu-ray: how Universal's 2021 4K UHD compares with the 2008, Scream Factory and Arrow Blu-rays on picture, sound and extras, and which to keep."
+seoTitle: "The Thing 4K Blu-ray: Is the 2021 UHD Worth It Over Blu-ray?"
+description: "The Thing 4K Blu-ray: Universal's 2021 UHD has native 4K, HDR10 and DTS:X but thin extras. How it compares with every Blu-ray, and which discs to keep."
 date: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 author: Chetan Nagaraja
 category: Formats
 tags: [the thing 4k vs blu ray, the thing 4k, john carpenter, scream factory, arrow video, 4K UHD, horror blu-ray]

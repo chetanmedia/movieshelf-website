@@ -1,7 +1,7 @@
 ---
 title: "Steelbook Display Ideas: Shelves, Frames and Cases"
 seoTitle: "Steelbook Display Ideas: How to Display Steelbooks (2026)"
-description: "Steelbook display ideas that show off the art without wrecking the metal: face-out ledges, wall frames, cube shelves, stands, lighting and the mistakes to avoid."
+description: "Steelbook display ideas that show off the art without wrecking the metal: face-out ledges, wall frames, cube shelves, stands, lighting and mistakes to avoid."
 date: 2026-11-29
 updated: 2026-11-29
 author: Chetan Nagaraja

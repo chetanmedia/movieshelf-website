@@ -58,8 +58,8 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 52 | 2026-12-06 | how to keep track of dvds you lend out *(long-tail; SERP is old forum threads, so phrased the way people search)* | — | — | track dvds you lent out, keep track of borrowed dvds | How to Keep Track of DVDs You Lend Out (and Get Them Back) | Organizing | done 2026-12-07 |
 | 46 | 2026-12-07 | blu ray vs dvd player | 260 | 34 | — | Can a Blu-ray Player Play DVDs? Compatibility Explained | Gear | todo |
 | 47 | 2026-12-08 | gifts for movie collectors *(long-tail)* | — | — | — | Gift Guide for Movie Collectors (That They Don't Already Own) | Guides | todo |
-| 48 | 2026-12-09 | blu ray slipcover | 260 | 27 | — | Blu-ray Slipcovers: Why Collectors Care and How to Protect Them | Collecting | todo |
-| 49 | 2026-12-10 | streaming 4k vs blu ray | 20 | 6 | — | 4K Streaming vs 4K Blu-ray: Bitrate, HDR and Audio Compared | Formats | todo |
+| 63 | 2026-12-09 | custom fields movie collection *(long-tail)* | — | — | — | Custom Fields for Movie Collectors: What to Track | Organizing | todo |
+| 62 | 2026-12-10 | are dvds worth anything | 1000 | 28 | — | Are DVDs Worth Anything? How to Value Your Collection | Collecting | todo |
 | 50 | 2026-12-11 | alien 4k vs blu ray | 20 | 5 | aliens 4k vs blu ray | Alien: 4K vs Blu-ray Compared | Formats | todo |
 | 42 | 2026-12-12 | godfather 4k vs blu ray | 20 | 5 | — | The Godfather: 4K vs Blu-ray Compared | Formats | todo |
 | 45 | 2026-12-13 | 4k steelbook | 1600 | 21 | steelbook movies, 4k steelbook collection | Collecting 4K Steelbooks: Editions, Prices and Pitfalls | Collecting | todo |
@@ -72,8 +72,8 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 59 | 2026-12-20 | james bond blu ray collection | 590 | 30 | — | Collecting James Bond on Blu-ray and 4K | Collecting | todo |
 | 60 | 2026-12-21 | where to sell blu rays | 110 | 22 | sell blu rays | Where to Sell Blu-rays and 4K Discs | Collecting | todo |
 | 61 | 2026-12-22 | ps5 blu ray region free | 30 | 26 | — | Is the PS5 Region-Free for Blu-ray and DVD? | Gear | todo |
-| 62 | 2026-12-23 | are dvds worth anything | 1000 | 28 | — | Are DVDs Worth Anything? How to Value Your Collection | Collecting | todo |
-| 63 | 2026-12-24 | custom fields movie collection *(long-tail)* | — | — | — | Custom Fields for Movie Collectors: What to Track | Organizing | todo |
+| 49 | 2026-12-23 | streaming 4k vs blu ray | 20 | 6 | — | 4K Streaming vs 4K Blu-ray: Bitrate, HDR and Audio Compared | Formats | todo |
+| 48 | 2026-12-24 | blu ray slipcover | 260 | 27 | — | Blu-ray Slipcovers: Why Collectors Care and How to Protect Them | Collecting | todo |
 | 64 | 2026-12-25 | kill bill 4k vs blu ray | 10 | 5 | — | Kill Bill: 4K vs Blu-ray Compared | Formats | todo |
 | 65 | 2026-12-26 | what stores still sell dvds | 90 | 29 | does best buy still sell dvds, does walmart still sell dvds, does target still sell dvds | Where to Buy DVDs and Blu-rays in 2026 | Collecting | todo |
 | 66 | 2026-12-27 | how much to sell dvds for at yard sale | 70 | 25 | — | How to Price DVDs and Blu-rays at a Yard Sale | Collecting | todo |
