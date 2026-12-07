@@ -145,7 +145,7 @@ Treat each box as a unit with one shelf: *Hall closet · Box 4*. Keep the box co
 Address binders down to the page: *Binder 2 · Page 18*. This is the one case where the finest level is worth recording, because binders don't get new pages inserted in the middle as often as shelves get new discs.
 
 ### Discs you've lent out
-Change the location to the borrower's name, like *Lent to Sam*. It's the same field, so searching for the film tells you it's out of the house and who has it.
+Change the location to the borrower's name, like *Lent to Sam*. It's the same field, so searching for the film tells you it's out of the house and who has it. Our guide to [keeping track of DVDs you lend out](/blog/keep-track-of-dvds-you-lend/) covers the rest of a loan, from placeholder cards to getting the disc back.
 
 ### The new-arrival pile
 Give it a real location, *To shelve*, and let new discs sit there in your catalog until they find a home. Collectors on the DVD Talk forums describe exactly this pile of unshelved discs; recording it means it never becomes a black hole.

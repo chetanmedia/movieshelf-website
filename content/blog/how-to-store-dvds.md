@@ -130,7 +130,7 @@ A box or binder of sleeves follows the same rules as a shelf of cases: upright, 
 In one r/dvdcollection thread, a collector who moved about 800 DVDs into plastic sleeves found them blotchy a year later and had to clean them one by one, while the Blu-rays in the same sleeves were fine. Put a handful of discs into any new sleeve for a few months before committing hundreds.
 :::
 
-If you do go caseless, keep a few empty cases around. A disc you lend out, or one you decide to sell, travels much better in a proper case.
+If you do go caseless, keep a few empty cases around. A disc you lend out, or one you decide to sell, travels much better in a proper case, and a simple system for [keeping track of DVDs you lend out](/blog/keep-track-of-dvds-you-lend/) makes sure it comes home again.
 
 ## How do you store steelbooks, box sets and 4K discs?
 

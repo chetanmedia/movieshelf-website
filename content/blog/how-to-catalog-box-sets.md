@@ -136,7 +136,7 @@ Either way, keep the seasons in order on the shelf and in the catalog. A note li
 These are the extras that quietly break a catalog if you ignore them.
 
 - **Bonus discs:** don't create a separate entry. Add them to the set's disc count and note what's on them.
-- **4K combo packs:** a 4K set that also includes Blu-rays doubles the disc count. Record that the 1080p discs are there, since they're often what you lend out.
+- **4K combo packs:** a 4K set that also includes Blu-rays doubles the disc count. Record that the 1080p discs are there, since they're often what you lend out (here's how to [keep track of discs you lend](/blog/keep-track-of-dvds-you-lend/)).
 - **Digital codes:** note whether the code was redeemed. Unused codes inside old sets are easy to forget.
 - **Booklets, art cards and posters:** list them in the packaging details. Collectors check for these when buying used sets, so they matter if you ever sell.
 

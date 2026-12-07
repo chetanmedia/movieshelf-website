@@ -55,7 +55,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 51 | 2026-12-03 | tv shows dvd collection | 110 | 10 | tv show dvd collection, complete series dvd | How to Collect and Catalog TV Series on DVD and Blu-ray | Organizing | done 2026-12-04 |
 | 43 | 2026-12-04 | christmas movie night ideas | 260 | 19 | christmas vacation 4k vs blu ray | Christmas Movie Night Ideas From Your Own Shelf | Watching | done 2026-12-05 |
 | 44 | 2026-12-05 | dolby atmos blu ray movies | 70 | 22 | dolby atmos blu ray, best dolby atmos blu ray movies | The Best Dolby Atmos Blu-rays to Show Off Your System | Formats | done 2026-12-06 |
-| 52 | 2026-12-06 | how to track dvds you lent out *(long-tail)* | — | — | — | How to Keep Track of DVDs You've Lent Out | Organizing | todo |
+| 52 | 2026-12-06 | how to keep track of dvds you lend out *(long-tail; SERP is old forum threads, so phrased the way people search)* | — | — | track dvds you lent out, keep track of borrowed dvds | How to Keep Track of DVDs You Lend Out (and Get Them Back) | Organizing | done 2026-12-07 |
 | 46 | 2026-12-07 | blu ray vs dvd player | 260 | 34 | — | Can a Blu-ray Player Play DVDs? Compatibility Explained | Gear | todo |
 | 47 | 2026-12-08 | gifts for movie collectors *(long-tail)* | — | — | — | Gift Guide for Movie Collectors (That They Don't Already Own) | Guides | todo |
 | 48 | 2026-12-09 | blu ray slipcover | 260 | 27 | — | Blu-ray Slipcovers: Why Collectors Care and How to Protect Them | Collecting | todo |
