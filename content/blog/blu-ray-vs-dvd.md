@@ -153,7 +153,7 @@ If you buy the Blu-ray, don't get rid of the DVD the same day. Compare a scene y
 
 ## Can a Blu-ray player play DVDs, and vice versa?
 
-Almost every Blu-ray player, 4K UHD player and Blu-ray-equipped game console plays DVDs and upscales them, so you don't need two machines. It doesn't work the other way: a DVD player can't read a Blu-ray at all, because its red laser can't resolve Blu-ray's much smaller data.
+Almost every Blu-ray player, 4K UHD player and Blu-ray-equipped game console plays DVDs and upscales them, so you don't need two machines. It doesn't work the other way: a DVD player can't read a Blu-ray at all, because its red laser can't resolve Blu-ray's much smaller data. Our guide to [whether a Blu-ray player can play DVDs](/blog/can-blu-ray-player-play-dvds/) covers the exceptions, from audio CDs on a PS5 to unfinalized burned discs.
 
 Region codes are the catch. DVDs use regions 1 to 6 and Blu-rays use A, B and C, and a player only plays its own region unless it's region-free. If you collect imports, see our explainers on [DVD region codes](/blog/dvd-region-codes/) and [which Blu-ray region the US uses](/blog/what-blu-ray-region-is-the-us/).
 

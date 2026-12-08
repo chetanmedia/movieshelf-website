@@ -56,7 +56,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 43 | 2026-12-04 | christmas movie night ideas | 260 | 19 | christmas vacation 4k vs blu ray | Christmas Movie Night Ideas From Your Own Shelf | Watching | done 2026-12-05 |
 | 44 | 2026-12-05 | dolby atmos blu ray movies | 70 | 22 | dolby atmos blu ray, best dolby atmos blu ray movies | The Best Dolby Atmos Blu-rays to Show Off Your System | Formats | done 2026-12-06 |
 | 52 | 2026-12-06 | how to keep track of dvds you lend out *(long-tail; SERP is old forum threads, so phrased the way people search)* | — | — | track dvds you lent out, keep track of borrowed dvds | How to Keep Track of DVDs You Lend Out (and Get Them Back) | Organizing | done 2026-12-07 |
-| 46 | 2026-12-07 | blu ray vs dvd player | 260 | 34 | — | Can a Blu-ray Player Play DVDs? Compatibility Explained | Gear | todo |
+| 46 | 2026-12-07 | can a blu ray player play dvds *(re-targeted 2026-12-08 from "blu ray vs dvd player": same intent, question form matches the SERP)* | — | — | blu ray vs dvd player, can 4k blu ray player play dvds, can ps5 play dvds | Can a Blu-ray Player Play DVDs? Compatibility Explained | Gear | done 2026-12-08 |
 | 47 | 2026-12-08 | gifts for movie collectors *(long-tail)* | — | — | — | Gift Guide for Movie Collectors (That They Don't Already Own) | Guides | todo |
 | 63 | 2026-12-09 | custom fields movie collection *(long-tail)* | — | — | — | Custom Fields for Movie Collectors: What to Track | Organizing | todo |
 | 62 | 2026-12-10 | are dvds worth anything | 1000 | 28 | — | Are DVDs Worth Anything? How to Value Your Collection | Collecting | todo |

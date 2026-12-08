@@ -126,7 +126,7 @@ A region-free player removes the region check, but it still has to send a pictur
 Japanese DVDs are Region 2 but **NTSC**. A region-free player connected to a US TV will play them without any PAL conversion.
 :::
 
-Blu-ray players handle this better than old DVD players. Blu-ray players are backwards compatible with both PAL and NTSC DVDs, though for DVD playback they're still locked to the DVD region of the country they were sold in.
+Blu-ray players handle this better than old DVD players. Blu-ray players are backwards compatible with both PAL and NTSC DVDs, though for DVD playback they're still locked to the DVD region of the country they were sold in. Our [Blu-ray player DVD compatibility guide](/blog/can-blu-ray-player-play-dvds/) lists the other discs that can trip up a new player.
 
 ## How do DVD regions compare to Blu-ray and 4K regions?
 

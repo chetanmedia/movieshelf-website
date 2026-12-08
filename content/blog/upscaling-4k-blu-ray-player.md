@@ -139,7 +139,7 @@ If someone is gaming, nobody is watching a disc. A second box ends that argument
 Most collections are mostly DVD and Blu-ray, so the player's upscaling is the feature you use most, not its 4K drive.
 :::
 
-Not sure what your collection is actually made of? Count it before you shop. If 80% of your discs are DVDs, a player with excellent upscaling will change more movie nights than one with the most HDR logos.
+Not sure what your collection is actually made of? Count it before you shop. If 80% of your discs are DVDs, a player with excellent upscaling will change more movie nights than one with the most HDR logos. If the new player is replacing an old DVD player, check [which discs a Blu-ray player won't play](/blog/can-blu-ray-player-play-dvds/) first, since region-locked imports and audio CDs are the usual surprises.
 
 {{phone:collection|Know your format split|Movieshelf tracks the format of every disc you own, so filtering your collection by DVD, Blu-ray or 4K UHD shows exactly how much of your shelf depends on upscaling.}}
 
