@@ -1,0 +1,75 @@
+/* Shelf label and divider maker */
+.sl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 22px; align-items: start }
+.sl-in, .sl-out { min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 26px; padding: clamp(20px, 2.6vw, 32px) }
+.sl-out { position: sticky; top: 92px; background: radial-gradient(110% 60% at 100% 0%, rgba(107, 138, 255, .12), transparent 60%), var(--card) }
+.sl button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; font-family: var(--body) }
+.sl-h { font-family: var(--display); font-size: 19px; letter-spacing: -.01em; margin: 22px 0 12px }
+.sl-h:first-child { margin-top: 0 }
+.sl-h small { font-family: var(--body); font-size: 12.5px; color: var(--dim); font-weight: 500; letter-spacing: 0; margin-left: 6px }
+.sl-h code { font-family: var(--mono); color: var(--accent2) }
+.sl-types { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px }
+.sl-types button { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 11px 12px; border-radius: 16px; border: 1px solid var(--line); background: var(--bg2); color: var(--fg); cursor: pointer; text-align: left }
+.sl-types b { font-family: var(--display); font-size: 15.5px }
+.sl-types small { color: var(--dim); font-size: 12px }
+.sl-types button[aria-pressed="true"] { border-color: var(--accent); background: rgba(107, 138, 255, .12) }
+.sl-text { width: 100%; box-sizing: border-box; background: var(--bg2); color: var(--fg); border: 1px solid var(--line2); border-radius: 14px; padding: 12px 14px; font: 15px/1.5 var(--mono); resize: vertical }
+.sl-text:focus { outline: 2px solid var(--accent); outline-offset: 1px }
+.sl-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; font-size: 13px; color: var(--dim) }
+.sl-presets button { border: 1px solid var(--line2); background: none; color: var(--text); border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer }
+.sl-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 10px 0; font-size: 14.5px; color: var(--mute) }
+.sl-seg { display: inline-flex; flex-wrap: wrap; padding: 3px; border-radius: 999px; background: var(--bg2); border: 1px solid var(--line) }
+.sl-seg button { border: 0; background: none; color: var(--mute); padding: 7px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer }
+.sl-seg button[aria-pressed="true"] { background: var(--fg); color: #0b0c10 }
+.sl-sw { display: flex; gap: 7px }
+.sl-sw button { width: 26px; height: 26px; border-radius: 50%; border: 2px solid transparent; background: var(--c); cursor: pointer; padding: 0 }
+.sl-sw button[aria-pressed="true"] { border-color: var(--fg); box-shadow: 0 0 0 2px var(--bg) inset }
+.sl-check { display: flex; align-items: center; gap: 8px; font-size: 14.5px; color: var(--mute); margin-top: 6px }
+.sl-prev { margin: 14px 0 0; display: flex; flex-direction: column; gap: 12px; align-items: center; max-height: 640px; overflow: auto; padding: 4px }
+.sl-scale { flex: none; overflow: hidden }
+.sl-scale > .sl-sheet { transform-origin: 0 0; box-shadow: 0 10px 40px -12px rgba(0, 0, 0, .7) }
+.sl-act { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px }
+.sl-note { color: var(--dim); font-size: 13px; margin: 12px 0 0 }
+.sl-app { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line) }
+.sl-app p { margin: 0 0 12px; font-size: 14.5px; color: var(--text) }
+.sl-app b { color: var(--fg) }
+.sl-store { border: 1px solid var(--line2); color: var(--fg) }
+@media (max-width: 900px) { .sl { grid-template-columns: 1fr } .sl-out { position: static } }
+
+/* the printable sheet: real millimetres */
+.sl-sheet { position: relative; background: #fff; color: #111; box-sizing: border-box; overflow: hidden }
+.sl-lab { position: absolute; box-sizing: border-box; outline: .25mm dashed #b8bcc8; display: flex; flex-direction: column; justify-content: center; overflow: hidden; color: #15171d }
+.sl-lab .m { font-weight: 800; line-height: 1.05; letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.sl-lab .s { font-weight: 600; opacity: .72; line-height: 1.15; margin-top: .6mm; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.sl-f-display .m { font-family: 'Bricolage Grotesque', 'Arial Narrow', Arial, sans-serif }
+.sl-f-serif .m { font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: 0 }
+.sl-f-mono .m { font-family: 'JetBrains Mono', Menlo, monospace; font-weight: 700; letter-spacing: 0 }
+.sl-lab .s { font-family: Figtree, Arial, sans-serif }
+.sl-up .m, .sl-up .s { text-transform: uppercase; letter-spacing: .04em }
+/* strips */
+.sl-strip { padding: 0 4mm 0 7mm }
+.sl-strip.band::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3.5mm; background: var(--lc) }
+.sl-strip.solid { background: var(--lc); color: #fff }
+.sl-strip.line { border: .6mm solid var(--lc); padding-left: 4mm }
+/* dividers: tab on top, body below */
+.sl-div { outline: 0; justify-content: flex-start }
+.sl-div .tab { position: absolute; top: 0; height: var(--tab); width: 46%; border: .25mm dashed #b8bcc8; border-bottom: 0; border-radius: 3mm 3mm 0 0; display: flex; align-items: center; justify-content: center; padding: 0 2mm; box-sizing: border-box }
+.sl-div .tab .m { font-size: 5.2mm }
+.sl-div .body { position: absolute; left: 0; right: 0; bottom: 0; top: var(--tab); border: .25mm dashed #b8bcc8; padding: 8mm 7mm; box-sizing: border-box }
+.sl-div .body .m { font-size: 13mm; white-space: normal }
+.sl-div .body .s { font-size: 5mm; margin-top: 3mm; white-space: normal }
+.sl-div.band .tab, .sl-div.solid .tab { background: var(--lc); color: #fff }
+.sl-div.band .body { border-top: 2.5mm solid var(--lc) }
+.sl-div.solid .body { background: var(--lc); color: #fff }
+.sl-div.line .tab, .sl-div.line .body { border: .8mm solid var(--lc) }
+.sl-div.line .tab { border-bottom: 0 }
+.sl-div .body .foot { position: absolute; left: 7mm; bottom: 6mm; font: 600 3mm Figtree, Arial, sans-serif; opacity: .55 }
+
+/* printing: only the sheets */
+@media print {
+  html.sl-printing body > *:not(#sl-print-root) { display: none !important }
+  html.sl-printing, html.sl-printing body { background: #fff !important; margin: 0 !important; padding: 0 !important }
+  #sl-print-root .sl-sheet { page-break-after: always; break-after: page; box-shadow: none !important; transform: none !important }
+  #sl-print-root .sl-sheet:last-child { page-break-after: auto; break-after: auto }
+  #sl-print-root * { -webkit-print-color-adjust: exact; print-color-adjust: exact }
+}
+@media screen { #sl-print-root { display: none } }

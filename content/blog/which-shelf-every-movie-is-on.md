@@ -3,7 +3,7 @@ title: "How to Know Exactly Which Shelf Every Movie Is On"
 seoTitle: "Track Which Shelf Every Movie Is On: A Simple Address System"
 description: "Track which shelf every movie is on with a three-part shelf address, labels that never need renumbering and a catalog that updates in seconds when discs move."
 date: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-09
 author: Chetan Nagaraja
 category: Organizing
 tags: [shelf location, organize dvd collection, find a movie, labeling shelves, catalog movie collection]
@@ -119,7 +119,7 @@ You don't need to reorganize anything. The address layer goes on top of the shel
 ### Sketch the layout
 Walk each room and list every bookcase, tower, cabinet and box. Give each one a letter or number, left to right as you face it.
 ### Label the shelf edges
-Put a small label on the front edge of every shelf: *A1*, *A2*, *B1* and so on. Removable label-maker tape or small round stickers work and won't damage wood.
+Put a small label on the front edge of every shelf: *A1*, *A2*, *B1* and so on. Removable label-maker tape or small round stickers work and won't damage wood. To print a matching set at home, use the free [shelf label maker](/tools/shelf-labels/): type your codes, pick 5 × 1 in or 3 × ¾ in strips, and print.
 ### Number your boxes and binders
 Write the code on two sides of every box, so it's readable however it's stacked. Number binder pages if you store discs in sleeves.
 ### Record the address as you catalog

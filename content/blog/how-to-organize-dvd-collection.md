@@ -3,7 +3,7 @@ title: "How to Organize a DVD Collection: 9 Systems Compared"
 seoTitle: "How to Organize a DVD Collection: 9 Shelving Systems Compared"
 description: "How to organize a DVD collection that stays tidy: 9 shelving systems compared, the hybrid most collectors settle on, and a one-weekend plan to sort it."
 date: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-09
 author: Chetan Nagaraja
 category: Organizing
 tags: [organize dvd collection, dvd organization ideas, dvd organization, shelving, blu-ray, 4K UHD]
@@ -194,7 +194,7 @@ Labels in spine order, franchises, TV series, the "to watch" pile. Set them asid
 ### Sort each pile into rough letter groups
 A–E, F–L, M–R, S–Z on the floor or a table, then fine-sort each group. It's much faster than sorting one long row.
 ### Shelve with slack and label the shelves
-Leave space at the end of each shelf and stick small letters or numbers on the shelf edges, like *A, B, C*.
+Leave space at the end of each shelf and stick small letters or numbers on the shelf edges, like *A, B, C*. The free [shelf label maker](/tools/shelf-labels/) prints matching shelf-edge strips and DVD or Blu-ray dividers for each section.
 ### Record where everything lives
 As each shelf fills, note its location in your catalog: *Living room · Shelf B*. This is what keeps the system useful later, and our guide to [tracking which shelf every movie is on](/blog/which-shelf-every-movie-is-on/) shows how to label shelves, boxes and binders so those addresses never go stale.
 :::

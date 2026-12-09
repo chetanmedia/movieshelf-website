@@ -3,7 +3,7 @@ title: "DVD Storage Ideas: 20 Ways to Fit Any Size of Collection"
 seoTitle: "20 DVD Storage Ideas for Small Spaces, Big Shelves and DIY"
 description: "20 DVD storage ideas sorted by collection size, with real capacities for Billy and Kallax, hidden and small-space options, DIY builds and Blu-ray tips."
 date: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-09
 author: Chetan Nagaraja
 category: Organizing
 tags: [dvd storage ideas, hidden dvd storage ideas, diy dvd storage ideas, blu ray storage ideas, dvd storage ideas for small spaces, kallax dvd storage]
@@ -180,7 +180,7 @@ This is the step every roundup skips. Double-rowed cubes, closed drawers, binder
 
 :::steps
 ### Label every storage spot
-Give each unit, shelf, box or drawer a short code, such as *Living room · Cube C2* or *Closet · Box 3*. Small labels on shelf edges are enough.
+Give each unit, shelf, box or drawer a short code, such as *Living room · Cube C2* or *Closet · Box 3*. Small labels on shelf edges are enough, and the free [shelf label maker](/tools/shelf-labels/) prints a matching set on Letter or A4.
 ### Put front rows and back rows to work
 In double-row storage, keep favorites in front and the archive behind. Record which row each disc is in.
 ### Record the location in your catalog
