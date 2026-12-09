@@ -61,7 +61,7 @@ Family film first while the youngest viewers are up, the crowd-pleaser second, t
 Stack the cases in viewing order, check for smudges, and confirm a new 4K disc plays on the player you're using tonight.
 :::
 
-If your collection isn't cataloged yet, December is the month it pays off: searching "Christmas" beats squinting at spines by tree light. Our guide to [cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) shows how to do it shelf by shelf.
+If your collection isn't cataloged yet, December is the month it pays off: searching "Christmas" beats squinting at spines by tree light. Our guide to [cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) shows how to do it shelf by shelf. A catalog also makes you easier to shop for, since anyone following our [gift guide for movie collectors](/blog/gifts-for-movie-collectors/) can check what you own before they buy.
 
 {{app-cta}}
 

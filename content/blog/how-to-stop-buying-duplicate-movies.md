@@ -65,7 +65,7 @@ Half-price events, $5 bins and Black Friday all reward grabbing first and checki
 Pre-orders, gifts and online orders that arrive weeks later never get "logged" in your memory.
 :::
 
-The common thread is that the information existed somewhere, but not in front of you at the moment you paid.
+The common thread is that the information existed somewhere, but not in front of you at the moment you paid. The same is true for friends and family shopping for you, which is why our [guide to gifts for movie collectors](/blog/gifts-for-movie-collectors/) starts with checking the shelf before buying.
 
 :::pullquote
 You almost never buy a duplicate because you didn't know. You buy it because you couldn't check.

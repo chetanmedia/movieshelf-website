@@ -162,7 +162,7 @@ For most collectors, no. Protecting everything costs money and shelf space, and 
 | Opened watch copy you pull often | Soft sleeve | Takes the scuffs from sliding in and out |
 | Opened copy that rarely moves | Optional | Low risk if it sits snugly upright |
 
-To make that split, you need to know which steelbooks you own and which are which. That's easier with a catalog than a walk along the shelf, especially once you're past a few dozen.
+If you're shopping for a steelbook fan, a pack of protectors in the right size is also one of the safest [gifts for movie collectors](/blog/gifts-for-movie-collectors/), because nobody can own too many. To make that split, you need to know which steelbooks you own and which are which. That's easier with a catalog than a walk along the shelf, especially once you're past a few dozen.
 
 {{phone:detail|Know which steelbooks are which|Record the edition you own in Movieshelf, add a custom field such as "Protector" or "Sealed," and give each steelbook a shelf location. Then you can see at a glance which ones still need a case.}}
 
