@@ -60,7 +60,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 47 | 2026-12-08 | gifts for movie collectors *(long-tail)* | — | — | — | Gift Guide for Movie Collectors (That They Don't Already Own) | Guides | done 2026-12-09 |
 | 63 | 2026-12-09 | custom fields movie collection *(long-tail)* | — | — | — | Custom Fields for Movie Collectors: What to Track | Organizing | todo |
 | 62 | 2026-12-10 | are dvds worth anything | 1000 | 28 | — | Are DVDs Worth Anything? How to Value Your Collection | Collecting | todo |
-| 50 | 2026-12-11 | alien 4k vs blu ray | 20 | 5 | aliens 4k vs blu ray | Alien: 4K vs Blu-ray Compared | Formats | todo |
+| 78 | 2026-12-11 | import movie list csv *(long-tail)* | — | — | — | How to Move Your Movie List From a Spreadsheet Into an App | Guides | todo |
 | 42 | 2026-12-12 | godfather 4k vs blu ray | 20 | 5 | — | The Godfather: 4K vs Blu-ray Compared | Formats | todo |
 | 45 | 2026-12-13 | 4k steelbook | 1600 | 21 | steelbook movies, 4k steelbook collection | Collecting 4K Steelbooks: Editions, Prices and Pitfalls | Collecting | todo |
 | 53 | 2026-12-14 | will uk blu ray play in us | 30 | 29 | uk blu ray region | Will UK Blu-rays Play in the US? | Formats | todo |
@@ -88,7 +88,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 75 | 2027-01-05 | harry potter 4k vs blu ray | 40 | 21 | — | Harry Potter: 4K vs Blu-ray Compared | Formats | todo |
 | 76 | 2027-01-06 | best blu ray shelf | 50 | 24 | blu ray shelf, blu ray storage shelves, blu ray storage cabinet, dvd and blu ray storage | The Best Shelving for Blu-ray Collections by Size and Space | Organizing | todo |
 | 77 | 2027-01-07 | a24 blu ray collection | 140 | 27 | — | Collecting A24 on Blu-ray and 4K | Collecting | todo |
-| 78 | 2027-01-08 | import movie list csv *(long-tail)* | — | — | — | How to Move Your Movie List From a Spreadsheet Into an App | Guides | todo |
+| 50 | 2027-01-08 | alien 4k vs blu ray | 20 | 5 | aliens 4k vs blu ray | Alien: 4K vs Blu-ray Compared | Formats | todo |
 | 79 | 2027-01-09 | akira 4k vs blu ray | 30 | 21 | — | Akira: 4K vs Blu-ray Compared | Formats | todo |
 | 80 | 2027-01-10 | diy dvd shelf | 480 | 26 | diy blu ray shelf, how to make a dvd shelf, floating dvd shelf, wall mount dvd shelf | DIY DVD and Blu-ray Shelves: 12 Builds for Every Budget | Organizing | todo |
 | 81 | 2027-01-11 | blu ray storage | 720 | 25 | — | Blu-ray Storage Furniture: Cabinets, Towers and Drawers Compared | Organizing | todo |
