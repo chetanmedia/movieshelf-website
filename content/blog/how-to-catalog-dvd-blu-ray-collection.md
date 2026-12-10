@@ -145,7 +145,7 @@ The title and year are the minimum. These are the fields that make a catalog gen
 A Region B Blu-ray won't play on most North American players, and a Region 2 DVD won't play on a Region 1 player. Record the region on every import so you know before you lend it or pack it for a trip.
 :::
 
-You don't need every field on day one. Capture format and edition as you scan, and fill in the rest gradually.
+You don't need every field on day one. Capture format and edition as you scan, and fill in the rest gradually. Our guide to [custom fields for movie collectors](/blog/custom-fields-movie-collection/) suggests which three to start with and how to name their values.
 
 ## Step 5: Give every disc a shelf address
 

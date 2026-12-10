@@ -58,7 +58,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 52 | 2026-12-06 | how to keep track of dvds you lend out *(long-tail; SERP is old forum threads, so phrased the way people search)* | — | — | track dvds you lent out, keep track of borrowed dvds | How to Keep Track of DVDs You Lend Out (and Get Them Back) | Organizing | done 2026-12-07 |
 | 46 | 2026-12-07 | can a blu ray player play dvds *(re-targeted 2026-12-08 from "blu ray vs dvd player": same intent, question form matches the SERP)* | — | — | blu ray vs dvd player, can 4k blu ray player play dvds, can ps5 play dvds | Can a Blu-ray Player Play DVDs? Compatibility Explained | Gear | done 2026-12-08 |
 | 47 | 2026-12-08 | gifts for movie collectors *(long-tail)* | — | — | — | Gift Guide for Movie Collectors (That They Don't Already Own) | Guides | done 2026-12-09 |
-| 63 | 2026-12-09 | custom fields movie collection *(long-tail)* | — | — | — | Custom Fields for Movie Collectors: What to Track | Organizing | todo |
+| 63 | 2026-12-09 | custom fields movie collection *(long-tail)* | — | — | — | Custom Fields for Movie Collectors: What to Track | Organizing | done 2026-12-10 |
 | 62 | 2026-12-10 | are dvds worth anything | 1000 | 28 | — | Are DVDs Worth Anything? How to Value Your Collection | Collecting | todo |
 | 78 | 2026-12-11 | import movie list csv *(long-tail)* | — | — | — | How to Move Your Movie List From a Spreadsheet Into an App | Guides | todo |
 | 42 | 2026-12-12 | godfather 4k vs blu ray | 20 | 5 | — | The Godfather: 4K vs Blu-ray Compared | Formats | todo |

@@ -171,7 +171,7 @@ A few fields that pay off for 4K collectors:
 - Shelf location, so you can grab your demo discs fast
 :::
 
-The free plan includes three custom fields, enough for HDR format, audio and a note. Pro unlocks unlimited custom fields and collection analytics; see [pricing](/#pricing). For a full setup, our [guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers editions, shelf addresses and more.
+The free plan includes three custom fields, enough for HDR format, audio and a note (see [custom fields for movie collectors](/blog/custom-fields-movie-collection/) for naming tips). Pro unlocks unlimited custom fields and collection analytics; see [pricing](/#pricing). For a full setup, our [guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers editions, shelf addresses and more.
 
 ## Frequently asked questions
 

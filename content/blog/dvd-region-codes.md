@@ -176,7 +176,7 @@ Once you own even a handful of imports, you'll want to know which discs play whe
 
 {{phone:detail|Every edition, its own details|In Movieshelf each disc is stored as the edition you own, with its format and shelf location. Add a custom field such as "Region" or "PAL/NTSC" so imports are easy to filter.}}
 
-The free plan includes three custom fields, which is enough for region, video system and player. If you're cataloging hundreds of imports, [Movieshelf Pro](/#pricing) unlocks unlimited custom fields. For a full setup walkthrough, see [how to catalog a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/).
+The free plan includes three custom fields, which is enough for region, video system and player; our guide to [which custom fields are worth tracking](/blog/custom-fields-movie-collection/) shows how to keep their values consistent. If you're cataloging hundreds of imports, [Movieshelf Pro](/#pricing) unlocks unlimited custom fields. For a full setup walkthrough, see [how to catalog a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/).
 
 ## Frequently asked questions
 
