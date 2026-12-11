@@ -104,6 +104,8 @@ Pick the trio that matches how you actually collect. You can always add a fourth
 | Buy used discs and sell duplicates | Condition, Paid, Slipcover |
 | Want the collection insured | Paid, Bought, Condition |
 
+If insurance or selling is the reason, our guide to [what a DVD collection is worth](/blog/are-dvds-worth-anything/) explains why the replacement value an insurer needs is so different from what discs fetch when you sell them.
+
 :::tip Three on the free plan
 Movieshelf's free plan includes **3 custom fields**, which is exactly one of the starter sets above. If you want more, [Pro](/#pricing) unlocks unlimited custom fields along with unlimited titles, collection analytics and bulk CSV import and export.
 :::

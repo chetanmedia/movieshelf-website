@@ -48,7 +48,7 @@ So the smart move is to sort first, price second and pick a selling channel last
 
 ## Are old DVDs actually worth any money?
 
-Some are, most aren't. Major studios pressed hits like *Shrek*, *The Matrix* and *Pirates of the Caribbean* by the millions, and that's why buyback sites offer pennies for them or reject them outright. Supply is huge, and anyone who wants those films has had twenty years to buy a copy.
+Some are, most aren't. Major studios pressed hits like *Shrek*, *The Matrix* and *Pirates of the Caribbean* by the millions, and that's why buyback sites offer pennies for them or reject them outright. Supply is huge, and anyone who wants those films has had twenty years to buy a copy. For typical prices by format and a quick way to total a whole collection, see [are DVDs worth anything?](/blog/are-dvds-worth-anything/)
 
 Value comes from scarcity and demand. These are the kinds of discs that tend to sell well:
 

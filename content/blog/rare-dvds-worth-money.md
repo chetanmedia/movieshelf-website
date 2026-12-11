@@ -47,7 +47,7 @@ So the real skill isn't memorizing a list of titles. It's recognizing the traits
 
 ## What makes a DVD rare and worth money?
 
-Every valuable DVD has at least two of these traits. If a disc has none of them, it is very unlikely to be worth more than a few dollars.
+Every valuable DVD has at least two of these traits. If a disc has none of them, it is very unlikely to be worth more than a few dollars. To put a number on the rest of your shelves, see [how to value a whole DVD collection](/blog/are-dvds-worth-anything/).
 
 :::cards
 ### Out of print
