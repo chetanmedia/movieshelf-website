@@ -61,14 +61,14 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 63 | 2026-12-09 | custom fields movie collection *(long-tail)* | — | — | — | Custom Fields for Movie Collectors: What to Track | Organizing | done 2026-12-10 |
 | 62 | 2026-12-10 | are dvds worth anything | 1000 | 28 | — | Are DVDs Worth Anything? How to Value Your Collection | Collecting | done 2026-12-11 |
 | 78 | 2026-12-11 | import movie list csv *(long-tail)* | — | — | — | How to Move Your Movie List From a Spreadsheet Into an App | Guides | todo |
-| 42 | 2026-12-12 | godfather 4k vs blu ray | 20 | 5 | — | The Godfather: 4K vs Blu-ray Compared | Formats | todo |
-| 45 | 2026-12-13 | 4k steelbook | 1600 | 21 | steelbook movies, 4k steelbook collection | Collecting 4K Steelbooks: Editions, Prices and Pitfalls | Collecting | todo |
+| 58 | 2026-12-12 | organize movies by genre or alphabetically *(long-tail)* | — | — | — | Alphabetical vs Genre vs Director: Shelving Systems Compared | Organizing | todo |
+| 45 | 2026-12-13 | 4k steelbook | 1600 | 21 | steelbook movies, 4k steelbook collection, how to start a steelbook collection, are steelbooks worth collecting, track steelbooks and slipcovers | Collecting 4K Steelbooks: Editions, Prices and Pitfalls | Collecting | todo |
 | 53 | 2026-12-14 | will uk blu ray play in us | 30 | 29 | uk blu ray region | Will UK Blu-rays Play in the US? | Formats | todo |
 | 54 | 2026-12-15 | how to clean dvd player lens | 140 | 27 | how to clean dvd player that skips | How to Clean a DVD or Blu-ray Player Lens | Gear | todo |
 | 55 | 2026-12-16 | movie marathon ideas | 1600 | 36 | good movie marathon ideas | Movie Marathon Ideas: 25 Themes for a Full Day In | Watching | todo |
 | 56 | 2026-12-17 | inception 4k vs blu ray | 20 | 5 | — | Inception: 4K vs Blu-ray Compared | Formats | todo |
 | 57 | 2026-12-18 | dvd collection for sale | 390 | 28 | — | Buying a DVD Collection in Bulk: What to Check First | Collecting | todo |
-| 58 | 2026-12-19 | organize movies by genre or alphabetically *(long-tail)* | — | — | — | Alphabetical vs Genre vs Director: Shelving Systems Compared | Organizing | todo |
+| 42 | 2026-12-19 | godfather 4k vs blu ray | 20 | 5 | — | The Godfather: 4K vs Blu-ray Compared | Formats | todo |
 | 59 | 2026-12-20 | james bond blu ray collection | 590 | 30 | — | Collecting James Bond on Blu-ray and 4K | Collecting | todo |
 | 60 | 2026-12-21 | where to sell blu rays | 110 | 22 | sell blu rays | Where to Sell Blu-rays and 4K Discs | Collecting | todo |
 | 61 | 2026-12-22 | ps5 blu ray region free | 30 | 26 | — | Is the PS5 Region-Free for Blu-ray and DVD? | Gear | todo |
