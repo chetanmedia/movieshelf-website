@@ -15,6 +15,11 @@ const TICK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 const ua = navigator.userAgent;
 const isAndroid = /Android/i.test(ua);
 const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+// Phones and tablets get only their own store. Computers get a QR code that opens the right store on the phone.
+const isDesktop = !isIOS && !isAndroid;
+const SMART = 'https://getmovieshelf.app/get/';
+const ev = (name, props = {}) => document.dispatchEvent(new CustomEvent('ms:track', { detail: { name, props } }));
+const MAIL = `mailto:?subject=${encodeURIComponent('Movieshelf: the app for your disc collection')}&body=${encodeURIComponent(`Open this on your phone to get Movieshelf for iPhone or Android:\n${SMART}?src=email`)}`;
 
 let modal, stopDemo, lastFocus;
 
@@ -36,12 +41,24 @@ function build() {
       <span class="ga-eyebrow"><i></i>Movieshelf · iPhone &amp; Android</span>
       <h2 id="ga-title">Your shelf, <em>in your pocket.</em></h2>
       <p>Scan barcodes ten at a time, track every edition and format, and always know which shelf a disc is on.</p>
-      <div class="ga-badges">
-        <a class="ga-badge as${isIOS ? ' pref' : ''}" href="${APPLE}?ct=website-popup&amp;mt=8" target="_blank" rel="noopener" data-as-goal="app-store" aria-label="Download on the App Store">
-          <img src="${APPLE_BADGE}" alt="Download on the App Store" width="168" height="56" loading="eager"></a>
-        <a class="ga-badge gp${isAndroid ? ' pref' : ''}" href="${PLAY}&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dpopup" target="_blank" rel="noopener" data-as-goal="google-play" aria-label="Get it on Google Play">
-          <img src="${PLAY_BADGE}" alt="Get it on Google Play" width="212" height="82" loading="eager"></a>
+      ${isDesktop ? `<div class="ga-desk">
+        <div class="ga-qr"><img src="/get-qr.svg" alt="QR code to get Movieshelf on your phone" width="132" height="132" onerror="this.parentNode.parentNode.classList.add('noqr')"></div>
+        <div class="ga-desk-copy">
+          <b class="ga-qr-t">Scan with your phone to get Movieshelf</b>
+          <span class="ga-alt-t">Get Movieshelf on your phone</span>
+          <small>Opens the App Store on iPhone or Google Play on Android.</small>
+          <div class="ga-send">
+            <a class="ga-btn" href="${MAIL}" data-send="email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Email me the link</a>
+            <button class="ga-btn" type="button" data-send="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy link</span></button>
+          </div>
+        </div>
       </div>
+      <p class="ga-stores">Or open the <a href="${APPLE}?ct=website-desktop&amp;mt=8" target="_blank" rel="noopener">App Store</a> or <a href="${PLAY}&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddesktop" target="_blank" rel="noopener">Google Play</a> page</p>` : `<div class="ga-badges">
+        ${isAndroid ? '' : `<a class="ga-badge as" href="${APPLE}?ct=website-popup&amp;mt=8" target="_blank" rel="noopener" data-as-goal="app-store" aria-label="Download on the App Store">
+          <img src="${APPLE_BADGE}" alt="Download on the App Store" width="168" height="56" loading="eager"></a>`}
+        ${isIOS ? '' : `<a class="ga-badge gp" href="${PLAY}&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dpopup" target="_blank" rel="noopener" data-as-goal="google-play" aria-label="Get it on Google Play">
+          <img src="${PLAY_BADGE}" alt="Get it on Google Play" width="212" height="82" loading="eager"></a>`}
+      </div>`}
       <div class="ga-note"><span>${TICK}Free for your first 25 titles</span><span>${TICK}No account needed to start</span></div>
     </div>
   </div>`;
@@ -56,7 +73,16 @@ function build() {
   const wrap = modal.querySelector('.ga-phone');
   wrap.innerHTML = phoneHTML(['latest', 'det-inception'], 'latest');
   autoScale(wrap);
-  modal.addEventListener('click', e => { if (e.target.closest('[data-close]')) close(); });
+  modal.addEventListener('click', e => {
+    if (e.target.closest('[data-close]')) close();
+    const send = e.target.closest('[data-send]');
+    if (send?.dataset.send === 'email') ev('Get Link Emailed', { placement: 'popup' });
+    if (send?.dataset.send === 'copy') {
+      const label = send.querySelector('span');
+      navigator.clipboard?.writeText(`${SMART}?src=copy`).then(() => { label.textContent = 'Link copied'; setTimeout(() => { label.textContent = 'Copy link'; }, 2200); }, () => { label.textContent = 'Couldn’t copy'; });
+      ev('Get Link Copied', { placement: 'popup' });
+    }
+  });
   modal.addEventListener('keydown', e => {
     if (e.key === 'Escape') close();
     if (e.key === 'Tab') { // keep focus inside the dialog
@@ -73,7 +99,8 @@ function open() {
   modal.classList.add('open');
   document.documentElement.classList.add('ga-lock');
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !stopDemo) stopDemo = playDemo(modal.querySelector('.ga-phone'), 'latest');
-  setTimeout(() => modal.querySelector('.ga-badge.pref, .ga-badge')?.focus({ preventScroll: true }), 60);
+  if (isDesktop) ev('Get App QR Shown', { page: location.pathname });
+  setTimeout(() => modal.querySelector('.ga-badge, .ga-btn')?.focus({ preventScroll: true }), 60);
 }
 
 function close() {

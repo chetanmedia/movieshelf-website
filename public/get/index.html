@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Get Movieshelf</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: dark }
+  body { margin: 0; min-height: 100dvh; display: grid; place-items: center; padding: 24px; box-sizing: border-box; background: radial-gradient(90% 60% at 50% 0%, rgba(107, 138, 255, .22), transparent 60%), #08090d; color: #eef0f8; font: 16px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif; text-align: center }
+  main { max-width: 420px }
+  img.logo { width: 72px; height: 72px; border-radius: 18px }
+  h1 { margin: 14px 0 6px; font-size: 26px; letter-spacing: -.02em }
+  p { margin: 0 0 22px; color: #b8bdd0 }
+  .stores { display: flex; flex-direction: column; gap: 12px; align-items: center }
+  .stores a { display: inline-flex; align-items: center; justify-content: center; min-width: 220px; min-height: 52px; padding: 0 22px; border-radius: 14px; background: #fff; color: #0e1017; font-weight: 700; text-decoration: none }
+  .stores a + a { background: transparent; color: #eef0f8; border: 1px solid rgba(206, 216, 255, .3) }
+  .back { display: inline-block; margin-top: 26px; color: #969cb2; font-size: 14px }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="/icon-192.png" alt="" width="72" height="72">
+  <h1>Get Movieshelf</h1>
+  <p data-msg>Catalog your DVDs, Blu-rays and 4K discs on your phone.</p>
+  <div class="stores">
+    <a data-store="ios" href="https://apps.apple.com/us/app/movieshelf-media-organizer/id6760224869?ct=website-qr&amp;mt=8">Download on the App Store</a>
+    <a data-store="android" href="https://play.google.com/store/apps/details?id=com.movieshelf.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dqr">Get it on Google Play</a>
+  </div>
+  <a class="back" href="/">Back to getmovieshelf.app</a>
+</main>
+<script>
+// Smart link used by the QR code, "Email me the link" and "Copy link" on desktop.
+// iPhone/iPad goes straight to the App Store, Android to Google Play; anything else sees both buttons.
+(function () {
+  var ua = navigator.userAgent;
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  var src = (new URLSearchParams(location.search).get('src') || 'direct').slice(0, 20);
+  var os = ios ? 'ios' : android ? 'android' : 'other';
+  try {
+    fetch('https://plausible.io/api/event', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain' },
+      body: JSON.stringify({ name: 'Get Link Visit', url: location.href, domain: 'getmovieshelf.app', referrer: document.referrer || null, props: { src: src, os: os } }) });
+  } catch (e) {}
+  var a = document.querySelector('[data-store="' + os + '"]');
+  if (a) {
+    var href = a.href.replace('website-qr', 'website-' + src).replace('medium%3Dqr', 'medium%3D' + encodeURIComponent(src));
+    document.querySelector('[data-msg]').textContent = 'Opening the store…';
+    setTimeout(function () { location.replace(href); }, 120);
+  }
+})();
+</script>
+</body>
+</html>
