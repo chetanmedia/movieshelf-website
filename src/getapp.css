@@ -41,7 +41,10 @@
 /* computers: QR code to the phone, plus email / copy */
 .ga-desk { display: flex; align-items: center; gap: 20px; margin-top: 6px; padding: 14px; border-radius: 22px; background: rgba(255, 255, 255, .04); border: 1px solid rgba(206, 216, 255, .12) }
 .ga-qr { flex: none; width: 132px; height: 132px; padding: 9px; border-radius: 16px; background: #fff; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .8) }
-.ga-qr img { display: block; width: 100%; height: 100% }
+.ga-qr { position: relative }
+.ga-qr > img { display: block; width: 100%; height: 100% }
+.ga-qr-logo { position: absolute; left: 50%; top: 50%; width: 30px; height: 30px; padding: 3px; transform: translate(-50%, -50%); border-radius: 9px; background: #fff }
+.ga-qr-logo img { display: block; width: 100%; height: 100%; border-radius: 6px }
 .ga-desk-copy { display: flex; flex-direction: column; gap: 6px; min-width: 0 }
 .ga-desk-copy b, .ga-desk-copy .ga-alt-t { font-size: 17px; font-weight: 700; color: #eef0f8; line-height: 1.25 }
 .ga-desk-copy small { color: #969cb2; font-size: 13.5px; line-height: 1.4 }

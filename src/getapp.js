@@ -42,7 +42,7 @@ function build() {
       <h2 id="ga-title">Your shelf, <em>in your pocket.</em></h2>
       <p>Scan barcodes ten at a time, track every edition and format, and always know which shelf a disc is on.</p>
       ${isDesktop ? `<div class="ga-desk">
-        <div class="ga-qr"><img src="/get-qr.svg" alt="QR code to get Movieshelf on your phone" width="132" height="132" onerror="this.parentNode.parentNode.classList.add('noqr')"></div>
+        <div class="ga-qr"><img src="/get-qr.svg" alt="QR code to get Movieshelf on your phone" width="132" height="132" onerror="this.parentNode.parentNode.classList.add('noqr')"><span class="ga-qr-logo"><img src="/icon-192.png" alt="" width="30" height="30"></span></div>
         <div class="ga-desk-copy">
           <b class="ga-qr-t">Scan with your phone to get Movieshelf</b>
           <span class="ga-alt-t">Get Movieshelf on your phone</span>
