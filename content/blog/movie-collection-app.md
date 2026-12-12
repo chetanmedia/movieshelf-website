@@ -141,7 +141,7 @@ Plenty of collectors run a perfectly happy spreadsheet. It's free, it never lock
 - Often paid once you pass a free limit
 :::
 
-A good rule of thumb: under about 100 discs and no in-store shopping, a spreadsheet works. Beyond that, the time saved by scanning adds up fast. If you're moving an existing list over, an app with an import option (Movieshelf Pro takes a CSV file) saves you re-entering everything. Our [step-by-step catalog guide](/blog/how-to-catalog-dvd-blu-ray-collection/) covers the whole process.
+A good rule of thumb: under about 100 discs and no in-store shopping, a spreadsheet works. Beyond that, the time saved by scanning adds up fast. If you're moving an existing list over, an app with an import option (Movieshelf Pro takes a CSV file) saves you re-entering everything; here's [how to import your movie list from a CSV](/blog/import-movie-list-csv/) without wrong matches. Our [step-by-step catalog guide](/blog/how-to-catalog-dvd-blu-ray-collection/) covers the whole process.
 
 ## How to choose and set up your app in one evening
 

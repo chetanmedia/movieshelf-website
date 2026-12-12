@@ -154,7 +154,7 @@ None of this means a sheet is wrong. Under about a hundred discs, with no in-sto
 
 ## How do you move a spreadsheet into an app?
 
-If you already have years of data in a sheet, you don't need to start over. Most collection apps read CSV files, and a clean CSV is easy to make from any spreadsheet.
+If you already have years of data in a sheet, you don't need to start over. Most collection apps read CSV files, and a clean CSV is easy to make from any spreadsheet. Our guide to [importing a movie list CSV](/blog/import-movie-list-csv/) covers the cleanup, the export and how to avoid bad matches.
 
 {{phone:collection|From rows to a shelf of covers|Movieshelf Pro imports a CSV of your existing list in bulk. After that, new discs go in by scanning up to 10 barcodes at a time, each with its format, edition and shelf location.}}
 

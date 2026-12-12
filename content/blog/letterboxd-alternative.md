@@ -152,7 +152,7 @@ If you've decided you need an inventory alongside Letterboxd, these are the feat
 Here's how Movieshelf lines up. Barcode scanning with batches of up to 10, the three disc formats, editions and box sets, custom folders, shelf locations, a watchlist with "what to watch," collection stats, and search and filters are all part of the app. The free plan covers up to 25 titles in total (search, barcode scans and Shelf Scan combined), unlimited folders and 3 custom fields. **Pro** removes those limits and adds collection analytics, custom posters and backdrops, and bulk CSV import and export; it's $2.99 a month, $14.99 a year, or $44.99 once for lifetime. There's no free trial, so the free plan is the way to try it. Full details are on the [pricing section](/#pricing).
 
 :::note Coming from a spreadsheet instead?
-If your "Owned" list actually lives in Google Sheets or Excel, read [movie collection spreadsheet vs app](/blog/movie-collection-spreadsheet/) first. It covers when a spreadsheet is still the right call and how to move off one.
+If your "Owned" list actually lives in Google Sheets or Excel, read [movie collection spreadsheet vs app](/blog/movie-collection-spreadsheet/) first. It covers when a spreadsheet is still the right call and how to move off one, and our guide to [importing a movie list CSV](/blog/import-movie-list-csv/) walks through the export step by step.
 :::
 
 ## Is a collection app a full Letterboxd replacement?
