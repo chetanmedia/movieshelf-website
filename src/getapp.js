@@ -48,12 +48,12 @@ function build() {
           <span class="ga-alt-t">Get Movieshelf on your phone</span>
           <small>Opens the App Store on iPhone or Google Play on Android.</small>
           <div class="ga-send">
-            <a class="ga-btn" href="${MAIL}" data-send="email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Email me the link</a>
-            <button class="ga-btn" type="button" data-send="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy link</span></button>
+            <a class="ga-btn" href="${MAIL}" data-send="email" data-as-goal="desktop-email-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>Email me the link</a>
+            <button class="ga-btn" type="button" data-send="copy" data-as-goal="desktop-copy-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy link</span></button>
           </div>
         </div>
       </div>
-      <p class="ga-stores">Or open the <a href="${APPLE}?ct=website-desktop&amp;mt=8" target="_blank" rel="noopener">App Store</a> or <a href="${PLAY}&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddesktop" target="_blank" rel="noopener">Google Play</a> page</p>` : `<div class="ga-badges">
+      <p class="ga-stores">Or open the <a href="${APPLE}?ct=website-desktop&amp;mt=8" target="_blank" rel="noopener" data-as-goal="desktop-app-store">App Store</a> or <a href="${PLAY}&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Ddesktop" target="_blank" rel="noopener" data-as-goal="desktop-google-play">Google Play</a> page</p>` : `<div class="ga-badges">
         ${isAndroid ? '' : `<a class="ga-badge as" href="${APPLE}?ct=website-popup&amp;mt=8" target="_blank" rel="noopener" data-as-goal="app-store" aria-label="Download on the App Store">
           <img src="${APPLE_BADGE}" alt="Download on the App Store" width="168" height="56" loading="eager"></a>`}
         ${isIOS ? '' : `<a class="ga-badge gp" href="${PLAY}&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dpopup" target="_blank" rel="noopener" data-as-goal="google-play" aria-label="Get it on Google Play">

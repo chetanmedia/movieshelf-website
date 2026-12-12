@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Get Movieshelf</title>
+<script defer data-website-id="vcp3plf0lo6o" src="https://appsight.thisischetan-media.workers.dev/js/script.js"></script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
   :root { color-scheme: dark }
@@ -47,7 +48,9 @@
   if (a) {
     var href = a.href.replace('website-qr', 'website-' + src).replace('medium%3Dqr', 'medium%3D' + encodeURIComponent(src));
     document.querySelector('[data-msg]').textContent = 'Opening the store…';
-    setTimeout(function () { location.replace(href); }, 120);
+    var go = function () { location.replace(href); };
+    if (document.readyState === 'complete') setTimeout(go, 400); else addEventListener('load', function () { setTimeout(go, 400); });
+    setTimeout(go, 2500); // never wait longer than this
   }
 })();
 </script>
