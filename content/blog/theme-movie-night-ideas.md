@@ -234,7 +234,7 @@ A little structure keeps the night moving and stops it from turning into an hour
 Once you've run a few themes, it's easy to repeat yourself. Mark each pairing as watched, and you'll also know which films haven't been played in years.
 :::
 
-If you shelve by format or alphabetically, themes will pull discs from all over the room. [Recording a shelf address for every disc](/blog/which-shelf-every-movie-is-on/) means you can gather the lineup without a hunt.
+If you shelve by format or alphabetically, themes will pull discs from all over the room. [Recording a shelf address for every disc](/blog/which-shelf-every-movie-is-on/) means you can gather the lineup without a hunt. If you're tempted to reshelve by genre instead, our guide to [organizing movies by genre or alphabetically](/blog/organize-movies-by-genre-or-alphabetically/) explains what each system costs you in upkeep.
 
 ## Frequently asked questions
 

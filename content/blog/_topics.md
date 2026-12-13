@@ -61,7 +61,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 63 | 2026-12-09 | custom fields movie collection *(long-tail)* | — | — | — | Custom Fields for Movie Collectors: What to Track | Organizing | done 2026-12-10 |
 | 62 | 2026-12-10 | are dvds worth anything | 1000 | 28 | — | Are DVDs Worth Anything? How to Value Your Collection | Collecting | done 2026-12-11 |
 | 78 | 2026-12-11 | import movie list csv *(long-tail)* | — | — | — | How to Move Your Movie List From a Spreadsheet Into an App | Guides | done 2026-12-12 |
-| 58 | 2026-12-12 | organize movies by genre or alphabetically *(long-tail)* | — | — | — | Alphabetical vs Genre vs Director: Shelving Systems Compared | Organizing | todo |
+| 58 | 2026-12-12 | organize movies by genre or alphabetically *(long-tail)* | — | — | — | Alphabetical vs Genre vs Director: Shelving Systems Compared | Organizing | done 2026-12-13 |
 | 45 | 2026-12-13 | 4k steelbook | 1600 | 21 | steelbook movies, 4k steelbook collection, how to start a steelbook collection, are steelbooks worth collecting, track steelbooks and slipcovers | Collecting 4K Steelbooks: Editions, Prices and Pitfalls | Collecting | todo |
 | 53 | 2026-12-14 | will uk blu ray play in us | 30 | 29 | uk blu ray region | Will UK Blu-rays Play in the US? | Formats | todo |
 | 54 | 2026-12-15 | how to clean dvd player lens | 140 | 27 | how to clean dvd player that skips | How to Clean a DVD or Blu-ray Player Lens | Gear | todo |

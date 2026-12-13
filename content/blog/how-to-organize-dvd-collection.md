@@ -74,7 +74,7 @@ This is alphabetical with one extra split: separate runs for 4K UHD, Blu-ray and
 
 ### 3. Genre
 
-Lovely for picking something to watch, frustrating for shelving. Is *Shaun of the Dead* comedy or horror? Is *Alien* sci-fi or horror? Every new disc becomes a small debate. If you love genre shelves, keep the list short (five to eight broad genres) and alphabetize inside each one.
+Lovely for picking something to watch, frustrating for shelving. Is *Shaun of the Dead* comedy or horror? Is *Alien* sci-fi or horror? Every new disc becomes a small debate. If you love genre shelves, keep the list short (five to eight broad genres) and alphabetize inside each one. Our head-to-head guide on [whether to organize movies by genre or alphabetically](/blog/organize-movies-by-genre-or-alphabetically/) shows how to set a tie-break order for films that fit two genres.
 
 ### 4. Director
 

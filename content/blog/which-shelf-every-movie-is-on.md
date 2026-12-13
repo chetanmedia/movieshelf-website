@@ -196,7 +196,7 @@ Less than you'd think. Once search tells you the shelf, the order on that shelf 
 Once every shelf has an address, the order on the shelf becomes a matter of taste, not a filing system.
 :::
 
-The one order we'd still recommend inside each shelf is alphabetical, because it's the fastest way to do that last step by eye. If you want to show off by genre or color, do it on a display shelf and keep the address on it like any other.
+The one order we'd still recommend inside each shelf is alphabetical, because it's the fastest way to do that last step by eye. If you want to show off by genre or color, do it on a display shelf and keep the address on it like any other. Still torn? We compared [alphabetical, genre and director shelving](/blog/organize-movies-by-genre-or-alphabetically/) side by side, with rules for the films that refuse to fit one genre.
 
 {{phone:collection|Search, then walk|Search your whole collection in Movieshelf and each result shows where the disc lives, including boxes, binders and the shelf you're still filling.}}
 
