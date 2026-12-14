@@ -3,7 +3,7 @@ title: "How to Store DVDs and Blu-rays So They Last Decades"
 seoTitle: "How to Store DVDs & Blu-rays: Cases, Sleeves, Long-Term Tips"
 description: "How to store DVDs and Blu-rays so they last: upright, cool and dry, in the right cases or sleeves, plus how to store DVDs without cases or pack them away."
 date: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-14
 author: Chetan Nagaraja
 category: Organizing
 tags: [how to store dvds, how to store dvds without cases, physical media storage, dvd sleeves, blu-ray storage, long-term disc storage]
@@ -45,6 +45,7 @@ The good news is that discs are tough. Most of the damage people find years late
 3. Use cases that **grip the center hub**, so nothing touches the data surface.
 4. Going caseless? Use **soft, loose sleeves**, not cheap PVC wallets.
 5. Packing for a move or storage unit: **lidded boxes, upright, climate-controlled**, and a list of what's in each box.
+6. Label every shelf and box: print free shelf strips and box labels with our [shelf label maker](/tools/shelf-labels/), then record each disc's shelf or box in [Movieshelf](/#organize) so you can find any title without unpacking.
 
 </div>
 

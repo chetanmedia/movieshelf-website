@@ -65,8 +65,8 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 45 | 2026-12-13 | 4k steelbook | 1600 | 21 | steelbook movies, 4k steelbook collection, how to start a steelbook collection, are steelbooks worth collecting, track steelbooks and slipcovers | Collecting 4K Steelbooks: Editions, Prices and Pitfalls | Collecting | done 2026-12-14 |
 | 53 | 2026-12-14 | will uk blu ray play in us | 30 | 29 | uk blu ray region | Will UK Blu-rays Play in the US? | Formats | todo |
 | 54 | 2026-12-15 | how to clean dvd player lens | 140 | 27 | how to clean dvd player that skips | How to Clean a DVD or Blu-ray Player Lens | Gear | todo |
-| 55 | 2026-12-16 | movie marathon ideas | 1600 | 36 | good movie marathon ideas | Movie Marathon Ideas: 25 Themes for a Full Day In | Watching | todo |
-| 56 | 2026-12-17 | inception 4k vs blu ray | 20 | 5 | — | Inception: 4K vs Blu-ray Compared | Formats | todo |
+| 162 | 2026-12-16 | clz movies | 880 | 35 | clz movies app, movie collector app, movie organizer app | CLZ Movies vs Movieshelf: Which Collection App Fits You? | Guides | todo |
+| 120 | 2026-12-17 | dvd barcode lookup | 30 | 39 | scan dvd barcode app, upc barcode lookup | How to Look Up a DVD or Blu-ray by Its Barcode | Guides | todo |
 | 57 | 2026-12-18 | dvd collection for sale | 390 | 28 | — | Buying a DVD Collection in Bulk: What to Check First | Collecting | todo |
 | 42 | 2026-12-19 | godfather 4k vs blu ray | 20 | 5 | — | The Godfather: 4K vs Blu-ray Compared | Formats | todo |
 | 59 | 2026-12-20 | james bond blu ray collection | 590 | 30 | — | Collecting James Bond on Blu-ray and 4K | Collecting | todo |
@@ -130,7 +130,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 117 | 2027-02-16 | shout factory blu ray | 1600 | 31 | — | Shout! Factory and Scream Factory: A Collector's Guide | Collecting | todo |
 | 118 | 2027-02-17 | downsize movie collection *(long-tail)* | — | — | — | How to Downsize a Movie Collection Without Regret | Organizing | todo |
 | 119 | 2027-02-18 | game of thrones 4k vs blu ray | 50 | 30 | — | Game of Thrones: 4K vs Blu-ray Compared | Formats | todo |
-| 120 | 2027-02-19 | dvd barcode lookup | 30 | 39 | scan dvd barcode app, upc barcode lookup | How to Look Up a DVD or Blu-ray by Its Barcode | Guides | todo |
+| 56 | 2027-02-19 | inception 4k vs blu ray | 20 | 5 | — | Inception: 4K vs Blu-ray Compared | Formats | todo |
 | 121 | 2027-02-20 | remaster vs restoration *(long-tail)* | — | — | — | Remastered, Restored, 4K Scan: What Disc Labels Really Mean | Formats | todo |
 | 122 | 2027-02-21 | doctor who blu ray collection | 320 | 29 | — | Doctor Who on Blu-ray: A Collector's Map of the Releases | Collecting | todo |
 | 123 | 2027-02-22 | movie shelf ideas | 70 | 30 | movie shelf, small movie shelf, physical media shelf | Movie Shelf Ideas: 20 Ways to Display a Collection | Organizing | todo |
@@ -172,7 +172,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 159 | 2027-03-30 | criterion spine numbers *(long-tail)* | — | — | criterion dvd collection, criterion blu ray case | Tracking Your Criterion Collection by Spine Number | Organizing | todo |
 | 160 | 2027-03-31 | dvd collection | 2900 | 31 | my dvd collection, huge dvd collection | The DVD Collector's Handbook | Guides | todo |
 | 161 | 2027-04-01 | 4k player buying mistakes *(long-tail)* | — | — | — | 7 Mistakes to Avoid When Buying a 4K Blu-ray Player | Gear | todo |
-| 162 | 2027-04-02 | clz movies | 880 | 35 | clz movies app, movie collector app, movie organizer app | CLZ Movies vs Movieshelf: Which Collection App Fits You? | Guides | todo |
+| 55 | 2027-04-02 | movie marathon ideas | 1600 | 36 | good movie marathon ideas | Movie Marathon Ideas: 25 Themes for a Full Day In | Watching | todo |
 | 163 | 2027-04-03 | godzilla blu ray collection | 170 | 30 | — | Godzilla on Blu-ray: Showa to Monsterverse Collections | Collecting | todo |
 | 164 | 2027-04-04 | organize box sets on shelf *(long-tail)* | — | — | — | How to Shelve Box Sets Without Breaking Your System | Organizing | todo |
 | 165 | 2027-04-05 | vinegar syndrome | 33100 | 43 | — | Vinegar Syndrome: The Film Decay and the Blu-ray Label Explained | Collecting | todo |

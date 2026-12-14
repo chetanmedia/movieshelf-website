@@ -3,7 +3,7 @@ title: "What Blu-ray Region Is the US? Regions A, B and C Explained"
 seoTitle: "What Blu-ray Region Is the US? Region A (With Full Map)"
 description: "The US is Blu-ray Region A, shared with Canada, Mexico and Japan. See which countries use Regions A, B and C, and check if an import will play in the US."
 date: 2026-10-26
-updated: 2026-11-23
+updated: 2026-12-14
 author: Chetan Nagaraja
 category: Formats
 tags: [what blu ray region is the us, blu ray region, blu ray region a, blu ray region b, region locked blu ray, imports]
@@ -45,6 +45,8 @@ The good news for collectors: 4K Ultra HD Blu-rays have no region coding at all,
 - **Region C** covers the rest of Asia, including mainland China, India and Russia.
 - Discs marked **ABC**, or with no badge, are region-free. **4K UHD discs** are always region-free.
 - A locked Region B disc won't play on a US player unless the player is region-free.
+- Check any disc in seconds with our free [Blu-ray and DVD region checker](/tools/region-checker/): pick the badge on the case and your player's country.
+- Collect imports? Scan them into [Movieshelf](/#scan) and add a *Region* custom field, so you can filter every Region B disc in one tap.
 
 </div>
 

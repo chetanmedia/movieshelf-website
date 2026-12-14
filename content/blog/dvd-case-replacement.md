@@ -3,7 +3,7 @@ title: "DVD Case Replacement: Sizes, Types and How to Get the Right Fit"
 seoTitle: "DVD & Blu-ray Case Replacement: Sizes, Types and Fit Guide"
 description: "DVD case replacement made simple: exact DVD, Blu-ray and 4K case sizes in mm and inches, spine thickness, hub types and how to match a cracked case."
 date: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-14
 author: Chetan Nagaraja
 category: Collecting
 tags: [dvd case replacement, blu ray case replacement, blu ray case size, blu ray case dimensions, 4K UHD case, keep case]
@@ -45,6 +45,7 @@ Cases crack, hubs snap, and plenty of modern releases ship in cut-away "eco" cas
 3. Match the color and logo banner: blue for Blu-ray, black for 4K, clear for most boutique labels.
 4. If the disc lives in a slipcover, never go thicker than the original.
 5. Move the inner artwork and booklet across, then note the swap in your catalog.
+6. Artwork torn or missing? Print a new insert at the exact case size with our free [DVD and Blu-ray cover maker](/tools/cover-maker/), and check sizes for any case type in the [case dimensions tool](/tools/case-dimensions/).
 
 </div>
 
