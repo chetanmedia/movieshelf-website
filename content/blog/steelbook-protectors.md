@@ -114,7 +114,7 @@ A protective film on new hard cases is normal. Peel it off before you put the st
 
 ## How do you get the right protector size?
 
-Size is where most first-time buyers go wrong. Steelbooks are not one size: Blu-ray and 4K UHD steelbooks, steelbooks with a J-card, and oversized or box-set steelbooks all need different protectors. Collectors who bought the wrong size have ended up trimming the tops off protectors to make them fit a shelf, or found the lid wouldn't close over a J-card.
+Size is where most first-time buyers go wrong. Steelbooks are not one size: Blu-ray and 4K UHD steelbooks, steelbooks with a J-card, and oversized or box-set steelbooks all need different protectors. (If you're not sure which kind you own, our guide to [collecting 4K steelbooks](/blog/4k-steelbook/) explains how to tell a 4K steelbook from a Blu-ray-only one.) Collectors who bought the wrong size have ended up trimming the tops off protectors to make them fit a shelf, or found the lid wouldn't close over a J-card.
 
 Measure before you buy:
 

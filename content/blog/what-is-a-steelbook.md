@@ -74,7 +74,7 @@ The name is a brand. [SteelBook® is a registered trademark](https://steelbook.c
 
 Almost always, no. A steelbook edition of a film normally contains the same disc, or discs, as the standard release: same transfer, same audio tracks, same extras. If the standard 4K release is a 4K disc plus a Blu-ray and a digital code, the steelbook usually is too.
 
-There are exceptions. Some premium editions add a bonus disc, art cards, a booklet or a poster, and occasionally a steelbook is the only way to get a particular combination of discs in a given country. Check the edition listing before you buy, and don't assume a steelbook means a better transfer.
+There are exceptions. Some premium editions add a bonus disc, art cards, a booklet or a poster, and occasionally a steelbook is the only way to get a particular combination of discs in a given country. Check the edition listing before you buy, and don't assume a steelbook means a better transfer. Many steelbooks are Blu-ray only, so if you're after 4K editions, our guide to [collecting 4K steelbooks](/blog/4k-steelbook/) shows how to confirm there's a 4K disc inside and what a fair price looks like.
 
 :::pullquote
 A steelbook is an upgrade to the shelf, not to the picture.

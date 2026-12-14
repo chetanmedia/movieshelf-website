@@ -164,7 +164,7 @@ Shrink-wrap protects the print, but it adds glare and you can't watch that copy.
 The catch with display is that it splits your collection. Half your steelbooks are on a wall, half are on a bookcase, a few are on a stand, and the 4K of *Dune* you're looking for could be in any of them. Three rules keep that manageable:
 
 - **Give each display spot a name.** "Hall wall · Ledge 2" or "Lounge · Cube C4" is all it takes. We walk through this system in [how to know exactly which shelf every movie is on](/blog/which-shelf-every-movie-is-on/).
-- **Track the edition, not just the film.** If you own the standard 4K to watch and the steelbook to display, record both copies separately.
+- **Track the edition, not just the film.** If you own the standard 4K to watch and the steelbook to display, record both copies separately. Our guide to [collecting 4K steelbooks](/blog/4k-steelbook/) lists the fields worth recording for each one.
 - **Update the location when you rotate.** A rotating gallery is only fun if you can find last month's picks.
 
 {{phone:detail|Every steelbook, every spot|In Movieshelf each copy keeps its own format, edition and shelf location, so the steelbook on the wall and the 4K on the shelf never get mixed up.}}
