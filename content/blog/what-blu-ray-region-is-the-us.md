@@ -75,7 +75,7 @@ In practice, that means the region rules affect three kinds of collectors:
 
 :::cards
 ### Import hunters
-UK boutique labels, German mediabooks and Australian exclusives are often Region B. These are the discs most likely to give you an error.
+UK boutique labels, German mediabooks and Australian exclusives are often Region B. These are the discs most likely to give you an error. If you mostly shop UK retailers, our guide to [whether UK Blu-rays play in the US](/blog/will-uk-blu-ray-play-in-us/) shows how to spot the locked ones before you order.
 ### Anime and Japanese film fans
 Good news: Japanese Blu-rays are Region A, so they usually play on US players. Subtitles are a different story, so check those.
 ### Travelers and movers

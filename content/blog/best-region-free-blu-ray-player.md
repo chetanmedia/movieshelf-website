@@ -135,7 +135,7 @@ Yes, but the label means something different from what most shoppers expect. Eve
 
 So a region-free 4K player is simply one of the 4K models in the table above, modified by a reseller. The modified Panasonic DP-UB820 is the usual choice, the DP-UB420 and DP-UB150 are cheaper routes, and a multi-region Magnetar covers hi-fi setups. Game consoles don't count: a PS5 or Xbox Series X plays 4K discs from anywhere, but its Blu-ray and DVD playback stays locked to the region where it was sold.
 
-If you only ever buy 4K discs, you don't need any of this. If your imports include regular Blu-rays, DVDs or 4K combo packs with a locked Blu-ray inside, a region-free 4K player is the one box that plays all of them.
+If you only ever buy 4K discs, you don't need any of this. If your imports include regular Blu-rays, DVDs or 4K combo packs with a locked Blu-ray inside, a region-free 4K player is the one box that plays all of them. If most of your imports come from Britain, first check [which UK Blu-rays play in the US](/blog/will-uk-blu-ray-play-in-us/) without one.
 
 ## What should you check before buying a region-free player?
 

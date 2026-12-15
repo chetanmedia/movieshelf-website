@@ -69,7 +69,7 @@ Region coding arrived with DVD in 1997 so studios could release a film at differ
 Two entries surprise people. **Japan is Region 2** on DVD, the same as the UK, which is why a Japanese DVD won't play on a US player. And **Mexico is Region 4**, not Region 1, even though it sits in the same Blu-ray region as the US.
 
 :::note Discs can carry more than one code
-A disc can be coded for several regions at once. UK and Australian releases, for example, are sometimes coded **2 and 4**. The back of the case shows every region the disc will play in.
+A disc can be coded for several regions at once. UK and Australian releases, for example, are sometimes coded **2 and 4**. The back of the case shows every region the disc will play in. UK Blu-rays are a much safer import than UK DVDs, as our guide to [whether UK Blu-rays play in the US](/blog/will-uk-blu-ray-play-in-us/) explains.
 :::
 
 ## What does a Region 1 DVD mean for you?
