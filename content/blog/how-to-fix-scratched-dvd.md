@@ -93,7 +93,7 @@ This sequence goes from zero risk to some risk. Stop at the first step that work
 ### Clean it properly
 Rinse off grit under lukewarm water, then wipe the read side with a soft cotton or microfiber cloth from the center out. Let it dry fully.
 ### Test it in another player
-Drives differ in how well they read marginal discs. Try a different DVD player, a game console or a computer drive. If it plays elsewhere, the disc may be fine and your player's laser may need attention.
+Drives differ in how well they read marginal discs. Try a different DVD player, a game console or a computer drive. If it plays elsewhere, the disc may be fine and your player's laser may need attention; our guide to [cleaning a DVD or Blu-ray player lens](/blog/how-to-clean-dvd-player-lens/) shows how to check.
 ### Find the problem spot
 Note the chapter or time where it skips. A scratch near that point (discs are read from the center outward) is your target. You don't need to polish the whole disc.
 ### Polish light scratches from the center out

@@ -50,7 +50,7 @@ So you can retire the old DVD player under your TV. Before you do, it's worth kn
 
 ## Why can a Blu-ray player play DVDs at all?
 
-It comes down to lasers. A DVD is read by a red laser at about 650 nm, and a Blu-ray by a blue-violet laser at 405 nm. The shorter wavelength focuses on far smaller pits, which is how a Blu-ray holds so much more data. A Blu-ray player's optical pickup carries both, so it can read the newer format and the older ones. (A DVD player only has the red one, which is why it can't play Blu-rays.)
+It comes down to lasers. A DVD is read by a red laser at about 650 nm, and a Blu-ray by a blue-violet laser at 405 nm. The shorter wavelength focuses on far smaller pits, which is how a Blu-ray holds so much more data. A Blu-ray player's optical pickup carries both, so it can read the newer format and the older ones. It's also why a player can read DVDs fine while failing on Blu-rays, a classic sign that it's time to [clean the player's lens](/blog/how-to-clean-dvd-player-lens/). (A DVD player only has the red one, which is why it can't play Blu-rays.)
 
 Backwards compatibility was baked into the format from the start, because nobody would have bought a Blu-ray player that orphaned their DVD shelf. [Crutchfield's Blu-ray player FAQ](https://www.crutchfield.com/learn/blu-ray-player-FAQ.html) puts it simply: standard Blu-ray players play DVDs, and 4K Blu-ray players play standard Blu-rays and DVDs.
 

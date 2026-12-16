@@ -171,7 +171,7 @@ If you see discoloration, speckles or patches that shine through when you hold t
 
 Clean it once, test it, and if it still stalls at the same point, the cause is almost certainly physical damage rather than dirt. At that point you have a few options, roughly in order of risk:
 
-- **Try another player.** Drives differ in how well they read marginal discs. If it plays elsewhere, the disc is still readable.
+- **Try another player.** Drives differ in how well they read marginal discs. If it plays elsewhere, the disc is still readable. If several good discs fail in the same player, it's time to [clean the player's lens](/blog/how-to-clean-dvd-player-lens/) instead.
 - **Price a replacement.** Many popular films are cheap to replace, often in a better format than the one you have.
 - **Consider resurfacing.** Professional resurfacing machines and DIY polishing remove a thin layer of plastic to smooth out scratches. It's a last resort, best kept for discs you can't easily replace, and it's a different job from cleaning.
 
