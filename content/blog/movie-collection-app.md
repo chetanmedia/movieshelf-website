@@ -1,9 +1,9 @@
 ---
 title: "Best Movie Collection Apps for iPhone in 2026, Compared"
-seoTitle: "Movie Collection App for iPhone: 5 Best Options (2026)"
+seoTitle: "Movie Collection App: 5 Best Apps to Catalog DVDs and Blu-rays"
 description: "Looking for a movie collection app? We compare 5 iPhone apps for DVD, Blu-ray and 4K collectors on barcode scanning, editions, free limits and real prices."
 date: 2026-10-31
-updated: 2026-10-31
+updated: 2026-12-16
 author: Chetan Nagaraja
 category: Guides
 tags: [movie collection app, app for dvd collection, dvd catalog app, movie collection tracker, clz movies, blu-ray collection app]
@@ -18,13 +18,15 @@ faq:
     a: "Yes. My Movies by Blu-ray.com is free with a free Blu-ray.com account. Several other apps have free tiers too: Movieshelf lets you add up to 25 titles and My Movies 6 up to 50 before you need to upgrade."
   - q: "Can I scan DVD barcodes with my iPhone?"
     a: "Yes. Every app in this comparison uses the iPhone camera to read the UPC or EAN barcode on the back of the case and fill in the title, format and cover. Movieshelf lets you queue up to 10 barcodes and import them in one batch."
+  - q: "What is a good alternative to iCollect Movies?"
+    a: "My Movies by Blu-ray.com if you want a free app, CLZ Movies if you want deep IMDb data and desktop editing, and Movieshelf if you care about exact editions, box sets and shelf locations and prefer a one-time lifetime option. If you track VHS or LaserDisc, iCollect Movies still covers those formats best."
   - q: "Is CLZ Movies free?"
     a: "No. CLZ Movies is a subscription app. Its iOS manual lists US $1.99 per month or US $19.99 per year, with a 7-day free trial that rolls into the plan you pick."
   - q: "Should I use a spreadsheet or an app to track my movies?"
     a: "A spreadsheet is free and flexible, and fine for a small collection you rarely shop for. Once you pass about a hundred discs, or you want to check your list in a store, an app that scans barcodes and pulls in covers saves hours and gets used far more."
 ---
 
-The best movie collection app is the one you will actually keep up to date, and on iPhone that comes down to four things: fast barcode scanning, support for the exact edition you own, a free tier big enough to try properly, and a price model you're happy to live with. Five apps are worth a serious look in 2026: My Movies by Blu-ray.com, CLZ Movies, iCollect Movies, My Movies 6 and Movieshelf. Below is how they compare, and which one fits which kind of collector.
+The best movie collection app, the app you use to catalog DVDs, Blu-rays and 4K discs, is the one you will actually keep up to date, and on iPhone that comes down to four things: fast barcode scanning, support for the exact edition you own, a free tier big enough to try properly, and a price model you're happy to live with. Five apps are worth a serious look in 2026: My Movies by Blu-ray.com, CLZ Movies, iCollect Movies, My Movies 6 and Movieshelf. Below is how they compare, and which one fits which kind of collector.
 
 A quick disclosure: we make Movieshelf. Everything said here about the other apps comes from their own App Store listings and help pages as of October 2026, and we've tried to give each one a fair "best for."
 
@@ -124,6 +126,21 @@ Movieshelf is built for collectors who care about *which* copy they own and *whe
 The free plan covers 25 titles in total, across search, barcode scans and Shelf Scan, with unlimited folders and 3 custom fields. Pro unlocks unlimited adding and scanning, unlimited custom fields, collection analytics, custom posters and backdrops, and bulk CSV import and export. It costs $2.99 a month, $14.99 a year, or $44.99 once for lifetime access. There's no free trial, so the free plan is the way to try it. Full details are on the [pricing section](/#pricing).
 
 Movieshelf is an iPhone app, so if you need Android or a desktop editor, CLZ or iCollect is a better fit.
+
+## Looking for movie inventory software or an iCollect Movies alternative?
+
+Any of the five apps above works as movie inventory software: each one scans the barcode, records the format, and lets you search what you own from your phone. What separates them for inventory is the extra detail you can store per disc, and where that data lives.
+
+| If you need to record… | Apps that handle it |
+|---|---|
+| Where each disc is stored | iCollect Movies (storage location field), Movieshelf (shelf location and folders) |
+| What you paid | iCollect Movies (purchase price field); custom fields in CLZ Movies or Movieshelf |
+| Exact edition and box set contents | Movieshelf (editions and box sets as one package) |
+| VHS, LaserDisc or HD DVD alongside discs | iCollect Movies |
+| Digital copies next to physical ones | My Movies 6 |
+| How the whole collection breaks down | Movieshelf (collection stats; analytics with Pro) |
+
+If you're looking for an iCollect Movies alternative, start with why you're leaving. If it's the layered in-app purchases, My Movies by Blu-ray.com is free and Movieshelf has a one-time $44.99 lifetime Pro option. If you rely on VHS or LaserDisc entries, no other app here covers those formats as well, so it may be worth staying. If you're moving a big list, check whether your current app can export a CSV first: Movieshelf Pro can [import a movie list from a CSV file](/blog/import-movie-list-csv/), so you don't rescan every disc.
 
 ## Is a spreadsheet good enough?
 

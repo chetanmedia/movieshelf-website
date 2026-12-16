@@ -120,7 +120,7 @@ Probably not. There are dedicated "lent and borrowed" apps for everyday items, a
 | Separate lending app | Reminders and borrower lists | It's one more list that doesn't know what you own |
 | Your collection catalog | Loans sit on the disc's own entry | Only works if you log every loan |
 
-The catalog wins for collectors because the loan lives where the question gets asked. You search for *Heat*, and instead of "not found" or a shelf address that's wrong, you get "Lent to Sam, December 7." If you track your collection in a sheet today, add *Lent to* and *Lent on* columns next to the format and location; if you use an app, use its location and custom fields.
+The catalog wins for collectors because the loan lives where the question gets asked. You search for *Heat*, and instead of "not found" or a shelf address that's wrong, you get "Lent to Sam, December 7." If you track your collection in a sheet today, add *Lent to* and *Lent on* columns next to the format and location; if you use an app, use its location and custom fields (our [movie collection app comparison](/blog/movie-collection-app/) shows which apps have them).
 
 ## Should you leave a placeholder on the shelf?
 

@@ -83,7 +83,7 @@ There are three common ways to keep that list, and they hold up very differently
 | Spreadsheet | Slow on a phone | If you add the columns | Only if you list them | Only if you type every disc |
 | Collection app with barcode scanning | Yes | Yes | Yes | Yes, if you scan new discs |
 
-A [movie collection spreadsheet](/blog/movie-collection-spreadsheet/) can do the job if you add format and edition columns and use a duplicate-check formula. It works best for a collection that doesn't change much. If you buy discs in person, an app you can search in a few taps is the version you'll actually use.
+A [movie collection spreadsheet](/blog/movie-collection-spreadsheet/) can do the job if you add format and edition columns and use a duplicate-check formula. It works best for a collection that doesn't change much. If you buy discs in person, an app you can search in a few taps is the version you'll actually use; our [movie collection app comparison](/blog/movie-collection-app/) shows which ones scan barcodes and track editions.
 
 {{app-cta}}
 

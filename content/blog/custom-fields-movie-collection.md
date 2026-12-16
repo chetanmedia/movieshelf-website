@@ -50,7 +50,7 @@ Collector forums have asked for these fields for two decades. Media server users
 
 Before adding anything, check what's already there. A custom field that duplicates a built-in one is the fastest way to end up with two answers that disagree.
 
-A good collection app already stores the basics for each title: the film, its year, cover and details, plus the **format** (DVD, Blu-ray or 4K UHD), the **edition** you own, whether it's part of a **box set**, which **folder** it lives in, its **shelf location**, and whether it's on your **watchlist**. In Movieshelf all of those are built in, and our [guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) walks through setting them up.
+A good collection app already stores the basics for each title: the film, its year, cover and details, plus the **format** (DVD, Blu-ray or 4K UHD), the **edition** you own, whether it's part of a **box set**, which **folder** it lives in, its **shelf location**, and whether it's on your **watchlist**. In Movieshelf all of those are built in (see how other apps compare in our [movie collection app guide](/blog/movie-collection-app/)), and our [guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) walks through setting them up.
 
 Custom fields are for everything else: the collector details that differ from one person to the next.
 

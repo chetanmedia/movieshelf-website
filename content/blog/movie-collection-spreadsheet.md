@@ -1,9 +1,9 @@
 ---
 title: "Movie Collection Spreadsheet: Columns, Formulas, When to Switch"
-seoTitle: "Movie Collection Spreadsheet: The Columns That Actually Matter"
-description: "Build a movie collection spreadsheet that works: the 11 columns collectors need, duplicate-check formulas, barcode pitfalls, and when an app beats a sheet."
+seoTitle: "Movie Collection Spreadsheet: Free Template and Columns"
+description: "A free movie collection spreadsheet template for Excel or Google Sheets: the 11 columns collectors need, duplicate-check formulas, and when an app beats it."
 date: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-16
 author: Chetan Nagaraja
 category: Guides
 tags: [movie collection spreadsheet, dvd inventory, google sheets, excel, catalog dvd collection]
@@ -14,6 +14,8 @@ summary: "The 11 columns a disc collector actually needs, the formulas that catc
 faq:
   - q: "What columns should a movie collection spreadsheet have?"
     a: "At minimum: title, year, format, edition, region, barcode, shelf location, date added, price paid, watched and notes. Format and edition are the two most template downloads leave out, and they are what stop you buying the same film twice in a different version."
+  - q: "Is there a free DVD collection spreadsheet template?"
+    a: "Yes. The template in this guide is a header row plus two example rows you copy, paste into Google Sheets or Excel and split into columns. It includes format, edition, region, barcode and shelf columns that generic movie-list templates leave out."
   - q: "Is Google Sheets or Excel better for a DVD inventory?"
     a: "Google Sheets is easier if you want the list on your phone in a store, because it syncs automatically and has a free iPhone app. Excel is stronger offline and for very large files. Both handle dropdowns, filters, duplicate highlighting and pivot tables."
   - q: "Why does my barcode column show numbers like 8.83929E+11?"
@@ -69,6 +71,18 @@ If you collect box sets, add a **Package** column: the name of the set a disc be
 :::tip One row per disc, not per film
 It feels redundant to list *Alien* twice, but a single "Alien" row can't tell you whether you own the 4K, the Blu-ray, or both. Collectors who start with one row per film almost always end up splitting rows later. Edition-level rows are also what [stop you buying duplicate movies](/blog/how-to-stop-buying-duplicate-movies/) when a reissue or box set comes along.
 :::
+
+## Free DVD collection spreadsheet template (copy and paste)
+
+You don't need to download a file. Copy the block below, paste it into cell A1 of a new Google Sheet or Excel workbook, and split it into columns: in Google Sheets use **Data → Split text to columns**, in Excel use **Data → Text to Columns** with comma as the delimiter. You get the eleven collector columns plus a Label and a Package column, with two example rows to overwrite.
+
+```
+Title,Year,Format,Edition,Label,Region,Barcode,Shelf,Package,Date added,Price paid,Watched,Notes
+Alien,1979,4K UHD,Steelbook,20th Century Studios,Free,,Living room · B · 14,,2026-11-08,24.99,Yes,Slipcover kept
+Heat,1995,Blu-ray,Standard,20th Century Studios,A,,Living room · A · 3,,2026-10-02,9.99,Yes,Lent to Sam
+```
+
+Before you add discs, format the Barcode column as plain text so long barcodes keep their leading zeros, and turn Format and Region into dropdowns (setup steps are in the next section). The same columns work as an Excel template for a movie collection; nothing here needs a macro or a paid add-on. If the list outgrows the sheet, keep one row per disc and it can be [imported into a collection app from CSV](/blog/import-movie-list-csv/) later.
 
 ## How do you set up the sheet so it stays clean?
 
