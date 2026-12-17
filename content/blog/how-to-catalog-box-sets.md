@@ -74,7 +74,7 @@ Store the box as one package, list the films inside it, and note the disc count.
 Catalog the box the way it sits on your shelf, and the films the way you search for them.
 :::
 
-The hybrid is what serious collectors have landed on. Collection apps have moved the same way: CLZ, for example, added a choice in 2018 to add a box set as a single entry or as separate movies, because users split hard on the question.
+The hybrid is what serious collectors have landed on. Collection apps have moved the same way: CLZ, for example, added a choice in 2018 to add a box set as a single entry or as separate movies, because users split hard on the question. (We compare how CLZ and Movieshelf handle box sets, pricing and platforms in [CLZ Movies vs Movieshelf](/blog/clz-movies-vs-movieshelf/).)
 
 ## How do you catalog a box set, step by step?
 

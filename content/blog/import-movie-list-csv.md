@@ -146,7 +146,7 @@ Importing the same file twice usually means two copies of everything. Keep a not
 
 {{phone:collection|From rows to a shelf of covers|With Movieshelf Pro, choose Bulk Import CSV from the Import menu to bring in the list you already have. After that, new discs go in by scanning up to 10 barcodes at a time.}}
 
-In Movieshelf, bulk CSV import (and export, so your data is never locked in) is part of Pro, which costs $2.99 a month, $14.99 a year or $44.99 once; there's no free trial. The free plan covers up to 25 titles through search and barcode scanning, which is enough to try the app before you move a big list over. Full details are on the [pricing section](/#pricing).
+In Movieshelf, bulk CSV import (and export, so your data is never locked in) is part of Pro, which costs $2.99 a month, $14.99 a year or $44.99 once; there's no free trial. The free plan covers up to 25 titles through search and barcode scanning, which is enough to try the app before you move a big list over. Full details are on the [pricing section](/#pricing). Coming from another app? Our [CLZ Movies vs Movieshelf guide](/blog/clz-movies-vs-movieshelf/) walks through exporting a CLZ collection as a CSV before its subscription lapses.
 
 ## What should you do after the import?
 

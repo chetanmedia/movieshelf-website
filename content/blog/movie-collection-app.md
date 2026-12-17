@@ -105,7 +105,7 @@ The trade-off is that your collection lives inside Blu-ray.com's ecosystem, and 
 
 CLZ has been making collection software for a long time, and it shows. The app pulls cast, crew and plot details from IMDb, supports custom fields and multiple collections, and syncs through CLZ Cloud so you can also manage your list from a computer.
 
-It is subscription-only: US $1.99 a month or $19.99 a year after a 7-day trial, according to CLZ's own iOS help manual. Collectors who dislike recurring fees tend to mention that first.
+It is subscription-only: US $1.99 a month or $19.99 a year after a 7-day trial, according to CLZ's own iOS help manual. Collectors who dislike recurring fees tend to mention that first. Our head-to-head [CLZ Movies vs Movieshelf comparison](/blog/clz-movies-vs-movieshelf/) covers the five-year cost and how to move a CLZ collection over.
 
 ### iCollect Movies: best for mixed and vintage formats
 
