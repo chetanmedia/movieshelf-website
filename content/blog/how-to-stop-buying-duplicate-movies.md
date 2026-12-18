@@ -97,7 +97,7 @@ Type the first word or two of the film. Ignore the cover art and banners on the 
 ### Look at every result, including box sets
 A good catalog shows the film even if you only own it inside a set. If it turns up in a box set, compare that edition with the one you're holding.
 ### Compare format and edition
-DVD, Blu-ray or 4K UHD? Standard, steelbook, director's cut, boutique label? The barcode on the back identifies the exact release, so different editions of the same film almost always have different numbers.
+DVD, Blu-ray or 4K UHD? Standard, steelbook, director's cut, boutique label? The barcode on the back identifies the exact release, so different editions of the same film almost always have different numbers. Our guide to [looking up a DVD by its barcode](/blog/dvd-barcode-lookup/) shows how to read that number and tell releases apart.
 ### Decide: upgrade, duplicate or skip
 If it's on your upgrade list, buy it. If it adds nothing you care about, put it back. If you're unsure, wait. The disc will still be there or come back on sale.
 :::

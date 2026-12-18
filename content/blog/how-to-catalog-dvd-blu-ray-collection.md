@@ -102,7 +102,7 @@ Whichever you choose, the important rule is **one list**. A spreadsheet on your 
 
 ## Step 3: Scan barcodes in batches
 
-Barcodes are the secret to cataloging quickly. The number on the back of a case identifies that specific release, not just the film. It's usually a 12-digit UPC in North America and a 13-digit EAN in most other markets. That's exactly what you want if you're tracking editions: the steelbook and the standard Blu-ray have different barcodes.
+Barcodes are the secret to cataloging quickly. The number on the back of a case identifies that specific release, not just the film. It's usually a 12-digit UPC in North America and a 13-digit EAN in most other markets. That's exactly what you want if you're tracking editions: the steelbook and the standard Blu-ray have different barcodes. Our [DVD barcode lookup guide](/blog/dvd-barcode-lookup/) explains how to read the number and fix lookups that come back wrong.
 
 A rhythm that works:
 

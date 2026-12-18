@@ -113,7 +113,7 @@ Scan the outer box. That one rule fixes most box set mistakes.
 Sets like trilogy slipcases often hold full retail cases, each with its own barcode. If you scan the slipcase and then the cases inside, your catalog says you own the trilogy twice. Pick the outer box and stop there.
 :::
 
-If you're new to scanning, our guide on [how to catalog a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers the batch workflow in detail.
+If you're new to scanning, our guide on [how to catalog a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers the batch workflow in detail, and our [DVD barcode lookup guide](/blog/dvd-barcode-lookup/) explains what to do when a box set's barcode won't match.
 
 ## How do you catalog a complete series or TV box set?
 
