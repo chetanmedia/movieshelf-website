@@ -68,8 +68,8 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 162 | 2026-12-16 | clz movies | 880 | 35 | clz movies app, movie collector app, movie organizer app | CLZ Movies vs Movieshelf: Which Collection App Fits You? | Guides | done 2026-12-17 |
 | 120 | 2026-12-17 | dvd barcode lookup | 30 | 39 | scan dvd barcode app, upc barcode lookup | How to Look Up a DVD or Blu-ray by Its Barcode | Guides | done 2026-12-18 |
 | 57 | 2026-12-18 | dvd collection for sale | 390 | 28 | — | Buying a DVD Collection in Bulk: What to Check First | Collecting | todo |
-| 42 | 2026-12-19 | godfather 4k vs blu ray | 20 | 5 | — | The Godfather: 4K vs Blu-ray Compared | Formats | todo |
-| 59 | 2026-12-20 | james bond blu ray collection | 590 | 30 | — | Collecting James Bond on Blu-ray and 4K | Collecting | todo |
+| 93 | 2026-12-19 | movie wish list | 320 | 35 | — | How to Build a Movie Wishlist That Saves You Money | Guides | todo |
+| 110 | 2026-12-20 | insurance inventory movie collection *(long-tail)* | — | — | — | How to Inventory Your Movie Collection for Home Insurance | Guides | todo |
 | 60 | 2026-12-21 | where to sell blu rays | 110 | 22 | sell blu rays | Where to Sell Blu-rays and 4K Discs | Collecting | todo |
 | 61 | 2026-12-22 | ps5 blu ray region free | 30 | 26 | — | Is the PS5 Region-Free for Blu-ray and DVD? | Gear | todo |
 | 49 | 2026-12-23 | streaming 4k vs blu ray | 20 | 6 | — | 4K Streaming vs 4K Blu-ray: Bitrate, HDR and Audio Compared | Formats | todo |
@@ -103,7 +103,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 90 | 2027-01-20 | terminator 2 4k vs blu ray | 40 | 26 | — | Terminator 2: 4K vs Blu-ray Compared | Formats | todo |
 | 91 | 2027-01-21 | disney dvd collection | 1900 | 28 | — | Collecting Disney on DVD and Blu-ray: Editions Explained | Collecting | todo |
 | 92 | 2027-01-22 | criterion collection dvd | 3600 | 30 | criterion collection blu ray, criterion collection 4k | Criterion Collection on DVD vs Blu-ray vs 4K: Which to Buy | Collecting | todo |
-| 93 | 2027-01-23 | movie wish list | 320 | 35 | — | How to Build a Movie Wishlist That Saves You Money | Guides | todo |
+| 42 | 2027-01-23 | godfather 4k vs blu ray | 20 | 5 | — | The Godfather: 4K vs Blu-ray Compared | Formats | todo |
 | 94 | 2027-01-24 | horror dvd collection | 720 | 29 | horror blu ray collection | How to Build a Horror Blu-ray Collection | Collecting | todo |
 | 95 | 2027-01-25 | the matrix 4k vs blu ray | 30 | 22 | — | The Matrix: 4K vs Blu-ray Compared | Formats | todo |
 | 96 | 2027-01-26 | digitize dvd collection | 40 | 27 | — | Should You Digitize Your DVD Collection? Pros, Cons and Alternatives | Collecting | todo |
@@ -120,7 +120,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 107 | 2027-02-06 | romantic movie night ideas | 50 | 26 | — | Date Night Movie Ideas From Your Own Collection | Watching | todo |
 | 108 | 2027-02-07 | dolby atmos vs dts x *(long-tail)* | — | — | — | Dolby Atmos vs DTS:X on Blu-ray: What's the Difference? | Formats | todo |
 | 109 | 2027-02-08 | blu ray arrow video | 1000 | 30 | arrow video | Arrow Video Blu-rays: A Collector's Guide | Collecting | todo |
-| 110 | 2027-02-09 | insurance inventory movie collection *(long-tail)* | — | — | — | How to Inventory Your Movie Collection for Home Insurance | Guides | todo |
+| 59 | 2027-02-09 | james bond blu ray collection | 590 | 30 | — | Collecting James Bond on Blu-ray and 4K | Collecting | todo |
 | 111 | 2027-02-10 | blade runner 4k vs blu ray | 40 | 30 | blade runner 2049 4k vs blu ray | Blade Runner: 4K vs Blu-ray Compared | Formats | todo |
 | 112 | 2027-02-11 | pixar blu ray collection | 260 | 28 | — | Collecting Pixar on Blu-ray and 4K | Collecting | todo |
 | 113 | 2027-02-12 | best 4k blu rays | 480 | 28 | best 4k blu rays reddit | The Best 4K Blu-rays for Picture Quality | Formats | todo |

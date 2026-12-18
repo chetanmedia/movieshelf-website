@@ -38,7 +38,7 @@ So the smart move is to sort first, price second and pick a selling channel last
 
 **TL;DR**
 
-1. Know what you own first. Scan or list every disc, including the edition.
+1. Know what you own first. Scan or list every disc, including the edition ([how to catalog a DVD collection](/blog/how-to-catalog-dvd-blu-ray-collection/)).
 2. Sort into three piles: **keep**, **list individually**, **sell as a lot**.
 3. Check eBay **sold** listings (not asking prices) for anything that might be valuable.
 4. Sell valuable discs on eBay, common ones as a local bundle, and leftovers to a buyback app or used store.

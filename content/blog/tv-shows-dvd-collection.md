@@ -106,7 +106,7 @@ Film-shot shows on PAL DVDs usually run at 25 frames per second instead of 24, s
 
 ## How do you catalog a TV show collection?
 
-The catalog is where TV collections usually break. Count every disc and your numbers balloon. Count every show as one item and you lose track of which seasons you have. The fix is the same rule as for [cataloging box sets](/blog/how-to-catalog-box-sets/): one entry per release you own, with the contents listed inside it.
+The catalog is where TV collections usually break. Count every disc and your numbers balloon. Count every show as one item and you lose track of which seasons you have. The fix is the same rule as for [cataloging box sets](/blog/how-to-catalog-box-sets/): one entry per release you own, with the contents listed inside it. If you are starting from scratch, our [step-by-step guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers the whole setup.
 
 :::steps
 ### Make one entry per release

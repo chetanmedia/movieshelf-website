@@ -1,9 +1,9 @@
 ---
 title: "How to Catalog Your DVD and Blu-ray Collection (Step-by-Step Guide)"
-seoTitle: "How to Catalog a DVD & Blu-ray Collection: Step-by-Step Guide"
+seoTitle: "How to Catalog a DVD, Blu-ray and 4K Physical Media Collection"
 description: "Catalog every DVD, Blu-ray and 4K UHD you own in an afternoon. Barcode scanning, edition tracking, shelf systems and how to avoid buying duplicates."
 date: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-18
 author: Chetan Nagaraja
 category: Guides
 tags: [catalog dvd collection, organize blu-ray collection, movie collection app, barcode scanning, 4K UHD]
@@ -20,9 +20,13 @@ faq:
     a: "If you buy imports, yes. DVDs use regions 1 to 6 and Blu-rays use regions A, B and C, so a disc from another market may not play on your player. Most 4K UHD discs are region-free, but it is worth noting the region on any import you own."
   - q: "Should I organize movies alphabetically or by genre?"
     a: "Alphabetical within each format is the easiest system to keep up, because there is only one correct spot for every new disc. Genre shelves look great but force a judgment call every time. If you catalog shelf locations, the order matters less, because search tells you exactly where a disc lives."
+  - q: "What is the best app to catalog a physical media collection?"
+    a: "A collection app that scans barcodes is the fastest way, because it fills in the title, format, edition and cover for you. Movieshelf (iPhone, free for up to 25 titles, with a one-time lifetime Pro option) and CLZ Movies (subscription, with Android and web access) are two common choices for DVD, Blu-ray and 4K collections."
   - q: "How do I stop buying movies I already own?"
     a: "Keep your catalog on your phone and check it in the store, or use an app that warns you when you scan a title you already have. Pair it with a wishlist of the specific editions you are hunting so you can tell a real upgrade from a duplicate."
 ---
+
+To catalog a physical media collection, scan each DVD, Blu-ray and 4K disc's barcode into one collection app (or type it into one spreadsheet), record the exact edition, format and region you own, and give every disc a shelf address. Working shelf by shelf in batches of about ten, most collectors get a few hundred discs into a searchable catalog in an evening.
 
 If you own more than a couple of shelves of discs, you have probably done at least one of these: bought a film you already had, lent out a Blu-ray and forgotten who has it, or spent ten minutes hunting for a case you were sure was "right here." A catalog fixes all three. It also makes your collection more fun to browse, because you start seeing it as a library instead of a wall.
 
@@ -94,7 +98,7 @@ There are really two options: a spreadsheet or a dedicated collection app.
 | Custom fields | Unlimited columns | Depends on the app |
 | Cost | Free | Often free to start, paid for big collections |
 
-Spreadsheets are flexible and fine for a small, stable collection. Once you're past a hundred discs, or you shop for discs in person, an app that scans barcodes saves hours and gets used far more often. If you're staying with a sheet, our [movie collection spreadsheet guide](/blog/movie-collection-spreadsheet/) lists the columns worth having; if you're choosing an app, we compared [five movie collection apps for iPhone](/blog/movie-collection-app/) on scanning, editions and real prices.
+Spreadsheets are flexible and fine for a small, stable collection. Once you're past a hundred discs, or you shop for discs in person, an app that scans barcodes saves hours and gets used far more often. If you're staying with a sheet, our [movie collection spreadsheet guide](/blog/movie-collection-spreadsheet/) lists the columns worth having; if you're choosing an app, we compared [five movie collection apps for iPhone](/blog/movie-collection-app/) on scanning, editions and real prices. Already using CLZ Movies, or weighing it up? Our [CLZ Movies vs Movieshelf comparison](/blog/clz-movies-vs-movieshelf/) covers prices, free plan vs trial, and how to move your list across.
 
 Whichever you choose, the important rule is **one list**. A spreadsheet on your laptop *and* notes on your phone will drift apart within a month.
 
