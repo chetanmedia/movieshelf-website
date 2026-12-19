@@ -73,7 +73,7 @@ You almost never buy a duplicate because you didn't know. You buy it because you
 
 ## How do you check whether you already own a movie?
 
-The check has to be faster than the impulse. If it takes two minutes and a laptop, you'll skip it in a store aisle. A searchable catalog on your phone is the only version that survives real shopping.
+The check has to be faster than the impulse. If it takes two minutes and a laptop, you'll skip it in a store aisle. A searchable catalog on your phone is the only version that survives real shopping. The same goes for bulk lots: our guide to [buying a DVD collection for sale](/blog/buying-dvd-collection-bulk/) shows how to check a box of discs against your shelves before you pay.
 
 There are three common ways to keep that list, and they hold up very differently in a store:
 

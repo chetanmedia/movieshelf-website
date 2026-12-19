@@ -113,7 +113,7 @@ eBay is where collectors search for specific editions, so it's where a rare disc
 
 ### Facebook Marketplace: best for bundles
 
-Local buyers on Marketplace like bulk lots: "40 horror DVDs" or "Complete Marvel Blu-rays" with one photo of the spines. There's no shipping and no fee for local pickup, and the discs leave in one go. Meet somewhere public and take cash or an instant payment app.
+Local buyers on Marketplace like bulk lots: "40 horror DVDs" or "Complete Marvel Blu-rays" with one photo of the spines. There's no shipping and no fee for local pickup, and the discs leave in one go. Meet somewhere public and take cash or an instant payment app. Buyers will open cases and check discs, so it helps to know what they look for; our guide to [buying a DVD collection in bulk](/blog/buying-dvd-collection-bulk/) walks through it from their side.
 
 ### Local stores: fastest cash
 

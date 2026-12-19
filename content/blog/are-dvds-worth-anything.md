@@ -96,7 +96,7 @@ When someone asks what a collection is worth, they usually mean one of three dif
 | **Sold value** | What each disc fetches when you sell it on its own | Middle: about $7.50 per DVD that sells, far more for the best discs | Selling the valuable part of a collection |
 | **Replacement value** | What it would cost to buy the same discs again today | Highest: close to retail for in-print titles, collector prices for out-of-print ones | Insurance after a fire, flood or theft |
 
-The gap between them is large. Northstar quotes $20 to $60 for 50 mainstream DVDs, but replacing those same 50 films after a burst pipe would cost far more. That's why the right number depends on what you're planning to do.
+The gap between them is large. Northstar quotes $20 to $60 for 50 mainstream DVDs, but replacing those same 50 films after a burst pipe would cost far more. That's why the right number depends on what you're planning to do. If you're on the buying side of a bulk deal, our guide to [buying a DVD collection for sale](/blog/buying-dvd-collection-bulk/) shows how to price a lot by its best discs.
 
 {{app-cta}}
 
