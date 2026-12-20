@@ -136,7 +136,7 @@ Scan the barcode before it goes on the shelf, so your catalog is right when the 
 
 {{phone:collection|Know your Criterion shelf before you shop|In Movieshelf, search and filters show every Criterion title you own, by format and edition, so a Blu-ray you already have doesn't turn into a duplicate purchase.}}
 
-A good trick is to keep a custom folder called "Wanted" or "Criterion sale" in your collection app. You'll add to it all year as reviews and announcements come out, and when the sale opens, your list is already sorted.
+A good trick is to keep a custom folder called "Wanted" or "Criterion sale" in your collection app. You'll add to it all year as reviews and announcements come out, and when the sale opens, your list is already sorted. Our guide to [building a movie wish list that saves money](/blog/movie-wishlist/) shows how to write each entry by edition with a price ceiling.
 
 ## What should you buy in the Criterion sale?
 

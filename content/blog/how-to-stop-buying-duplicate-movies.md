@@ -149,7 +149,7 @@ A franchise set released years after the films can quietly repeat titles you alr
 
 Big sales are where checking breaks down. Black Friday this year is November 27, and label sales such as the Criterion and Arrow events work the same way: limited time, long lists and baskets filled in a hurry.
 
-Plan before the sale opens, not during it:
+Plan before the sale opens, not during it. A [movie wish list written by edition and price](/blog/movie-wishlist/) does most of the work, then:
 
 :::checklist Sale-day duplicate defense
 - **Catalog the shelves you buy for most** (4K, Criterion, horror) before the sale starts.

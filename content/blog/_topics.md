@@ -68,7 +68,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 162 | 2026-12-16 | clz movies | 880 | 35 | clz movies app, movie collector app, movie organizer app | CLZ Movies vs Movieshelf: Which Collection App Fits You? | Guides | done 2026-12-17 |
 | 120 | 2026-12-17 | dvd barcode lookup | 30 | 39 | scan dvd barcode app, upc barcode lookup | How to Look Up a DVD or Blu-ray by Its Barcode | Guides | done 2026-12-18 |
 | 57 | 2026-12-18 | dvd collection for sale | 390 | 28 | — | Buying a DVD Collection in Bulk: What to Check First | Collecting | done 2026-12-19 (slug buying-dvd-collection-bulk) |
-| 93 | 2026-12-19 | movie wish list | 320 | 35 | — | How to Build a Movie Wishlist That Saves You Money | Guides | todo |
+| 93 | 2026-12-19 | movie wish list | 320 | 35 | — | How to Build a Movie Wishlist That Saves You Money | Guides | done 2026-12-20 (slug movie-wishlist) |
 | 110 | 2026-12-20 | insurance inventory movie collection *(long-tail)* | — | — | — | How to Inventory Your Movie Collection for Home Insurance | Guides | todo |
 | 60 | 2026-12-21 | where to sell blu rays | 110 | 22 | sell blu rays | Where to Sell Blu-rays and 4K Discs | Collecting | todo |
 | 61 | 2026-12-22 | ps5 blu ray region free | 30 | 26 | — | Is the PS5 Region-Free for Blu-ray and DVD? | Gear | todo |
