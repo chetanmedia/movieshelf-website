@@ -117,7 +117,7 @@ Conditional formatting with the custom formula `=COUNTIFS($A:$A,$A2,$C:$C,$C2)>1
 ### Count by format
 `=COUNTIF(C:C,"4K UHD")` tells you how many 4K discs you own. Repeat for DVD and Blu-ray to see how your collection is shifting.
 ### Total spend
-`=SUM(I:I)` on the price column, or `=SUMIF(C:C,"4K UHD",I:I)` for spend on one format. Useful for budgets and insurance.
+`=SUM(I:I)` on the price column, or `=SUMIF(C:C,"4K UHD",I:I)` for spend on one format. Useful for budgets and for an [insurance inventory of your movie collection](/blog/inventory-movie-collection-for-insurance/).
 ### Owned but unwatched
 Filter Watched to "No" and sort by date added. That's your shelf-of-shame watchlist, oldest first.
 :::

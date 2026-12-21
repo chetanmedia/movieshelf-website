@@ -165,7 +165,7 @@ For where to sell each tier, including buyback apps, local stores and eBay, see 
 
 For insurance, the number that matters is replacement value, not resale value. If a flood ruins 400 discs, you won't be replacing them at a quarter each. You'll be paying close to retail for anything in print and collector prices for anything that isn't.
 
-Most insurers will ask what you owned and what it would cost to replace. A catalog with titles, formats, editions, and ideally purchase prices and photos, makes that conversation much shorter. Check your own policy for how it treats collections and whether high-value items need to be listed separately. If you keep your catalog in an app, export a copy and store it somewhere other than the house the discs are in.
+Most insurers will ask what you owned and what it would cost to replace. A catalog with titles, formats, editions, and ideally purchase prices and photos, makes that conversation much shorter. Check your own policy for how it treats collections and whether high-value items need to be listed separately; our guide to [inventorying your movie collection for insurance](/blog/inventory-movie-collection-for-insurance/) covers what to record, how to photograph shelves and when a rider makes sense. If you keep your catalog in an app, export a copy and store it somewhere other than the house the discs are in.
 
 :::note Exporting a list
 In Movieshelf, bulk CSV export is part of the Pro plan ($2.99/month, $14.99/year or $44.99 lifetime). The free plan covers up to 25 titles. See [pricing](/#pricing) for the full details.
