@@ -71,7 +71,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 93 | 2026-12-19 | movie wish list | 320 | 35 | — | How to Build a Movie Wishlist That Saves You Money | Guides | done 2026-12-20 (slug movie-wishlist) |
 | 110 | 2026-12-20 | inventory movie collection for insurance *(long-tail; was "insurance inventory movie collection")* | — | — | dvd collection insurance, does home insurance cover dvds | How to Inventory Your Movie Collection for Insurance | Guides | done 2026-12-21 |
 | 60 | 2026-12-21 | where to sell blu rays | 110 | 22 | sell blu rays | Where to Sell Blu-rays and 4K Discs | Collecting | todo |
-| 61 | 2026-12-22 | ps5 blu ray region free | 30 | 26 | — | Is the PS5 Region-Free for Blu-ray and DVD? | Gear | todo |
+| 72 | 2026-12-22 | catalog movie collection new year *(long-tail)* | — | — | — | New Year Project: Catalog Your Movie Collection in a Weekend | Guides | todo |
 | 49 | 2026-12-23 | streaming 4k vs blu ray | 20 | 6 | — | 4K Streaming vs 4K Blu-ray: Bitrate, HDR and Audio Compared | Formats | todo |
 | 48 | 2026-12-24 | blu ray slipcover | 260 | 27 | — | Blu-ray Slipcovers: Why Collectors Care and How to Protect Them | Collecting | todo |
 | 64 | 2026-12-25 | kill bill 4k vs blu ray | 10 | 5 | — | Kill Bill: 4K vs Blu-ray Compared | Formats | todo |
@@ -82,7 +82,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 69 | 2026-12-30 | jurassic park 4k vs blu ray | 50 | 21 | — | Jurassic Park: 4K vs Blu-ray Compared | Formats | todo |
 | 70 | 2026-12-31 | nightmare on elm street blu ray collection | 260 | 23 | — | A Nightmare on Elm Street on Blu-ray: Collections Compared | Collecting | todo |
 | 71 | 2027-01-01 | 4k uhd blu ray discs | 1900 | 10 | blu ray 4k uhd movies | How to Tell a 4K UHD Disc From a Blu-ray | Formats | todo |
-| 72 | 2027-01-02 | catalog movie collection new year *(long-tail)* | — | — | — | New Year Project: Catalog Your Movie Collection in a Weekend | Guides | todo |
+| 61 | 2027-01-02 | ps5 blu ray region free | 30 | 26 | — | Is the PS5 Region-Free for Blu-ray and DVD? | Gear | todo |
 | 73 | 2027-01-03 | is disc rot inevitable | 40 | 18 | dvd shelf life, blu ray shelf life, how long does disc rot take | How Long Do DVDs and Blu-rays Last? | Collecting | todo |
 | 74 | 2027-01-04 | 4k blu ray collection | 140 | 28 | — | How to Start a 4K Blu-ray Collection on a Budget | Collecting | todo |
 | 75 | 2027-01-05 | harry potter 4k vs blu ray | 40 | 21 | — | Harry Potter: 4K vs Blu-ray Compared | Formats | todo |

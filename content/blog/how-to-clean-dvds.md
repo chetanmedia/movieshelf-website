@@ -1,7 +1,7 @@
 ---
 title: "How to Clean DVDs, Blu-rays and CDs Safely"
 seoTitle: "How to Clean DVDs, CDs and Blu-rays Without Scratching Them"
-description: "How to clean DVDs and CDs safely: blow off dust, then wipe center to edge with a soft cloth and water or isopropyl alcohol. Plus Blu-ray tips and what to avoid."
+description: "How to clean DVDs and CDs safely: blow off dust, then wipe center to edge with a soft cloth and water or isopropyl alcohol. Blu-ray tips and what to avoid."
 date: 2026-11-12
 updated: 2026-11-12
 author: Chetan Nagaraja

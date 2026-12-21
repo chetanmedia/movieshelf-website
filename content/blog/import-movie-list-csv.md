@@ -1,7 +1,7 @@
 ---
 title: "How to Import Your Movie List From a CSV or Spreadsheet"
 seoTitle: "Import a Movie List CSV Into an App (Without Bad Matches)"
-description: "How to import a movie list CSV into a collection app: the columns to keep, how to export from Excel or Google Sheets, and fixes for wrong matches and lost zeros."
+description: "How to import a movie list CSV into a collection app: the columns to keep, how to export from Excel or Sheets, and fixes for bad matches and lost zeros."
 date: 2026-12-12
 updated: 2026-12-12
 author: Chetan Nagaraja

@@ -1,7 +1,7 @@
 ---
 title: "Are DVDs Worth Anything? How to Value Your Collection"
 seoTitle: "Are DVDs Worth Anything? What Your Collection Is Worth in 2026"
-description: "Are DVDs worth anything? Most fetch a dollar or two in bulk, but some sell for far more. Here's how to value a whole DVD and Blu-ray collection in an afternoon."
+description: "Are DVDs worth anything? Most fetch a dollar or two in bulk, but some sell for far more. Here's how to value a DVD and Blu-ray collection in an afternoon."
 date: 2026-12-11
 updated: 2026-12-11
 author: Chetan Nagaraja

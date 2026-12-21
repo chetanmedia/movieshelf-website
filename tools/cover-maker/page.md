@@ -7,7 +7,7 @@ dek: "Design a replacement cover for a DVD, Blu-ray or 4K case, see it on a 3D c
 description: "Make your own DVD or Blu-ray cover online, free: exact templates for DVD, slim DVD, Blu-ray and 4K cases, a 3D preview and a print-ready PDF to print at home."
 summary: "Design a replacement cover for a DVD, Blu-ray or 4K case and download a print-ready PDF at the exact size."
 order: 3
-updated: 2026-11-30
+updated: 2026-12-21
 faq:
   - q: "What size is a DVD cover?"
     a: "A standard DVD cover is 273 × 183 mm (10.75 × 7.2 in), made of two 129.5 mm panels and a 14 mm spine. Add 3 mm of bleed on every edge if a print shop is cutting it."
@@ -39,6 +39,10 @@ Turn the preview to see the front, spine and back as they will sit on the shelf.
 ### Download and print
 Get the exact-size PDF for a print shop, or the Letter or A4 version with crop marks for a home printer.
 :::
+
+## Blu-ray cover maker: Blu-ray and 4K UHD covers
+
+The same tool works as a Blu-ray cover maker. Choose **Blu-ray** or **4K UHD** for a standard 12 mm case (a 270 × 148 mm cover), **Blu-ray UK** if your case has the thicker 14 mm spine, or **multi-disc** for a 15 mm box set case. Blu-ray covers are shorter than DVD covers (148 mm against 183 mm), so a DVD template won't fit: always pick the case first, then add the artwork. Drop in a front image, type the spine title, check it on the 3D case and download a PDF at the exact size, or on Letter or A4 with crop marks to print at home.
 
 ## Cover sizes for every case
 
