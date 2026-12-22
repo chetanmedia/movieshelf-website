@@ -159,7 +159,7 @@ It depends on the tier. Selling a $1 DVD on its own rarely makes sense once you 
 - **Record what each disc sold for.** It tells you what the rest of your shelf is worth.
 :::
 
-For where to sell each tier, including buyback apps, local stores and eBay, see our guide to [selling DVDs for money](/blog/sell-dvds-for-money/).
+For where to sell each tier, including buyback apps, local stores and eBay, see our guide to [selling DVDs for money](/blog/sell-dvds-for-money/), and for 4K discs and steelbooks, our comparison of [where to sell Blu-rays](/blog/where-to-sell-blu-rays/).
 
 ## What is a DVD collection worth for insurance?
 

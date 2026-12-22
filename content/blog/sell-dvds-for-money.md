@@ -96,7 +96,7 @@ You don't need anything fancy for this. Even if you plan to sell most of it, a f
 
 ## Where is the best place to sell DVDs for money?
 
-Every channel trades money for effort. Here's how the main options compare:
+Every channel trades money for effort. Here's how the main options compare (selling mostly 4K discs and steelbooks? Our guide to [where to sell Blu-rays and 4K discs](/blog/where-to-sell-blu-rays/) compares fees and real store offers):
 
 | Where to sell | Best for | What you get | Effort |
 |---|---|---|---|

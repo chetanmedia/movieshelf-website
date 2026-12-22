@@ -100,7 +100,7 @@ The Dark Knight figures come from TechRadar's 2025 article; the Lord of the Ring
 | Sold-out steelbook on resale sites | Often well above retail | It's a grail you'll never sell |
 | Blu-ray-only steelbook of a 4K film | Cheaper, but no 4K disc | You only want the art |
 
-Sold-out editions are where people overpay. Tom's Guide reported that one sold-out Lord of the Rings steelbook set was reselling for 50% above retail, and the retailer later restocked it. A "sold out" banner on preorder day is not a guarantee the edition is gone for good.
+Sold-out editions are where people overpay. Tom's Guide reported that one sold-out Lord of the Rings steelbook set was reselling for 50% above retail, and the retailer later restocked it. A "sold out" banner on preorder day is not a guarantee the edition is gone for good. If you're on the selling side, thinning out steelbooks you've lost interest in, our guide to [where to sell Blu-rays and 4K discs](/blog/where-to-sell-blu-rays/) compares the fees and offers.
 
 {{app-cta}}
 
