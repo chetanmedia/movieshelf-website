@@ -130,7 +130,7 @@ Create *To shelve* for new arrivals and *Lent to …* for loans, so a disc's loc
 
 {{app-cta}}
 
-If you haven't cataloged your collection yet, do both jobs in one pass. Our step-by-step guide to [cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers scanning in batches; adding a location while each shelf is in front of you costs a few extra seconds.
+If you haven't cataloged your collection yet, do both jobs in one pass. Our step-by-step guide to [cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers scanning in batches; adding a location while each shelf is in front of you costs a few extra seconds. Short on time? Our [weekend cataloging plan](/blog/catalog-movie-collection-weekend/) builds shelf labels into the Friday prep so every disc gets its address as it is scanned.
 
 {{phone:detail|Living room · B3|In Movieshelf, every title can carry a shelf location. Search for a film and its entry tells you which room, unit and shelf to walk to, whatever order that shelf is in.}}
 

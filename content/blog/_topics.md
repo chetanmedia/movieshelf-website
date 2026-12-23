@@ -71,7 +71,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 93 | 2026-12-19 | movie wish list | 320 | 35 | — | How to Build a Movie Wishlist That Saves You Money | Guides | done 2026-12-20 (slug movie-wishlist) |
 | 110 | 2026-12-20 | inventory movie collection for insurance *(long-tail; was "insurance inventory movie collection")* | — | — | dvd collection insurance, does home insurance cover dvds | How to Inventory Your Movie Collection for Insurance | Guides | done 2026-12-21 |
 | 60 | 2026-12-21 | where to sell blu rays | 110 | 22 | sell blu rays | Where to Sell Blu-rays and 4K Discs | Collecting | done 2026-12-22 |
-| 72 | 2026-12-22 | catalog movie collection new year *(long-tail)* | — | — | — | New Year Project: Catalog Your Movie Collection in a Weekend | Guides | todo |
+| 72 | 2026-12-22 | catalog movie collection in a weekend *(long-tail; was "catalog movie collection new year")* | — | — | catalog movie collection new year, how long to catalog dvd collection | New Year Project: Catalog Your Movie Collection in a Weekend | Guides | done 2026-12-23 (slug catalog-movie-collection-weekend) |
 | 49 | 2026-12-23 | streaming 4k vs blu ray | 20 | 6 | — | 4K Streaming vs 4K Blu-ray: Bitrate, HDR and Audio Compared | Formats | todo |
 | 48 | 2026-12-24 | blu ray slipcover | 260 | 27 | — | Blu-ray Slipcovers: Why Collectors Care and How to Protect Them | Collecting | todo |
 | 64 | 2026-12-25 | kill bill 4k vs blu ray | 10 | 5 | — | Kill Bill: 4K vs Blu-ray Compared | Formats | todo |

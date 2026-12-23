@@ -162,7 +162,7 @@ A good rule of thumb: under about 100 discs and no in-store shopping, a spreadsh
 
 ## How to choose and set up your app in one evening
 
-Don't overthink the choice. Install two candidates, run the same small test on both, and keep the one that feels faster.
+Don't overthink the choice. Install two candidates, run the same small test on both, and keep the one that feels faster. Once you have picked one, our guide to [cataloging your movie collection in a weekend](/blog/catalog-movie-collection-weekend/) gets the whole collection into it.
 
 :::steps
 ### Pick five tricky discs

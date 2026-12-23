@@ -242,7 +242,7 @@ Roughly, with barcode scanning:
 - 2,000+ discs | 14 | a weekend
 :::
 
-The best trick for a big collection is to start with the shelf you browse most. Even a partial catalog is immediately useful, and the momentum carries you through the rest.
+The best trick for a big collection is to start with the shelf you browse most. Even a partial catalog is immediately useful, and the momentum carries you through the rest. If you want a schedule for the big push, our [plan to catalog your movie collection in a weekend](/blog/catalog-movie-collection-weekend/) breaks it into Friday prep, two scanning sessions and a Sunday cleanup.
 
 ## Frequently asked questions
 
