@@ -1,7 +1,7 @@
 ---
 title: "Buying a DVD Collection for Sale: What to Check First"
 seoTitle: "DVD Collection for Sale? What to Check Before You Buy the Lot"
-description: "Found a DVD collection for sale? Check discs against cases, surfaces, rental copies, regions and duplicates before you pay. A 15-minute inspection plan inside."
+description: "Found a DVD collection for sale? Check discs against cases, surfaces, rental copies, regions and duplicates before you pay. A 15-minute inspection plan."
 date: 2026-12-19
 updated: 2026-12-19
 author: Chetan Nagaraja

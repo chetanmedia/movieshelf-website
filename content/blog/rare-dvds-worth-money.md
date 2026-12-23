@@ -1,7 +1,7 @@
 ---
 title: "Rare DVDs Worth Money: What Collectors Actually Pay For"
 seoTitle: "Rare DVDs Worth Money: Titles, Prices and How to Spot Them"
-description: "Which rare DVDs are worth money? See the out-of-print titles and box sets collectors pay for, how to confirm you own the valuable edition, and how to price it."
+description: "Which rare DVDs are worth money? See out-of-print titles and box sets collectors pay for, how to confirm you own the valuable edition, and how to price it."
 date: 2026-11-05
 updated: 2026-11-05
 author: Chetan Nagaraja

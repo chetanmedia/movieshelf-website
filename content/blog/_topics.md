@@ -72,12 +72,12 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 110 | 2026-12-20 | inventory movie collection for insurance *(long-tail; was "insurance inventory movie collection")* | — | — | dvd collection insurance, does home insurance cover dvds | How to Inventory Your Movie Collection for Insurance | Guides | done 2026-12-21 |
 | 60 | 2026-12-21 | where to sell blu rays | 110 | 22 | sell blu rays | Where to Sell Blu-rays and 4K Discs | Collecting | done 2026-12-22 |
 | 72 | 2026-12-22 | catalog movie collection in a weekend *(long-tail; was "catalog movie collection new year")* | — | — | catalog movie collection new year, how long to catalog dvd collection | New Year Project: Catalog Your Movie Collection in a Weekend | Guides | done 2026-12-23 (slug catalog-movie-collection-weekend) |
-| 49 | 2026-12-23 | streaming 4k vs blu ray | 20 | 6 | — | 4K Streaming vs 4K Blu-ray: Bitrate, HDR and Audio Compared | Formats | todo |
+| 67 | 2026-12-23 | movie collection year in review *(long-tail)* | — | — | — | Your Collection's Year in Review: Stats Worth Tracking | Guides | todo |
 | 48 | 2026-12-24 | blu ray slipcover | 260 | 27 | — | Blu-ray Slipcovers: Why Collectors Care and How to Protect Them | Collecting | todo |
 | 64 | 2026-12-25 | kill bill 4k vs blu ray | 10 | 5 | — | Kill Bill: 4K vs Blu-ray Compared | Formats | todo |
 | 65 | 2026-12-26 | what stores still sell dvds | 90 | 29 | does best buy still sell dvds, does walmart still sell dvds, does target still sell dvds | Where to Buy DVDs and Blu-rays in 2026 | Collecting | todo |
 | 66 | 2026-12-27 | how much to sell dvds for at yard sale | 70 | 25 | — | How to Price DVDs and Blu-rays at a Yard Sale | Collecting | todo |
-| 67 | 2026-12-28 | movie collection year in review *(long-tail)* | — | — | — | Your Collection's Year in Review: Stats Worth Tracking | Guides | todo |
+| 49 | 2026-12-28 | streaming 4k vs blu ray | 20 | 6 | — | 4K Streaming vs 4K Blu-ray: Bitrate, HDR and Audio Compared | Formats | todo |
 | 68 | 2026-12-29 | anime blu ray collection | 90 | 26 | anime blu ray, 4k anime blu ray, anime dvd collection | Starting an Anime Blu-ray Collection | Collecting | todo |
 | 69 | 2026-12-30 | jurassic park 4k vs blu ray | 50 | 21 | — | Jurassic Park: 4K vs Blu-ray Compared | Formats | todo |
 | 70 | 2026-12-31 | nightmare on elm street blu ray collection | 260 | 23 | — | A Nightmare on Elm Street on Blu-ray: Collections Compared | Collecting | todo |

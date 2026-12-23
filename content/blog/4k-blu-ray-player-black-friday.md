@@ -1,7 +1,7 @@
 ---
 title: "4K Blu-ray Player Black Friday: What's a Real Deal in 2026"
 seoTitle: "4K Blu-ray Player Black Friday 2026: Deals Checked Nov 23"
-description: "4K Blu-ray player Black Friday guide: 2026 list prices, what counts as a real deal, the upscaling-player trap, and a wishlist plan so you never buy a duplicate."
+description: "4K Blu-ray player Black Friday guide: list prices, what counts as a real deal, the upscaling-player trap, and a wishlist plan so you never buy a duplicate."
 date: 2026-11-20
 updated: 2026-11-23
 author: Chetan Nagaraja

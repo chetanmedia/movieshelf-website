@@ -1,6 +1,6 @@
 ---
 title: "Organize Movies by Genre or Alphabetically? How to Decide"
-seoTitle: "Alphabetical vs Genre vs Director: Movie Shelving Compared"
+seoTitle: "How to Organize Movies: Alphabetical, Genre or Director?"
 description: "Should you organize movies by genre or alphabetically? Alphabetical, genre and director shelving compared, plus rules for cross-genre films and a hybrid."
 date: 2026-12-13
 updated: 2026-12-13

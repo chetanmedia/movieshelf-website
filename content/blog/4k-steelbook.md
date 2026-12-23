@@ -1,7 +1,7 @@
 ---
 title: "Collecting 4K Steelbooks: Editions, Prices and Pitfalls"
 seoTitle: "4K Steelbook Collecting: Editions, Prices and Pitfalls"
-description: "How to start a 4K steelbook collection: telling 4K from Blu-ray-only steelbooks, what they cost, where to buy them in 2026 and the mistakes new collectors make."
+description: "How to start a 4K steelbook collection: telling 4K from Blu-ray-only steelbooks, what they cost, where to buy them in 2026 and mistakes new collectors make."
 date: 2026-12-14
 updated: 2026-12-14
 author: Chetan Nagaraja
