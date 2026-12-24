@@ -147,7 +147,7 @@ const footer = cats => `<footer class="foot"><div class="wrap">
     <div><b>App</b><a href="/#scan">Barcode scanning</a><a href="/#organize">Organize your shelf</a><a href="/#boxsets">Box sets</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a></div>
     <div><b>Blog</b><a href="/blog/">All articles</a>${cats.map(c => `<a href="/blog/category/${slugify(c)}/">${esc(c)}</a>`).join('')}<a href="/rss.xml">RSS feed</a></div>
     <div><b>Free tools</b>${TOOLS_LINKS()}<a href="/tools/">All tools</a></div>
-    <div><b>Company</b><a href="${SITE.appStoreUrl}" target="_blank" rel="noopener">App Store</a><a href="/privacy/">Privacy Policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use</a></div>
+    <div><b>Company</b><a href="${SITE.appStoreUrl}" target="_blank" rel="noopener">App Store</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="/refunds/">Refunds</a><a href="mailto:thisischetan.media@gmail.com">Contact</a></div>
   </div>
   <p class="legal">© ${new Date().getFullYear()} Movieshelf · Made by ${esc(SITE.author.name)}. Movie titles and artwork belong to their respective owners. Apple, the Apple logo, App Store and iPhone are trademarks of Apple Inc.</p>
 </div></footer>

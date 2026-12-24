@@ -9,6 +9,8 @@ public/robots.txt
 public/llms.txt
 .DS_Store
 public/privacy/
+public/terms/
+public/refunds/
 public/tools/
 # downloaded from TMDB at build time
 data/tmdb/
