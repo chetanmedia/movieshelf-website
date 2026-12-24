@@ -118,7 +118,7 @@ Tiers matter most during a sale, when you have thirty tabs open and a budget. De
 - Box sets you'd buy only at a very low price
 :::
 
-A simple budget rule works well: total the must-have tier before a sale starts. If the total is more than you planned to spend, move entries down until it fits, rather than cutting them at the checkout.
+A simple budget rule works well: total the must-have tier before a sale starts. If the total is more than you planned to spend, move entries down until it fits, rather than cutting them at the checkout. Last year's total spend, from a quick [movie collection year in review](/blog/movie-collection-year-in-review/), is a realistic starting point for that budget.
 
 ## When should you buy from your wish list?
 

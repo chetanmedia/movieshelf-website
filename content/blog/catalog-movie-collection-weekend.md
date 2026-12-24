@@ -156,7 +156,7 @@ Sunday afternoon turns a big list into a trustworthy one. Tick these off as you 
 
 The backup is worth doing even if you never need it. A copy of your catalog also doubles as a [home inventory](https://www.tdi.texas.gov/tips/home-inventory.html) if you ever have to make an insurance claim.
 
-After the weekend, one habit keeps the catalog alive: **new disc, new entry, same day**. Scan it before it goes on the shelf, and the list never drifts.
+After the weekend, one habit keeps the catalog alive: **new disc, new entry, same day**. Scan it before it goes on the shelf, and the list never drifts. Next December, that up-to-date list makes a [movie collection year in review](/blog/movie-collection-year-in-review/) a one-evening job.
 
 ## Do you need a paid app to do this?
 

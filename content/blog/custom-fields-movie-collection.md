@@ -84,6 +84,8 @@ Here are twelve fields worth considering, with example values you can copy as th
 | Paid | 24.99 | Totals for insurance, budgets and selling | Insurance and resale |
 | Bought | 2026-11 | Track spending by month and find receipts | Budget-minded collectors |
 
+*Paid* and *Bought* together are what turn a list into a [year in review for your collection](/blog/movie-collection-year-in-review/): filter by year, then total what you added and what it cost.
+
 If you're unsure what a field like *HDR* should hold, our explainer on [HDR10 vs Dolby Vision](/blog/hdr10-vs-dolby-vision/) covers the formats you'll see on a 4K case.
 
 :::pullquote
