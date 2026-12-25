@@ -3,7 +3,7 @@ title: "How to Catalog Your DVD and Blu-ray Collection (Step-by-Step Guide)"
 seoTitle: "How to Catalog a DVD, Blu-ray and 4K Physical Media Collection"
 description: "Catalog every DVD, Blu-ray and 4K UHD you own in an afternoon. Barcode scanning, edition tracking, shelf systems and how to avoid buying duplicates."
 date: 2026-10-22
-updated: 2026-12-18
+updated: 2026-12-25
 author: Chetan Nagaraja
 category: Guides
 tags: [catalog dvd collection, organize blu-ray collection, movie collection app, barcode scanning, 4K UHD]
@@ -21,7 +21,7 @@ faq:
   - q: "Should I organize movies alphabetically or by genre?"
     a: "Alphabetical within each format is the easiest system to keep up, because there is only one correct spot for every new disc. Genre shelves look great but force a judgment call every time. If you catalog shelf locations, the order matters less, because search tells you exactly where a disc lives."
   - q: "What is the best app to catalog a physical media collection?"
-    a: "A collection app that scans barcodes is the fastest way, because it fills in the title, format, edition and cover for you. Movieshelf (iPhone, free for up to 25 titles, with a one-time lifetime Pro option) and CLZ Movies (subscription, with Android and web access) are two common choices for DVD, Blu-ray and 4K collections."
+    a: "A collection app that scans barcodes is the fastest way, because it fills in the title, format, edition and cover for you. Movieshelf (iPhone and Android, 3 titles to try, then Pro with a one-time lifetime option) and CLZ Movies (subscription, with Android and web access) are two common choices for DVD, Blu-ray and 4K collections."
   - q: "How do I stop buying movies I already own?"
     a: "Keep your catalog on your phone and check it in the store, or use an app that warns you when you scan a title you already have. Pair it with a wishlist of the specific editions you are hunting so you can tell a real upgrade from a duplicate."
 ---

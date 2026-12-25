@@ -3,7 +3,7 @@ title: "DVD Barcode Lookup: How to Identify Any DVD or Blu-ray"
 seoTitle: "DVD Barcode Lookup: Find Any DVD or Blu-ray by Its UPC"
 description: "A DVD barcode lookup turns the UPC on the case into the exact title and edition. How to scan or type it, why lookups fail, and how to fix a bad match."
 date: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-25
 author: Chetan Nagaraja
 category: Guides
 tags: [dvd barcode lookup, upc barcode lookup, scan dvd barcode app, blu-ray barcode, catalog dvd collection]
@@ -170,7 +170,7 @@ Some discs need a slightly different approach:
 
 ## How much does a barcode scanning app cost?
 
-It varies a lot by app, from free and ad-supported to yearly subscriptions. Movieshelf's free plan includes barcode scanning for up to 25 titles in total, which is enough to try the workflow on your favorite shelf. [Movieshelf Pro](/#pricing) unlocks unlimited scanning for $2.99 a month, $14.99 a year or $44.99 once for lifetime access, and adds bulk CSV import and export if you're moving an existing list across. There's no free trial; the free plan simply has no time limit.
+It varies a lot by app, from free and ad-supported to yearly subscriptions. Movieshelf lets you scan 3 of your own titles to try the workflow first. [Movieshelf Pro](/#pricing) unlocks unlimited scanning for $2.99 a month, $14.99 a year or $44.99 once for lifetime access, and adds bulk CSV import and export if you're moving an existing list across. New subscribers to the yearly plan get a 3-day free trial.
 
 ## Frequently asked questions
 

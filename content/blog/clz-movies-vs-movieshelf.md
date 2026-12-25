@@ -1,38 +1,38 @@
 ---
 title: "CLZ Movies vs Movieshelf: Which Collection App Fits You?"
 seoTitle: "CLZ Movies vs Movieshelf: Price, Features and Fit (2026)"
-description: "CLZ Movies vs Movieshelf compared: subscription vs lifetime pricing, free plan vs 7-day trial, barcode scanning, platforms, and how to switch your collection."
+description: "CLZ Movies vs Movieshelf compared: subscription vs lifetime pricing, 7-day vs 3-day trials, barcode scanning, platforms, and how to switch your collection."
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-25
 author: Chetan Nagaraja
 category: Guides
 tags: [clz movies, clz movies app, clz movies alternative, movie collector app, movie organizer app, movie collection app]
 keyword: clz movies
 cover: images/clz-movies-vs-movieshelf.jpg
 coverAlt: "Typographic card reading CLZ Movies vs Movieshelf, with a subscription price next to a one-time lifetime price"
-summary: "CLZ Movies is a mature, subscription-only app with IMDb data, Android and web access. Movieshelf is an iPhone app with a free plan and a lifetime Pro option, built around editions and shelf locations. Here's how to pick, and how to switch."
+summary: "CLZ Movies is a mature, subscription-only app with IMDb data, Android and web access. Movieshelf is an iPhone and Android app you can try with 3 titles, with a lifetime Pro option, built around editions and shelf locations. Here's how to pick, and how to switch."
 faq:
   - q: "Is CLZ Movies free?"
     a: "No. CLZ Movies is a subscription app with a 7-day free trial that rolls into the plan you choose. CLZ's iOS manual lists US $1.99 a month or $19.99 a year, and the app needs an active subscription to keep working."
   - q: "Does CLZ Movies have a lifetime or one-time purchase?"
     a: "Not on its App Store listing, which offers only monthly and yearly subscriptions. If you want to pay once, Movieshelf Pro has a $44.99 lifetime option alongside $2.99 a month and $14.99 a year."
   - q: "Is CLZ Movies available on Android?"
-    a: "Yes. CLZ Movies runs on iPhone, iPad and Android, and CLZ Cloud syncs your collection between devices. Movieshelf is iPhone-only, so on Android CLZ is the better fit of the two."
+    a: "Yes. CLZ Movies runs on iPhone, iPad and Android, and CLZ Cloud syncs your collection between devices. Movieshelf also runs on iPhone and Android, so both work if you switch phones; CLZ adds iPad and a web view."
   - q: "What is a good CLZ Movies alternative for iPhone?"
-    a: "Movieshelf is a good fit if you want a free plan instead of a trial, a one-time lifetime price, and a catalog built around exact editions, box sets and shelf locations. If you mainly want free barcode tracking tied to Blu-ray.com, My Movies by Blu-ray.com is another option."
+    a: "Movieshelf is a good fit if you want a one-time lifetime price instead of a yearly subscription, and a catalog built around exact editions, box sets and shelf locations. If you mainly want free barcode tracking tied to Blu-ray.com, My Movies by Blu-ray.com is another option."
   - q: "Can I move my CLZ Movies collection to Movieshelf?"
     a: "Yes, through a CSV file. CLZ's manual documents an Export to Text/CSV option, and Movieshelf Pro can bulk-import a CSV. Export while your CLZ subscription is still active, then import a small test batch and check the matches before moving the rest."
   - q: "Does Movieshelf have a free trial?"
-    a: "No. Movieshelf has a free plan instead: up to 25 titles in total with barcode scanning, unlimited folders and 3 custom fields, with no time limit. Pro unlocks unlimited titles, CSV import and export, and analytics."
+    a: "Yes, on the yearly plan. You can add up to 3 of your own titles first, and new subscribers to the $14.99 yearly plan get a 3-day free trial. Pro unlocks unlimited titles, CSV import and export, and analytics."
 ---
 
-CLZ Movies is a long-running, subscription-only collection app (about $20 a year after a 7-day trial) with official IMDb data, Android and iPad support, and cloud sync. Movieshelf is an iPhone-only app with a free plan for 25 titles and a Pro upgrade you can buy once for $44.99, built around tracking the exact edition you own and the shelf it sits on. Pick CLZ if you need Android, a web view or the deepest film data; pick Movieshelf if you'd rather not pay every year and care most about editions, box sets and shelf locations.
+CLZ Movies is a long-running, subscription-only collection app (about $20 a year after a 7-day trial) with official IMDb data, Android and iPad support, and cloud sync. Movieshelf is an iPhone and Android app you can try with 3 titles, with a Pro upgrade you can buy once for $44.99, built around tracking the exact edition you own and the shelf it sits on. Pick CLZ if you need iPad, a web view or the deepest film data; pick Movieshelf if you'd rather not pay every year and care most about editions, box sets and shelf locations.
 
 Both apps scan barcodes and both will catalog a few hundred discs in an evening. The real differences are price model, platforms and what each app treats as the center of your collection.
 
 :::stats
 - 7 days | CLZ Movies free trial | then a subscription is required
-- 25 | titles on Movieshelf's free plan | no time limit
+- 3 | titles to try Movieshelf | then Pro, with a 3-day trial on yearly
 - $44.99 | Movieshelf Pro lifetime | one payment, no renewals
 :::
 
@@ -41,7 +41,7 @@ Both apps scan barcodes and both will catalog a few hundred discs in an evening.
 **TL;DR**
 
 - **CLZ Movies:** subscription only ($1.99 a month or $19.99 a year in CLZ's iOS manual), iPhone, iPad and Android, IMDb-licensed data, CLZ Cloud sync and sharing.
-- **Movieshelf:** iPhone only, free for up to 25 titles, Pro at $2.99 a month, $14.99 a year or $44.99 lifetime, with batch barcode scanning, editions, box sets and shelf locations.
+- **Movieshelf:** iPhone and Android, 3 titles to try, Pro at $2.99 a month, $14.99 a year (3-day free trial) or $44.99 lifetime, with batch barcode scanning, editions, box sets and shelf locations.
 - **Switching:** export a CSV from CLZ *before* your subscription lapses, then bulk-import it with Movieshelf Pro.
 
 </div>
@@ -67,10 +67,10 @@ The catch is the price model. CLZ Movies is subscription-only: the 7-day trial r
 
 | | CLZ Movies | Movieshelf |
 |---|---|---|
-| Price | $1.99/month or $19.99/year (CLZ iOS manual) | Free plan; Pro $2.99/month, $14.99/year or $44.99 lifetime |
-| Try before paying | 7-day trial, then a subscription | Free plan for up to 25 titles, no trial |
+| Price | $1.99/month or $19.99/year (CLZ iOS manual) | Pro $2.99/month, $14.99/year or $44.99 lifetime |
+| Try before paying | 7-day trial, then a subscription | 3 titles to try, then a 3-day trial on the yearly plan |
 | One-time purchase | No | Yes, $44.99 lifetime Pro |
-| Platforms | iPhone, iPad, Android; separate web product | iPhone |
+| Platforms | iPhone, iPad, Android; separate web product | iPhone and Android |
 | Film data | IMDb license plus CLZ Core | Title, year, format and cover details filled in when you scan or search |
 | Barcode scanning | Queue or one-by-one, typed codes, external scanners | Batch import of up to 10 barcodes at a time |
 | Formats | DVD, Blu-ray, 4K UHD | DVD, Blu-ray, 4K UHD |
@@ -115,7 +115,7 @@ Both apps store format and edition details, and both handle box sets. The differ
 - Built around the exact edition and its shelf location
 - Box sets stored as one package with every film inside
 - Watchlist and "what to watch" picks from your own discs
-- Free plan, or Pro for $44.99 once
+- Try 3 titles, or Pro for $44.99 once
 :::
 
 {{phone:detail|One disc, one exact address|Each entry in Movieshelf records the format and edition you own and the shelf it lives on, so search tells you "Shelf B, slot 14," not just "you own it."}}
@@ -127,7 +127,7 @@ If your collection is heavy on multi-film sets, our guide to [cataloging box set
 Run through these. Whichever column gets more ticks is probably your app.
 
 :::checklist Pick CLZ Movies if...
-- You (or someone sharing the catalog) use **Android** or want an **iPad** app
+- You (or someone sharing the catalog) want an **iPad** app or a web view
 - You want to **share your list online** or view it on several devices
 - **IMDb data**, ratings and full cast lists matter to you
 - You already **use another CLZ app** and like how it works
@@ -177,13 +177,13 @@ Even after you switch, keep the exported file. It's a free, app-independent back
 
 :::takeaways
 - **CLZ Movies** is subscription-only (about $20 a year) but runs on iPhone, iPad and Android, with IMDb data and cloud sync.
-- **Movieshelf** is iPhone-only, free for 25 titles, and Pro can be bought once for $44.99.
+- **Movieshelf** runs on iPhone and Android, lets you try 3 titles, and Pro can be bought once for $44.99.
 - Over five years, lifetime Pro costs less than half of CLZ's yearly plan at current US prices.
 - To switch, **export a CSV from CLZ first**, then bulk-import it with Movieshelf Pro.
 :::
 
 ## Try Movieshelf on one shelf first
 
-The easiest way to decide is to scan a real shelf. Movieshelf's free plan covers 25 titles with batch barcode scanning, so you can see how editions, box sets and shelf locations feel before paying anything, and keep CLZ running until you're sure.
+The easiest way to decide is to scan a real shelf. Movieshelf lets you add 3 of your own titles with barcode scanning, and the yearly plan starts with a 3-day free trial, so you can see how editions, box sets and shelf locations feel before paying, and keep CLZ running until you're sure.
 
 {{app-cta-end}}

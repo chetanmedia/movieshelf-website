@@ -85,11 +85,11 @@ export const storeBadge = (src = 'blog') => `<a class="store" href="${SITE.appSt
 
 function appCta(kind) {
   if (kind === 'end') return `<aside class="cta-end" aria-label="Get Movieshelf">
-    <div><span class="eyebrow"><i></i>Movieshelf for iPhone</span><h2 class="cta-h">Your whole collection, <em>one scan at a time.</em></h2>
-    <p>Scan barcodes in batches of ten, track editions and formats, and know which shelf every disc lives on. Free for your first 50 titles.</p>
+    <div><span class="eyebrow"><i></i>Movieshelf for iPhone and Android</span><h2 class="cta-h">Your whole collection, <em>one scan at a time.</em></h2>
+    <p>Scan barcodes in batches of ten, track editions and formats, and know which shelf every disc lives on. Try it with 3 of your own titles.</p>
     ${storeBadge('blog-end')}</div></aside>`;
   return `<aside class="cta-card" aria-label="Get Movieshelf"><span class="cta-icon">${LOGO}</span>
-    <div><b>Catalog your discs with Movieshelf</b><p>Scan up to 10 barcodes in one pass, track DVD, Blu-ray and 4K UHD editions, and find any disc's shelf in seconds. Free to start on iPhone.</p></div>
+    <div><b>Catalog your discs with Movieshelf</b><p>Scan up to 10 barcodes in one pass, track DVD, Blu-ray and 4K UHD editions, and find any disc's shelf in seconds. Try it with 3 titles on iPhone or Android.</p></div>
     ${storeBadge('blog-inline')}</aside>`;
 }
 
@@ -412,15 +412,15 @@ export function llms(posts) {
 
 > ${SITE.description}
 
-Movieshelf is an iPhone app (iOS 15.1 or later) for people who collect physical movies. Key facts:
+Movieshelf is an iPhone (iOS 15.1 or later) and Android app for people who collect physical movies. Key facts:
 
 - Catalogs DVD, Blu-ray and 4K UHD discs by scanning the barcode on the case, searching by title, or importing a CSV list.
 - Queues up to 10 barcodes in one scan pass, then imports them together.
 - Tracks editions, box sets, formats, audio, subtitles, custom fields and notes for each disc.
 - Records the shelf location of every disc and warns before you add a film you already own.
 - Collections (folders), Watchlist and Wishlist.
-- Free plan: search and add up to 50 titles, scan up to 50 barcodes, unlimited collection folders, up to 3 custom fields.
-- Movieshelf Pro: $2.99/month, $14.99/year or $44.99 lifetime (US prices). Unlocks unlimited search, add and barcode scanning, unlimited custom fields, collection analytics, custom posters and backdrops, bulk CSV import and export, and priority support.
+- Try first: add up to 3 of your own titles, then choose Pro. People who joined while there was a free plan keep it.
+- Movieshelf Pro: $2.99/month, $14.99/year (3-day free trial for new subscribers) or $44.99 lifetime (US prices). Unlocks unlimited search, add and barcode scanning, unlimited custom fields, collection analytics, custom posters and backdrops, bulk CSV import and export, and priority support.
 - Download for iPhone: ${SITE.appStoreUrl}
 - Download for Android: ${SITE.playStoreUrl}
 
