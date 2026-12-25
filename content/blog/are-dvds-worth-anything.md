@@ -141,7 +141,7 @@ Yes, often more than the title does. Collectors buying a specific edition want i
 - Discs showing signs of [disc rot](/blog/disc-rot/)
 :::
 
-A missing slipcover can take a noticeable chunk off a boutique release, and a box set missing one disc is mostly worth whatever its remaining parts fetch. It's also worth fixing what you can: a [replacement case](/blog/dvd-case-replacement/) costs little and makes a disc look cared for in photos.
+A missing slipcover can take a noticeable chunk off a boutique release (our [Blu-ray slipcover guide](/blog/blu-ray-slipcovers/) covers which slips matter most and how to keep them sharp), and a box set missing one disc is mostly worth whatever its remaining parts fetch. It's also worth fixing what you can: a [replacement case](/blog/dvd-case-replacement/) costs little and makes a disc look cared for in photos.
 
 :::warning Don't price from asking prices
 eBay is full of common DVDs listed at $40 that will never sell. Only completed sales tell you what buyers pay. If a disc has no sold listings at all, treat it as Common until you find evidence otherwise.

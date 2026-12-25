@@ -143,7 +143,7 @@ Not every case is a standard keep case, and the edge cases are where people buy 
 :::
 
 - **Eco cases.** Many studio Blu-rays and 4K discs ship in lighter cases with holes cut in the plastic. They work, but they flex and the sleeve tears easily. A standard case of the same thickness is a straight swap.
-- **Slipcovers.** The slipcover was sized around the original case. Same-thickness replacements slide in cleanly; anything thicker crushes the slip's edges over time.
+- **Slipcovers.** The slipcover was sized around the original case. Same-thickness replacements slide in cleanly; anything thicker crushes the slip's edges over time. See our guide to [caring for Blu-ray slipcovers](/blog/blu-ray-slipcovers/) for storage and protector tips.
 - **Steelbooks.** A dented steelbook can't be "re-cased." If the disc tray inside cracks, some collectors move the disc into a plain case and store the steel separately. Our guide to [what a steelbook is](/blog/what-is-a-steelbook/) covers how to protect them.
 - **Box sets.** Digipaks and fold-out trays are specific to each release. Replacement trays rarely match, so a cracked digipak is usually a "live with it or find another copy" situation.
 

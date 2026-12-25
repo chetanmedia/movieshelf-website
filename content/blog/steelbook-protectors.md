@@ -148,7 +148,7 @@ A protector only helps if it goes on cleanly. Dust trapped between a sleeve and 
 - Store protected steelbooks upright and snug, never stacked in a loose pile
 :::
 
-The same storage rules apply with or without protectors: keep them upright, out of direct sun and out of damp rooms. Our guide to [how to store DVDs](/blog/how-to-store-dvds/) covers temperature and humidity for every kind of case.
+The same storage rules apply with or without protectors: keep them upright, out of direct sun and out of damp rooms. Our guide to [how to store DVDs](/blog/how-to-store-dvds/) covers temperature and humidity for every kind of case, and our guide to [Blu-ray slipcovers](/blog/blu-ray-slipcovers/) explains how to store and sleeve slipped cases without crushing the card.
 
 ## Is it worth protecting your whole steelbook collection?
 
