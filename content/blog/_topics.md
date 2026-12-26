@@ -74,7 +74,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 72 | 2026-12-22 | catalog movie collection in a weekend *(long-tail; was "catalog movie collection new year")* | — | — | catalog movie collection new year, how long to catalog dvd collection | New Year Project: Catalog Your Movie Collection in a Weekend | Guides | done 2026-12-23 (slug catalog-movie-collection-weekend) |
 | 67 | 2026-12-23 | movie collection year in review *(long-tail)* | — | — | — | Your Collection's Year in Review: Stats Worth Tracking | Guides | done 2026-12-24 (slug movie-collection-year-in-review) |
 | 48 | 2026-12-24 | blu ray slipcover | 260 | 27 | — | Blu-ray Slipcovers: Why Collectors Care and How to Protect Them | Collecting | done 2026-12-25 (slug blu-ray-slipcovers) |
-| 97 | 2026-12-25 | organize collection across multiple rooms *(long-tail)* | — | — | — | How to Organize a Collection Across Multiple Rooms | Organizing | todo |
+| 97 | 2026-12-25 | organize movie collection across multiple rooms *(long-tail; was "organize collection across multiple rooms")* | — | — | — | How to Organize a Movie Collection Across Multiple Rooms | Organizing | done 2026-12-26 (slug organize-movie-collection-multiple-rooms) |
 | 65 | 2026-12-26 | what stores still sell dvds | 90 | 29 | does best buy still sell dvds, does walmart still sell dvds, does target still sell dvds | Where to Buy DVDs and Blu-rays in 2026 | Collecting | todo |
 | 66 | 2026-12-27 | how much to sell dvds for at yard sale | 70 | 25 | — | How to Price DVDs and Blu-rays at a Yard Sale | Collecting | todo |
 | 49 | 2026-12-28 | streaming 4k vs blu ray | 20 | 6 | — | 4K Streaming vs 4K Blu-ray: Bitrate, HDR and Audio Compared | Formats | todo |

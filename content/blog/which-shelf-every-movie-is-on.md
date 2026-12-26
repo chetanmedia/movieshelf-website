@@ -26,7 +26,7 @@ faq:
 
 The easiest way to track which shelf every movie is on is to **give each shelf a short address, label it, and record that address on every disc in your catalog**. An address like *Living room · B3* (unit B, shelf 3) is precise enough to walk straight to, and alphabetical order within the shelf handles the last few inches. Skip slot numbers: they break the moment you add a new disc in the middle.
 
-Most guides to organizing a collection stop at "alphabetize it." That works until the collection spills into a second room, a closet of boxes or a binder, or until someone else in the house goes looking for *Heat*. This guide is the location layer on top of whatever shelving order you already use.
+Most guides to organizing a collection stop at "alphabetize it." That works until the collection spills into a second room, a closet of boxes or a binder, or until someone else in the house goes looking for *Heat*. This guide is the location layer on top of whatever shelving order you already use. If you're still deciding what belongs in which room, start with our plan for [organizing a movie collection across multiple rooms](/blog/organize-movie-collection-multiple-rooms/).
 
 :::stats
 - 3 | parts to a good shelf address | room · unit · shelf

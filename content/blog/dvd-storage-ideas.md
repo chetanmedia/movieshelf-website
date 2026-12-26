@@ -119,7 +119,7 @@ Out of sight shouldn't mean out of the house. Attics and garages swing between h
 
 ## How do you store a large DVD or Blu-ray collection?
 
-Past 800 discs, furniture choice becomes a capacity problem. These are the systems collectors keep coming back to.
+Past 800 discs, furniture choice becomes a capacity problem. These are the systems collectors keep coming back to. Once the collection outgrows one room, our plan for [organizing a movie collection across multiple rooms](/blog/organize-movie-collection-multiple-rooms/) helps you decide which discs go where.
 
 :::cards
 ### 12. Shallow bookcases with extra shelves

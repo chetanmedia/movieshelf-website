@@ -196,7 +196,7 @@ A–E, F–L, M–R, S–Z on the floor or a table, then fine-sort each group. I
 ### Shelve with slack and label the shelves
 Leave space at the end of each shelf and stick small letters or numbers on the shelf edges, like *A, B, C*. The free [shelf label maker](/tools/shelf-labels/) prints matching shelf-edge strips and DVD or Blu-ray dividers for each section.
 ### Record where everything lives
-As each shelf fills, note its location in your catalog: *Living room · Shelf B*. This is what keeps the system useful later, and our guide to [tracking which shelf every movie is on](/blog/which-shelf-every-movie-is-on/) shows how to label shelves, boxes and binders so those addresses never go stale.
+As each shelf fills, note its location in your catalog: *Living room · Shelf B*. This is what keeps the system useful later, and our guide to [tracking which shelf every movie is on](/blog/which-shelf-every-movie-is-on/) shows how to label shelves, boxes and binders so those addresses never go stale. If your discs already live in more than one room, our guide to [organizing a movie collection across multiple rooms](/blog/organize-movie-collection-multiple-rooms/) shows how to give each room one job and one sort rule.
 :::
 
 {{phone:collection|Every disc, every shelf|In Movieshelf, custom folders and a shelf location on each title mean search tells you which shelf a disc is on, whatever order the shelf itself is in.}}
