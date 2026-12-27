@@ -76,7 +76,7 @@ Total disc sales are a mix of cheap DVDs, which are collapsing, and premium 4K a
 
 As a mass-market product, it already has. In 2015 US disc sales were worth $6.1 billion. In 2025 they were $870 million, roughly 1.4% of all home entertainment spending, while subscription streaming made up 92.4%. Most households no longer buy discs at all.
 
-The retail picture reflects that. Netflix shut down its DVD-by-mail service in September 2023, and [Best Buy stopped selling movies on disc in 2024](https://www.cbsnews.com/news/best-buy-dvd-blu-ray-discs-stop-selling), saying "the way we watch movies and TV shows is much different today." Walk into a big-box store and the disc aisle is a fraction of what it was.
+The retail picture reflects that. Netflix shut down its DVD-by-mail service in September 2023, and [Best Buy stopped selling movies on disc in 2024](https://www.cbsnews.com/news/best-buy-dvd-blu-ray-discs-stop-selling), saying "the way we watch movies and TV shows is much different today." Walk into a big-box store and the disc aisle is a fraction of what it was. Our guide to [what stores still sell DVDs and Blu-rays](/blog/what-stores-still-sell-dvds/) tracks where you can still buy discs, including Best Buy's return to new 4K releases.
 
 :::versus What's shrinking | What's growing
 - Cheap new-release DVDs

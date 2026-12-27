@@ -131,7 +131,7 @@ Boutique labels and their retailers run sales on a fairly predictable schedule. 
 | Vinegar Syndrome | "Halfway to Black Friday" in May, and Black Friday | 50% off or more |
 | Kino Lorber | Several sales a year | Varies by sale |
 
-Our [Criterion Collection sale calendar](/blog/criterion-collection-sale/) has this year's exact dates and what each sale includes. Criterion keeps its current offers on its [official sale page](https://www.criterion.com/sale).
+Our [Criterion Collection sale calendar](/blog/criterion-collection-sale/) has this year's exact dates and what each sale includes. Criterion keeps its current offers on its [official sale page](https://www.criterion.com/sale). For everything else, our rundown of [what stores still sell DVDs and Blu-rays](/blog/what-stores-still-sell-dvds/) shows which retailers still stock discs in person and which have moved online.
 
 Here's what that looks like for a typical Criterion title at its usual list price:
 
