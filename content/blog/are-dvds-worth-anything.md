@@ -154,7 +154,7 @@ It depends on the tier. Selling a $1 DVD on its own rarely makes sense once you 
 :::checklist Before you sell
 - **Pull the Keep tier first.** Anything you'd rewatch, that isn't streaming, or has a version only on disc.
 - **List the Check tier individually.** Discs with consistent sold prices of about $10 or more.
-- **Sell the Common tier as one lot.** A local bundle, a trade-in app or a used store.
+- **Sell the Common tier as one lot.** A local bundle, a trade-in app, a used store or a yard sale (see [how to price DVDs at a yard sale](/blog/yard-sale-dvd-prices/)).
 - **Photograph complete sets with every disc visible.** Buyers want to see nothing is missing.
 - **Record what each disc sold for.** It tells you what the rest of your shelf is worth.
 :::

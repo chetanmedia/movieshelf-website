@@ -107,6 +107,8 @@ Every channel trades money for effort. Here's how the main options compare (sell
 | Yard sale or flea market | Big piles, zero shipping | Small amounts per disc, in cash | Medium: one day of selling |
 | Pawn shops | Last resort | Lowest offers | Low |
 
+Going the yard sale route? Our guide to [how much to sell DVDs for at a yard sale](/blog/yard-sale-dvd-prices/) has a price chart by format and the bundle deals that clear a table.
+
 ### eBay: best for valuable discs
 
 eBay is where collectors search for specific editions, so it's where a rare disc gets its real price. The trade-off is cost: eBay's [final value fee](https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822) for most Movies & TV sales is 15.3% of the total, plus a per-order fee of $0.30 to $0.40. You also have to photograph, list and ship each disc. That is worth it for a $25 out-of-print box set and not for a $2 DVD.

@@ -125,7 +125,7 @@ The top offer was about four times the lowest for exactly the same discs. Two le
 
 ### Flea markets and yard sales
 
-For common discs, a table at a flea market or a yard sale clears volume. Sellers on the DVD Talk forum report asking around **$3–$4 per Blu-ray** and **$1–$2 per DVD**, and warn that collectors pass over any case with a missing disc. Keep box sets together rather than splitting them.
+For common discs, a table at a flea market or a yard sale clears volume. Sellers on the DVD Talk forum report asking around **$3–$4 per Blu-ray** and **$1–$2 per DVD**, and warn that collectors pass over any case with a missing disc. Keep box sets together rather than splitting them. Our [yard sale pricing guide for DVDs and Blu-rays](/blog/yard-sale-dvd-prices/) covers sign prices, bundle deals and which discs to pull before the sale.
 
 :::warning Decluttr no longer buys discs
 Older guides still list Decluttr as the easy option. It closed its US business in 2025 and doesn't buy DVDs, Blu-rays, CDs or games anymore. There's no direct buyback app replacing it, so for common discs your realistic choices are a local store, a bundle or a flea market.
