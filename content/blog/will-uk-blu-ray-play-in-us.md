@@ -3,7 +3,7 @@ title: "Will UK Blu-rays Play in the US? Region B, 4K and DVDs Explained"
 seoTitle: "Will UK Blu-rays Play in the US? Region B Import Guide"
 description: "Will UK Blu-rays play in the US? Only if the disc is region-free. Learn how to check Region B, why UK 4K discs always work, and what to do about UK DVDs."
 date: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-28
 author: Chetan Nagaraja
 category: Formats
 tags: [will uk blu ray play in us, uk blu ray region, region b blu ray, import blu rays, 4K UHD, region free]
@@ -168,7 +168,7 @@ Here's a routine that keeps an import collection under control:
 - Keep a wishlist of UK editions you're waiting to see on 4K or a US release.
 :::
 
-Start with your imports: [scan their barcodes into Movieshelf](/#scan) in batches of up to 10, and the free plan covers your first 25 titles.
+Start with your imports: [scan their barcodes into Movieshelf](/#scan) in batches of up to 10. You can try it with 3 of your own titles, then [Pro](/#pricing) covers the rest of your collection.
 
 ## Frequently asked questions
 

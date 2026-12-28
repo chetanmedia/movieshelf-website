@@ -3,7 +3,7 @@ title: "Can a Blu-ray Player Play DVDs? Compatibility Explained"
 seoTitle: "Can a Blu-ray Player Play DVDs? Yes, With 3 Catches"
 description: "Can a Blu-ray player play DVDs? Yes, and 4K players and consoles do too. Here's what the region, CD, burned-disc and upscaling catches mean for your shelf."
 date: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-28
 author: Chetan Nagaraja
 category: Gear
 tags: [can a blu ray player play dvds, blu ray vs dvd player, 4k blu ray player dvd, ps5 dvd, region codes, upscaling]
@@ -172,7 +172,7 @@ Write it down once so you never have to dig the case out to check again.
 
 {{phone:collection|DVDs, Blu-rays and 4K in one list|Movieshelf records the format of every disc you own, so you can filter your collection down to just the DVDs and see what your new player needs to handle.}}
 
-In Movieshelf, the free plan includes 3 custom fields, so "Region" can be one of them. Add discs by [scanning barcodes](/#scan) in batches of up to 10, and each import's region stays on record from then on.
+In Movieshelf, add a custom field called "Region" (Pro unlocks unlimited custom fields). Add discs by [scanning barcodes](/#scan) in batches of up to 10, and each import's region stays on record from then on. You can try it with 3 of your own titles before choosing [Pro](/#pricing).
 
 :::checklist Before you retire the DVD player
 - Every Region 2/4 DVD has a plan (region-free player or keep the old one)

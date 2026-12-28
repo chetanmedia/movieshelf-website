@@ -3,7 +3,7 @@ title: "DVD Region Code 1 Explained: Regions 1–8, 0 and Region-Free"
 seoTitle: "Region 1 DVD: What It Means and Where It Plays (Map)"
 description: "Region 1 DVD means the disc is made for the US, Canada and Bermuda. See the full DVD region map from 0 to 8 and check if an import will play on your player."
 date: 2026-10-30
-updated: 2026-12-14
+updated: 2026-12-28
 author: Chetan Nagaraja
 category: Formats
 tags: [dvd region code 1, dvd region code, dvd region code 2, dvd region code for us, dvd region code 0, region free dvd, pal vs ntsc]
@@ -178,7 +178,7 @@ Once you own even a handful of imports, you'll want to know which discs play whe
 
 {{phone:detail|Every edition, its own details|In Movieshelf each disc is stored as the edition you own, with its format and shelf location. Add a custom field such as "Region" or "PAL/NTSC" so imports are easy to filter.}}
 
-The free plan includes three custom fields, which is enough for region, video system and player; our guide to [which custom fields are worth tracking](/blog/custom-fields-movie-collection/) shows how to keep their values consistent. If you're cataloging hundreds of imports, [Movieshelf Pro](/#pricing) unlocks unlimited custom fields. For a full setup walkthrough, see [how to catalog a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/).
+Three custom fields cover it: region, video system and player. Our guide to [which custom fields are worth tracking](/blog/custom-fields-movie-collection/) shows how to keep their values consistent. Try Movieshelf with 3 of your own titles first; [Movieshelf Pro](/#pricing) unlocks unlimited custom fields and scanning for the rest of your imports. For a full setup walkthrough, see [how to catalog a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/).
 
 ## Frequently asked questions
 

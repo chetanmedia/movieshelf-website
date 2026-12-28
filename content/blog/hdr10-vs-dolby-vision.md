@@ -3,7 +3,7 @@ title: "HDR10 vs Dolby Vision on 4K Blu-ray: What's the Difference?"
 seoTitle: "HDR10 vs Dolby Vision on 4K Blu-ray: Which Is Better?"
 description: "HDR10 vs Dolby Vision on 4K Blu-ray: static vs dynamic metadata, what your player and TV need, how discs fall back and when Dolby Vision is worth it."
 date: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-28
 author: Chetan Nagaraja
 category: Formats
 tags: [hdr10 vs dolby vision, dolby vision blu ray, hdr10, hdr10+, 4k uhd, ultra hd blu-ray]
@@ -171,7 +171,7 @@ A few fields that pay off for 4K collectors:
 - Shelf location, so you can grab your demo discs fast
 :::
 
-The free plan includes three custom fields, enough for HDR format, audio and a note (see [custom fields for movie collectors](/blog/custom-fields-movie-collection/) for naming tips). Pro unlocks unlimited custom fields and collection analytics; see [pricing](/#pricing). For a full setup, our [guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers editions, shelf addresses and more.
+Three custom fields are enough for HDR format, audio and a note (see [custom fields for movie collectors](/blog/custom-fields-movie-collection/) for naming tips). You can try Movieshelf with 3 of your own titles; Pro unlocks unlimited custom fields and collection analytics; see [pricing](/#pricing). For a full setup, our [guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers editions, shelf addresses and more.
 
 ## Frequently asked questions
 
