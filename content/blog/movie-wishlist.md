@@ -80,7 +80,7 @@ Every entry needs four things. Anything more is a bonus.
 The edition column is the one people skip, and it's the one that costs the most. A standard Blu-ray, a 4K steelbook and a limited boutique box of the same film can differ in price by $50 or more, and only one of them is the copy you actually want.
 
 :::tip Write it the way the store lists it
-Copy the edition name exactly as the label or retailer writes it ("Limited Edition", "Collector's Edition", "4K UHD + Blu-ray"). It makes searching faster and avoids buying a similar-looking reissue.
+Copy the edition name exactly as the label or retailer writes it ("Limited Edition", "Collector's Edition", "4K UHD + Blu-ray"). It makes searching faster and avoids buying a similar-looking reissue. If the film exists in more than one version, name the cut too; our guide to [director's cut vs extended edition](/blog/directors-cut-vs-extended-edition/) shows how to check which cut a release includes.
 :::
 
 {{app-cta}}

@@ -144,7 +144,7 @@ Use *2026-11*, the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) order. It 
 :::
 
 :::warning Don't put edition details in a field
-Steelbook, 4K + Blu-ray combo and director's cut belong in the **edition** your catalog already stores, not a custom field. Duplicating them means two places to update and, sooner or later, two answers that don't match.
+Steelbook, 4K + Blu-ray combo and director's cut belong in the **edition** your catalog already stores, not a custom field (our guide to [director's cut vs extended edition](/blog/directors-cut-vs-extended-edition/) explains how to check which cut a disc actually holds). Duplicating them means two places to update and, sooner or later, two answers that don't match.
 :::
 
 ## Should custom fields go on the film or the edition?
