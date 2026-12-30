@@ -62,7 +62,7 @@ This is the first question every TV collector hits, and forum threads have argue
 - Big up-front cost, and a damaged disc can be hard to replace
 :::
 
-A practical approach used by plenty of collectors: buy a complete series box for shows you love start to finish, and single seasons for shows that peaked early. Nobody needs the final season of every long-running sitcom.
+A practical approach used by plenty of collectors: buy a complete series box for shows you love start to finish, and single seasons for shows that peaked early. Nobody needs the final season of every long-running sitcom. Anime series add another wrinkle, since many arrive in split part sets; our [anime Blu-ray collection guide](/blog/anime-blu-ray-collection/) explains how to buy and catalog those.
 
 :::tip Watch for slim reissues
 Studios often reissue season sets in slimmer cases. If you already own seasons 1 to 3 in thick cases, seasons 4 onward in slim cases will look mismatched on the shelf. Record the packaging in your catalog so you know which version you're missing.

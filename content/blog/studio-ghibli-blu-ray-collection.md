@@ -144,7 +144,7 @@ A steelbook favorite with collectors, and the easiest Miyazaki film to love on a
 Isao Takahata's watercolor masterpiece, and the best argument for owning the Takahata films too.
 :::
 
-Then add the Takahata and non-Miyazaki films that casual fans tend to miss: *Only Yesterday*, *Pom Poko*, *Whisper of the Heart*, *When Marnie Was There* and *Ocean Waves*. These are often the cheapest discs in the GKIDS store.
+Then add the Takahata and non-Miyazaki films that casual fans tend to miss: *Only Yesterday*, *Pom Poko*, *Whisper of the Heart*, *When Marnie Was There* and *Ocean Waves*. These are often the cheapest discs in the GKIDS store. If Ghibli turns into a wider habit, our guide to [starting an anime Blu-ray collection](/blog/anime-blu-ray-collection/) covers the other US labels and which anime films are on 4K.
 
 ## How do you organize a Studio Ghibli shelf?
 
