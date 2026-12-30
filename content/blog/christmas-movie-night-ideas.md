@@ -3,7 +3,7 @@ title: "Christmas Movie Night Ideas: 25 Themes From Your Own Shelf"
 seoTitle: "25 Christmas Movie Night Ideas (Double Features & Themes)"
 description: "25 Christmas movie night ideas built from discs you already own: family double features, classics, action-movie Christmases and collector-only themes."
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Watching
 tags: [christmas movie night ideas, christmas movie marathon, holiday movie night, christmas vacation 4k vs blu ray, physical media]
@@ -215,6 +215,6 @@ A 4K UHD disc needs a 4K UHD player or a compatible console, and a Region B Blu-
 
 ## Pick your theme tonight
 
-Choose one idea, pull two or three discs and stack them in order. That's all a great Christmas movie night needs. If you want next year's planning to take thirty seconds, catalog your holiday shelf now: scan the barcodes, drop the titles into a Christmas folder, and the lineup will be waiting. Movieshelf is free for your first 25 titles, and [Pro](/#pricing) removes the limit.
+Choose one idea, pull two or three discs and stack them in order. That's all a great Christmas movie night needs. If you want next year's planning to take thirty seconds, catalog your holiday shelf now: scan the barcodes, drop the titles into a Christmas folder, and the lineup will be waiting. You can try Movieshelf with 3 of your own titles, and [Pro](/#pricing) removes the limit.
 
 {{app-cta-end}}

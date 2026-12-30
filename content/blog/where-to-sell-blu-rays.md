@@ -1,9 +1,9 @@
 ---
 title: "Where to Sell Blu-rays and 4K Discs (Best Places Compared)"
 seoTitle: "Where to Sell Blu-rays and 4K UHD Discs: Best Places Compared"
-description: "Where to sell Blu-rays and 4K discs for the most money: eBay, Mercari, Facebook Marketplace, local stores and flea markets compared, with real fees and offers."
+description: "Where to sell Blu-rays and 4K discs for the most money: eBay, Mercari, Facebook Marketplace, local stores and flea markets compared, with real fees."
 date: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Collecting
 tags: [where to sell blu rays, sell blu rays, sell 4k blu rays, sell steelbooks, used blu ray stores, blu-ray]

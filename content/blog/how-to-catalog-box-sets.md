@@ -3,7 +3,7 @@ title: "How to Catalog Box Sets and Multi-Disc Editions"
 seoTitle: "How to Catalog Box Sets: Count, Scan and Shelve Multi-Disc Sets"
 description: "How to catalog box sets without messing up your counts: one entry or many, which barcode to scan, bonus discs, TV seasons and split sets, step by step."
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Organizing
 tags: [box sets, blu-ray box set, complete series dvd, catalog movie collection, multi-disc editions]
@@ -141,7 +141,7 @@ These are the extras that quietly break a catalog if you ignore them.
 - **Booklets, art cards and posters:** list them in the packaging details. Collectors check for these when buying used sets, so they matter if you ever sell.
 
 :::tip Use a custom field for disc count
-If your catalog doesn't track discs, add a custom field called "Discs" to your box set entries. It's a small addition that makes spotting a missing disc instant. Movieshelf's free plan includes 3 custom fields, and [Pro](/#pricing) makes them unlimited.
+If your catalog doesn't track discs, add a custom field called "Discs" to your box set entries. It's a small addition that makes spotting a missing disc instant. In Movieshelf, [Pro](/#pricing) gives you unlimited custom fields, and you can try the app with 3 of your own titles first.
 :::
 
 ## What if you split a set or own a film twice?

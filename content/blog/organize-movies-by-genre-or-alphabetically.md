@@ -3,7 +3,7 @@ title: "Organize Movies by Genre or Alphabetically? How to Decide"
 seoTitle: "How to Organize Movies: Alphabetical, Genre or Director?"
 description: "Should you organize movies by genre or alphabetically? Alphabetical, genre and director shelving compared, plus rules for cross-genre films and a hybrid."
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Organizing
 tags: [organize movies by genre, alphabetical movie collection, organize blu-ray collection, shelving, genre shelves, director shelves]
@@ -174,7 +174,7 @@ Some ways collectors set this up:
 - **A custom field for the second genre.** Record *Sci-Fi* on *Alien* even though it lives on the horror island, or record which genre section you chose so the tie-break is decided once. Our guide to [custom fields for movie collections](/blog/custom-fields-movie-collection/) suggests how to name values so they stay consistent.
 - **Filter by format** when you want a 4K-only night, without rearranging anything.
 
-Movieshelf's free plan includes unlimited folders and 3 custom fields; see how [organizing works](/#organize).
+Movieshelf gives you custom folders and custom fields (unlimited with Pro), and you can try it with 3 of your own titles; see how [organizing works](/#organize).
 
 ## How do you switch systems without losing a weekend?
 

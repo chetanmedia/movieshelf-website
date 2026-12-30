@@ -3,7 +3,7 @@ title: "Collecting 4K Steelbooks: Editions, Prices and Pitfalls"
 seoTitle: "4K Steelbook Collecting: Editions, Prices and Pitfalls"
 description: "How to start a 4K steelbook collection: telling 4K from Blu-ray-only steelbooks, what they cost, where to buy them in 2026 and mistakes new collectors make."
 date: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Collecting
 tags: [4k steelbook, steelbook collection, steelbook movies, 4K UHD, how to start a steelbook collection, are steelbooks worth collecting]
@@ -177,7 +177,7 @@ Fields worth recording for each one:
 
 {{phone:collection|Every edition, one list|Movieshelf keeps your standard 4K and your 4K steelbook as separate entries. A custom folder for steelbooks keeps them together, and custom fields handle details like "Sealed" or "Retailer".}}
 
-In Movieshelf, the free plan covers up to 25 titles with three custom fields, which is enough to try the system on your steelbook shelf. [Pro](/#pricing) ($2.99/month, $14.99/year or $44.99 lifetime) unlocks unlimited titles, unlimited custom fields and collection analytics.
+In Movieshelf, you can add 3 of your own titles to try the system on your steelbook shelf. [Pro](/#pricing) ($2.99/month, $14.99/year (3-day free trial on yearly for new subscribers) or $44.99 lifetime) unlocks unlimited titles, unlimited custom fields and collection analytics.
 
 ## Frequently asked questions
 

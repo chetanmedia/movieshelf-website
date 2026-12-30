@@ -3,7 +3,7 @@ title: "Movie Collection Year in Review: 10 Stats Worth Tracking"
 seoTitle: "Movie Collection Year in Review: Stats Collectors Should Track"
 description: "Do a movie collection year in review in one evening: the 10 stats worth counting, how to count box sets and rebuys, and the numbers that shape next year."
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Guides
 tags: [movie collection year in review, collection stats, dvd collection, blu-ray collection, 4K UHD, shelf audit]
@@ -118,7 +118,7 @@ One on what you bought, one on what you watched, one on what changes next year. 
 
 {{phone:collection|The whole year, filtered|Search, filters and collection stats show what you own by format. A custom field for purchase price and a watched note on each entry cover the rest of the count.}}
 
-In Movieshelf, collection stats show how your collection breaks down by format, and search and filters narrow it to what you need. Custom fields hold the extra details such as purchase price, purchase date or label; the free plan includes three, which is exactly what this review needs. [Pro](/#pricing) adds unlimited custom fields, collection analytics, and bulk CSV export if you'd rather run the totals in a spreadsheet. Our guide to [custom fields for movie collectors](/blog/custom-fields-movie-collection/) suggests names and values that keep these fields consistent.
+In Movieshelf, collection stats show how your collection breaks down by format, and search and filters narrow it to what you need. Custom fields hold the extra details such as purchase price, purchase date or label; three are exactly what this review needs. [Pro](/#pricing) gives you unlimited custom fields, collection analytics, and bulk CSV export if you'd rather run the totals in a spreadsheet. Our guide to [custom fields for movie collectors](/blog/custom-fields-movie-collection/) suggests names and values that keep these fields consistent.
 
 ## What does a finished year in review look like?
 

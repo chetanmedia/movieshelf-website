@@ -3,7 +3,7 @@ title: "Replacement Blu-ray Cases in Australia: Sizes and Where to Buy"
 seoTitle: "Replacement Blu-ray Cases Australia: Sizes and Where to Buy"
 description: "Replacement Blu-ray cases in Australia: exact sizes in mm, which cases fit local Blu-ray, 4K and DVD releases, and where Aussie collectors can buy them."
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Collecting
 tags: [replacement blu ray cases australia, blu ray cases australia, replacement dvd cases australia, blu ray case size mm, 4K UHD case, Imprint Films]
@@ -167,7 +167,7 @@ Here's what a typical mixed Australian shelf looks like after a re-case. The hig
 
 Once you start swapping cases, it's easy to forget which copies still have original packaging. That matters if you ever sell, trade or insure the collection. Add a note to the entry the day you swap it, plus where the old case is stored if you kept it.
 
-{{phone:detail|Record the swap on the disc|A custom field like "Case: replaced Dec 2026, original in drawer 2" keeps the history with the edition you own. Movieshelf's free plan includes 3 custom fields, and Pro unlocks unlimited ones.}}
+{{phone:detail|Record the swap on the disc|A custom field like "Case: replaced Dec 2026, original in drawer 2" keeps the history with the edition you own. Movieshelf Pro gives you unlimited custom fields.}}
 
 If you're re-casing a whole shelf, it's also a good moment to check your shelf order. Our guide to [organizing a collection](/#organize) covers layouts that leave room to grow.
 

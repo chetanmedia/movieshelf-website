@@ -1,9 +1,9 @@
 ---
 title: "TV Show DVD Collection: How to Collect and Catalog Every Season"
 seoTitle: "TV Shows DVD Collection: Seasons vs Complete Series Sets"
-description: "Build a TV shows DVD collection that stays organized: seasons vs complete series sets, DVD vs Blu-ray, music edits, and how to catalog and shelve every season."
+description: "Build a TV shows DVD collection that stays organized: seasons vs complete sets, DVD vs Blu-ray, music edits, and how to catalog and shelve every season."
 date: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Organizing
 tags: [tv shows dvd collection, complete series dvd, tv show blu-ray, box sets, catalog movie collection]
@@ -130,7 +130,7 @@ Here's what those fields look like for a small TV collection:
 
 {{phone:collection|Every show in its own folder|In Movieshelf, custom folders can hold a whole show's seasons together, and each release gets its own shelf location. Custom fields are a good place for season numbers and episode counts.}}
 
-On the free plan you get 3 custom fields, which covers seasons, episodes and discs. Pro unlocks unlimited custom fields if you want to track uncut status, music and packaging too (see [pricing](/#pricing)).
+Three custom fields cover seasons, episodes and discs. Movieshelf Pro unlocks unlimited custom fields if you want to track uncut status, music and packaging too (see [pricing](/#pricing)).
 
 ## How should you shelve TV series?
 

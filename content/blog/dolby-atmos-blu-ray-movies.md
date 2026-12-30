@@ -3,7 +3,7 @@ title: "The Best Dolby Atmos Blu-ray Movies to Show Off Your System"
 seoTitle: "Best Dolby Atmos Blu-ray Movies: 12 Demo Discs and Scenes"
 description: "The best Dolby Atmos Blu-ray movies for testing your speakers, with the scene to cue up on each disc, which edition has Atmos, and how to make sure it plays."
 date: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Formats
 tags: [dolby atmos blu ray movies, dolby atmos blu ray, best dolby atmos blu ray movies, demo discs, 4k uhd, home theater]
@@ -167,7 +167,7 @@ The fix is to record the audio format with each edition. In Movieshelf, every en
 - Shelf location, so the demo discs are easy to grab
 :::
 
-The free plan includes three custom fields, plenty for audio, HDR format and a demo-scene note; Pro unlocks unlimited custom fields and collection analytics (see [pricing](/#pricing)). Our [guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers the full setup, and if you also track picture formats, see [HDR10 vs Dolby Vision](/blog/hdr10-vs-dolby-vision/).
+Three custom fields cover audio, HDR format and a demo-scene note; Movieshelf Pro unlocks unlimited custom fields and collection analytics, and you can try the app with 3 of your own titles first (see [pricing](/#pricing)). Our [guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) covers the full setup, and if you also track picture formats, see [HDR10 vs Dolby Vision](/blog/hdr10-vs-dolby-vision/).
 
 ## Frequently asked questions
 

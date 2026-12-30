@@ -3,7 +3,7 @@ title: "31 Halloween Movie Night Ideas From Your Own Shelf"
 seoTitle: "31 Halloween Movie Night Ideas (Themes & Double Features)"
 description: "31 Halloween movie night ideas built from films you already own: family double features, classic monsters, horror marathons and collector-only themes."
 date: 2026-10-23
-updated: 2026-10-23
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Watching
 tags: [halloween movie night ideas, horror movie marathon ideas, spooky movie night ideas, double features, physical media]
@@ -215,6 +215,6 @@ Not every player handles every disc. A 4K UHD disc needs a 4K UHD player or a co
 
 ## Pick your theme tonight
 
-Choose one idea from this list, pull two or three discs, and stack them in order. That's all a great Halloween movie night needs. If you want the planning to take thirty seconds next year, catalog your horror shelf now: scan the barcodes, drop them in a Halloween folder, and the lineup will be waiting for you. Movieshelf is free for your first 25 titles, and [Pro](/#pricing) removes the limit.
+Choose one idea from this list, pull two or three discs, and stack them in order. That's all a great Halloween movie night needs. If you want the planning to take thirty seconds next year, catalog your horror shelf now: scan the barcodes, drop them in a Halloween folder, and the lineup will be waiting for you. You can try Movieshelf with 3 of your own titles, and [Pro](/#pricing) removes the limit.
 
 {{app-cta-end}}

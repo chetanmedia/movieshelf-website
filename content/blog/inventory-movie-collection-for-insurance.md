@@ -3,7 +3,7 @@ title: "How to Inventory Your Movie Collection for Insurance"
 seoTitle: "Inventory Your Movie Collection for Insurance (DVD & Blu-ray)"
 description: "Inventory your movie collection for insurance: list every DVD, Blu-ray and 4K by edition and price, photograph the shelves and keep a copy off-site."
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Guides
 tags: [movie collection insurance, home inventory, dvd collection, blu-ray collection, replacement value, renters insurance]
@@ -180,7 +180,7 @@ Then keep it current. Regulators in Maryland and California recommend updating a
 
 {{phone:collection}}
 
-If you keep your catalog in Movieshelf, bulk CSV export is part of Pro ($2.99/month, $14.99/year or $44.99 lifetime), which gives you a spreadsheet file to drop into cloud storage or email to your agent. The free plan covers up to 25 titles; see [pricing](/#pricing) for details. Prefer to stay in a sheet? Our [movie collection spreadsheet guide](/blog/movie-collection-spreadsheet/) has a price column and a total-spend formula built in.
+If you keep your catalog in Movieshelf, bulk CSV export is part of Pro ($2.99/month, $14.99/year (3-day free trial on yearly for new subscribers) or $44.99 lifetime), which gives you a spreadsheet file to drop into cloud storage or email to your agent. You can add 3 of your own titles to try it first; see [pricing](/#pricing) for details. Prefer to stay in a sheet? Our [movie collection spreadsheet guide](/blog/movie-collection-spreadsheet/) has a price column and a total-spend formula built in.
 
 ## Frequently asked questions
 

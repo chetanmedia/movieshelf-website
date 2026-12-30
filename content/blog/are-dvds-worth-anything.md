@@ -3,7 +3,7 @@ title: "Are DVDs Worth Anything? How to Value Your Collection"
 seoTitle: "Are DVDs Worth Anything? What Your Collection Is Worth in 2026"
 description: "Are DVDs worth anything? Most fetch a dollar or two in bulk, but some sell for far more. Here's how to value a DVD and Blu-ray collection in an afternoon."
 date: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Collecting
 tags: [are dvds worth anything, how much is my dvd collection worth, dvd value, blu-ray value, selling dvds, dvd collection]
@@ -168,7 +168,7 @@ For insurance, the number that matters is replacement value, not resale value. I
 Most insurers will ask what you owned and what it would cost to replace. A catalog with titles, formats, editions, and ideally purchase prices and photos, makes that conversation much shorter. Check your own policy for how it treats collections and whether high-value items need to be listed separately; our guide to [inventorying your movie collection for insurance](/blog/inventory-movie-collection-for-insurance/) covers what to record, how to photograph shelves and when a rider makes sense. If you keep your catalog in an app, export a copy and store it somewhere other than the house the discs are in.
 
 :::note Exporting a list
-In Movieshelf, bulk CSV export is part of the Pro plan ($2.99/month, $14.99/year or $44.99 lifetime). The free plan covers up to 25 titles. See [pricing](/#pricing) for the full details.
+In Movieshelf, bulk CSV export is part of the Pro plan ($2.99/month, $14.99/year (3-day free trial on yearly for new subscribers) or $44.99 lifetime). You can add 3 of your own titles to try the app first. See [pricing](/#pricing) for the full details.
 :::
 
 ## Frequently asked questions

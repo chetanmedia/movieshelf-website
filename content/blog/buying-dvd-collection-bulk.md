@@ -3,7 +3,7 @@ title: "Buying a DVD Collection for Sale: What to Check First"
 seoTitle: "DVD Collection for Sale? What to Check Before You Buy the Lot"
 description: "Found a DVD collection for sale? Check discs against cases, surfaces, rental copies, regions and duplicates before you pay. A 15-minute inspection plan."
 date: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Collecting
 tags: [dvd collection for sale, buying dvd lots, used dvd collection, blu-ray lot, facebook marketplace dvds, estate sale dvds]
@@ -169,7 +169,7 @@ Scanning is the step that makes the rest easy. A barcode identifies the exact re
 - Typing it all by hand | 900 | 15+ hours
 :::
 
-These estimates assume roughly 10–15 seconds per disc for a barcode scan, 30–45 seconds to search by title and a few minutes to type everything by hand, the same rough figures as in our [guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/). The free plan covers 25 titles; a full lot is where [Pro](/#pricing) makes sense, with unlimited scanning and bulk CSV import and export.
+These estimates assume roughly 10–15 seconds per disc for a barcode scan, 30–45 seconds to search by title and a few minutes to type everything by hand, the same rough figures as in our [guide to cataloging a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/). Movieshelf lets you try it with 3 of your own titles; a full lot is where [Pro](/#pricing) makes sense, with unlimited scanning and bulk CSV import and export.
 
 ## Frequently asked questions
 

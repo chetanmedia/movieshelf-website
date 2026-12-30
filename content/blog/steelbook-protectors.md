@@ -3,7 +3,7 @@ title: "Steelbook Protectors: Do You Need Them? (Soft vs Hard)"
 seoTitle: "Steelbook Protectors: Soft Sleeves vs Hard Cases Explained"
 description: "Do you need a steelbook protector? Soft sleeves vs hard cases, which plastics to avoid, how to get the fit right for Blu-ray and 4K, and when to skip them."
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Collecting
 tags: [steelbook protector, steelbook protector case, steelbook sleeves, steelbook collection, protect steelbooks]
@@ -166,7 +166,7 @@ If you're shopping for a steelbook fan, a pack of protectors in the right size i
 
 {{phone:detail|Know which steelbooks are which|Record the edition you own in Movieshelf, add a custom field such as "Protector" or "Sealed," and give each steelbook a shelf location. Then you can see at a glance which ones still need a case.}}
 
-Movieshelf tracks editions, so your *Dune* steelbook and the standard Blu-ray are separate entries. A custom folder for steelbooks keeps them together, and the free plan includes three custom fields, which is enough for "Sealed," "Protector" and "Retailer exclusive." You can [see how organizing works](/#organize) on the home page, and our [guide to steelbooks](/blog/what-is-a-steelbook/) covers editions, values and care in more depth.
+Movieshelf tracks editions, so your *Dune* steelbook and the standard Blu-ray are separate entries. A custom folder for steelbooks keeps them together, and custom fields (unlimited with Pro) hold details like "Sealed," "Protector" and "Retailer exclusive." You can [see how organizing works](/#organize) on the home page, and our [guide to steelbooks](/blog/what-is-a-steelbook/) covers editions, values and care in more depth.
 
 ## Frequently asked questions
 

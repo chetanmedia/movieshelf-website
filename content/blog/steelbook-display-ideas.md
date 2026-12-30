@@ -3,7 +3,7 @@ title: "Steelbook Display Ideas: Shelves, Frames and Cases"
 seoTitle: "Steelbook Display Ideas: How to Display Steelbooks (2026)"
 description: "Steelbook display ideas that show off the art without wrecking the metal: face-out ledges, wall frames, cube shelves, stands, lighting and mistakes to avoid."
 date: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Organizing
 tags: [steelbook display ideas, how to display steelbooks, steelbook display shelf, steelbook display case, steelbook collection]
@@ -169,7 +169,7 @@ The catch with display is that it splits your collection. Half your steelbooks a
 
 {{phone:detail|Every steelbook, every spot|In Movieshelf each copy keeps its own format, edition and shelf location, so the steelbook on the wall and the 4K on the shelf never get mixed up.}}
 
-Movieshelf can hold a dedicated "Steelbooks" folder, a shelf location for each copy, and custom fields like "Sealed" or "Display spot". The free plan covers up to 25 titles; [Pro](/#pricing) unlocks unlimited titles and custom fields. If you're planning the rest of the room too, our [DVD storage ideas](/blog/dvd-storage-ideas/) guide compares shelf capacities for the non-steelbook part of the collection.
+Movieshelf can hold a dedicated "Steelbooks" folder, a shelf location for each copy, and custom fields like "Sealed" or "Display spot". You can try it with 3 of your own titles; [Pro](/#pricing) unlocks unlimited titles and custom fields. If you're planning the rest of the room too, our [DVD storage ideas](/blog/dvd-storage-ideas/) guide compares shelf capacities for the non-steelbook part of the collection.
 
 ## Frequently asked questions
 
