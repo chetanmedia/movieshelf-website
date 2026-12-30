@@ -1,9 +1,9 @@
 ---
 title: "How to Organize a DVD Collection: 9 Systems Compared"
-seoTitle: "How to Organize a DVD Collection: 9 Shelving Systems Compared"
-description: "How to organize a DVD collection that stays tidy: 9 shelving systems compared, the hybrid most collectors settle on, and a one-weekend plan to sort it."
+seoTitle: "How to Organize a DVD and Blu-ray Collection: 9 Systems Compared"
+description: "How to organize a DVD and Blu-ray collection that stays tidy: 9 shelving systems compared, the hybrid most collectors use and a weekend plan to sort it."
 date: 2026-10-27
-updated: 2026-12-09
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Organizing
 tags: [organize dvd collection, dvd organization ideas, dvd organization, shelving, blu-ray, 4K UHD]
@@ -18,6 +18,10 @@ faq:
     a: "Alphabetical is easier to maintain because it never needs a judgment call. Genre is nicer for browsing by mood, but films that straddle genres slow you down every time you shelve. A common compromise is alphabetical for the main shelves plus one or two small genre sections, such as horror or animation."
   - q: "Do you ignore The and A when alphabetizing movies?"
     a: "Most collectors and libraries do, so The Dark Knight files under D and A Quiet Place under Q. Whatever you choose, apply it everywhere, because inconsistency is the main reason alphabetical shelves get messy."
+  - q: "How do you organize DVDs and Blu-rays together?"
+    a: "Shelve by format first: 4K UHD, then Blu-ray, then DVD, each in A to Z order. Blu-ray and 4K cases are shorter than DVD cases (171.5 mm against 190 mm), so keeping formats in their own runs keeps each shelf level. If you only have room for one A to Z run, put Blu-ray and 4K together and let DVDs follow, and record each disc's format and shelf in a catalog so search still finds it."
+  - q: "How do you organize a Criterion Collection?"
+    a: "Most collectors give Criterion its own section in spine number order, since the number is printed on every spine and new releases simply go on the end. Box sets with their own spine number sit in the run like any other release, or on a lower shelf if they are too tall."
   - q: "Where should box sets and TV series go?"
     a: "Give them their own shelf, usually the bottom one, since box sets are heavier and oddly sized. TV seasons stay together in order at the end of the alphabetical section or in a dedicated TV block."
   - q: "Should DVDs be stored vertically or stacked flat?"
@@ -150,6 +154,20 @@ For most collections, the hybrid that holds up looks like this: **4K, then Blu-r
 - Zodiac | dvd
 :::
 
+## How do you organize DVDs and Blu-rays together?
+
+Shelve them by **format first, then A to Z inside each format**. A Blu-ray case is 171.5 mm tall and a DVD case 190 mm, and standard 4K UHD cases are Blu-ray sized, so a single mixed run zigzags along the top edge and every new purchase means shifting a whole shelf. Three runs (4K, Blu-ray, DVD) stay level and each disc still has exactly one spot.
+
+| If your collection is... | Do this |
+|---|---|
+| Mostly DVD with a few Blu-rays | One A to Z run of DVDs, plus a short Blu-ray and 4K run at one end |
+| A real mix of all three | Format first (4K, Blu-ray, DVD), each alphabetical |
+| Short on shelf space | Blu-ray and 4K together in one A to Z run, DVDs in a second |
+| Full of combo packs (Blu-ray + DVD in one case) | File by the case size, not by the best disc inside |
+| Being upgraded to 4K | Move the old disc to a "to sell" box the day the new one arrives |
+
+The catch with any split is that the same film can live in three places, and "is The Thing on the 4K shelf or the DVD shelf?" is exactly the question a shelf can't answer. Scan each disc into [Movieshelf](/blog/movie-collection-app/) with its format and a shelf location, and search tells you which run and which shelf a title is on, including when you own it twice. For labels that make the runs obvious at a glance, the free [shelf label maker](/tools/shelf-labels/) prints format and A to Z dividers.
+
 ## How do you alphabetize movies correctly?
 
 Alphabetical sounds simple until you hit *2001: A Space Odyssey* or *The Lord of the Rings*. Set these rules once and write them down.
@@ -206,7 +224,7 @@ As each shelf fills, note its location in your catalog: *Living room · Shelf B*
 The shelf order matters less than the habit of keeping it. Three things stop a tidy collection from drifting back into chaos:
 
 - **Shelve new discs the day they arrive.** A "put away later" stack is how collections fall apart.
-- **Scan before shelving.** Adding each new disc to your catalog, with its format, edition and shelf, takes seconds with a barcode. See our guide on [how to catalog a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) for the full workflow, or our comparison of [movie collection apps for iPhone](/blog/movie-collection-app/) if you haven't picked a tool yet.
+- **Scan before shelving.** Adding each new disc to your catalog, with its format, edition and shelf, takes seconds with a barcode. See our guide on [how to catalog a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/) for the full workflow, or our comparison of [movie collection apps](/blog/movie-collection-app/) if you haven't picked a tool yet.
 - **Audit one shelf every few months.** Walk it, compare it against your catalog, and fix what's out of place.
 
 If your shelves hold imports, it's worth noting the region on each one too; our explainer on [Blu-ray region codes](/blog/what-blu-ray-region-is-the-us/) covers why. And if you're deciding which films deserve a 4K slot, read [4K Blu-ray vs Blu-ray](/blog/4k-blu-ray-vs-blu-ray/).

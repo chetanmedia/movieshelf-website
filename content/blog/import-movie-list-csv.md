@@ -3,7 +3,7 @@ title: "How to Import Your Movie List From a CSV or Spreadsheet"
 seoTitle: "Import a Movie List CSV Into an App (Without Bad Matches)"
 description: "How to import a movie list CSV into a collection app: the columns to keep, how to export from Excel or Sheets, and fixes for bad matches and lost zeros."
 date: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Guides
 tags: [import movie list csv, movie collection spreadsheet, csv import, movie collection app, catalog dvd collection]
@@ -21,7 +21,7 @@ faq:
   - q: "Why are the barcodes in my CSV wrong?"
     a: "Excel treats barcodes as numbers. It strips leading zeros and can show long numbers in scientific notation, which can then be saved into the CSV. Format the barcode column as Text before you paste or type barcodes, and check a few rows in a plain text editor before importing."
   - q: "Can I import a CSV into Movieshelf for free?"
-    a: "No. Bulk CSV import (and export) is part of Movieshelf Pro, which costs $2.99 a month, $14.99 a year or $44.99 once. On the free plan you can add up to 25 titles by scanning barcodes or searching by title."
+    a: "No. Bulk CSV import (and export) is part of Movieshelf Pro, which costs $2.99 a month, $14.99 a year (new subscribers get a 3-day free trial on the yearly plan) or $44.99 once. Before you subscribe you can add 3 of your own titles by scanning barcodes or searching by title to try the app."
 ---
 
 To import a movie list CSV into a collection app, first clean the spreadsheet so every row is one disc with at least a **Title** and a **Year**, then export it as a CSV file (File › Download › CSV in Google Sheets, Save As › CSV in Excel) and load it with the app's import option. Test with 20 or so rows first, check the matches, then import the rest.
@@ -146,7 +146,7 @@ Importing the same file twice usually means two copies of everything. Keep a not
 
 {{phone:collection|From rows to a shelf of covers|With Movieshelf Pro, choose Bulk Import CSV from the Import menu to bring in the list you already have. After that, new discs go in by scanning up to 10 barcodes at a time.}}
 
-In Movieshelf, bulk CSV import (and export, so your data is never locked in) is part of Pro, which costs $2.99 a month, $14.99 a year or $44.99 once; there's no free trial. The free plan covers up to 25 titles through search and barcode scanning, which is enough to try the app before you move a big list over. Full details are on the [pricing section](/#pricing). Coming from another app? Our [CLZ Movies vs Movieshelf guide](/blog/clz-movies-vs-movieshelf/) walks through exporting a CLZ collection as a CSV before its subscription lapses.
+In Movieshelf, bulk CSV import (and export, so your data is never locked in) is part of Pro, which costs $2.99 a month, $14.99 a year (new subscribers get a 3-day free trial on the yearly plan) or $44.99 once. You can add 3 of your own titles through search and barcode scanning to try the app before you move a big list over. Full details are on the [pricing section](/#pricing). Coming from another app? Our [CLZ Movies vs Movieshelf guide](/blog/clz-movies-vs-movieshelf/) walks through exporting a CLZ collection as a CSV before its subscription lapses.
 
 ## What should you do after the import?
 

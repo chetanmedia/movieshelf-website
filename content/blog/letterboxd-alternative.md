@@ -3,7 +3,7 @@ title: "Letterboxd Alternative for Disc Collectors: Watched vs Owned"
 seoTitle: "Letterboxd Alternative for Physical Media Collectors (2026)"
 description: "Need a Letterboxd alternative for DVDs and Blu-rays? Letterboxd logs what you watch; a collection app tracks what you own. Here's when to use each, or both."
 date: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Guides
 tags: [letterboxd alternative, app to track movies watched, movie watchlist app, physical media, movie collection app]
@@ -15,7 +15,7 @@ faq:
   - q: "Can Letterboxd track my DVD and Blu-ray collection?"
     a: "Only loosely. Many collectors make a Letterboxd list called something like Owned, but a list entry is a film, not a disc, so it can't tell your DVD of a film from your 4K steelbook, and it has no barcode scanning, format field or shelf location."
   - q: "What is the best Letterboxd alternative for physical media?"
-    a: "For discs, you want a collection app rather than another film diary. Look for barcode scanning, one entry per edition, formats (DVD, Blu-ray and 4K UHD), box set support and a shelf location field. Movieshelf on iPhone does all of these, with a free plan for up to 25 titles."
+    a: "For discs, you want a collection app rather than another film diary. Look for barcode scanning, one entry per edition, formats (DVD, Blu-ray and 4K UHD), box set support and a shelf location field. Movieshelf (iPhone and Android) does all of these, and you can try it with 3 of your own titles."
   - q: "Should I stop using Letterboxd if I collect discs?"
     a: "No. Letterboxd is excellent at what it does: logging what you watched, rating, reviewing and following friends. Most collectors keep it for viewing and use a separate app as the inventory of what they physically own."
   - q: "What app tracks movies I have watched?"
@@ -137,7 +137,7 @@ Letterboxd is the source of truth for *what you've watched*. The collection app 
 
 ## What should a good collection app have?
 
-If you've decided you need an inventory alongside Letterboxd, these are the features worth insisting on. We compared five iPhone options in detail in [the best movie collection apps for iPhone](/blog/movie-collection-app/), but the checklist is the same whichever you pick:
+If you've decided you need an inventory alongside Letterboxd, these are the features worth insisting on. We compared five options in detail in [the best movie collection apps](/blog/movie-collection-app/), but the checklist is the same whichever you pick:
 
 :::checklist What to look for in a collection app
 - **Barcode scanning**, ideally in batches, so a few hundred discs take an evening
@@ -149,7 +149,7 @@ If you've decided you need an inventory alongside Letterboxd, these are the feat
 - **Export**, so your data isn't locked in
 :::
 
-Here's how Movieshelf lines up. Barcode scanning with batches of up to 10, the three disc formats, editions and box sets, custom folders, shelf locations, a watchlist with "what to watch," collection stats, and search and filters are all part of the app. The free plan covers up to 25 titles in total (search, barcode scans and Shelf Scan combined), unlimited folders and 3 custom fields. **Pro** removes those limits and adds collection analytics, custom posters and backdrops, and bulk CSV import and export; it's $2.99 a month, $14.99 a year, or $44.99 once for lifetime. There's no free trial, so the free plan is the way to try it. Full details are on the [pricing section](/#pricing).
+Here's how Movieshelf lines up. Barcode scanning with batches of up to 10, the three disc formats, editions and box sets, custom folders, shelf locations, a watchlist with "what to watch," collection stats, and search and filters are all part of the app. You can add 3 of your own titles to try it. **Pro** unlocks unlimited adding and scanning, unlimited custom fields, collection analytics, custom posters and backdrops, and bulk CSV import and export; it's $2.99 a month, $14.99 a year (new subscribers get a 3-day free trial on the yearly plan), or $44.99 once for lifetime. People who joined while Movieshelf had a free plan keep it. Full details are on the [pricing section](/#pricing).
 
 :::note Coming from a spreadsheet instead?
 If your "Owned" list actually lives in Google Sheets or Excel, read [movie collection spreadsheet vs app](/blog/movie-collection-spreadsheet/) first. It covers when a spreadsheet is still the right call and how to move off one, and our guide to [importing a movie list CSV](/blog/import-movie-list-csv/) walks through the export step by step.

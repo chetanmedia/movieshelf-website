@@ -79,7 +79,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 66 | 2026-12-27 | how much to sell dvds for at yard sale | 70 | 25 | — | How to Price DVDs and Blu-rays at a Yard Sale | Collecting | done 2026-12-28 (slug yard-sale-dvd-prices) |
 | 84 | 2026-12-28 | director's cut vs extended edition *(long-tail)* | — | — | — | Theatrical, Director's Cut or Extended? Tracking Movie Versions | Formats | done 2026-12-29 (slug directors-cut-vs-extended-edition) |
 | 68 | 2026-12-29 | anime blu ray collection | 90 | 26 | anime blu ray, 4k anime blu ray, anime dvd collection | Starting an Anime Blu-ray Collection | Collecting | done 2026-12-30 |
-| 69 | 2026-12-30 | jurassic park 4k vs blu ray | 50 | 21 | — | Jurassic Park: 4K vs Blu-ray Compared | Formats | todo |
+| 114 | 2026-12-30 | move house with disc collection *(long-tail)* | — | — | — | How to Move House With a Big Disc Collection | Organizing | todo |
 | 70 | 2026-12-31 | nightmare on elm street blu ray collection | 260 | 23 | — | A Nightmare on Elm Street on Blu-ray: Collections Compared | Collecting | todo |
 | 71 | 2027-01-01 | 4k uhd blu ray discs | 1900 | 10 | blu ray 4k uhd movies | How to Tell a 4K UHD Disc From a Blu-ray | Formats | todo |
 | 61 | 2027-01-02 | ps5 blu ray region free | 30 | 26 | — | Is the PS5 Region-Free for Blu-ray and DVD? | Gear | todo |
@@ -124,7 +124,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 111 | 2027-02-10 | blade runner 4k vs blu ray | 40 | 30 | blade runner 2049 4k vs blu ray | Blade Runner: 4K vs Blu-ray Compared | Formats | todo |
 | 112 | 2027-02-11 | pixar blu ray collection | 260 | 28 | — | Collecting Pixar on Blu-ray and 4K | Collecting | todo |
 | 113 | 2027-02-12 | best 4k blu rays | 480 | 28 | best 4k blu rays reddit | The Best 4K Blu-rays for Picture Quality | Formats | todo |
-| 114 | 2027-02-13 | move house with disc collection *(long-tail)* | — | — | — | How to Move House With a Big Disc Collection | Organizing | todo |
+| 69 | 2027-02-13 | jurassic park 4k vs blu ray | 50 | 21 | — | Jurassic Park: 4K vs Blu-ray Compared | Formats | todo |
 | 115 | 2027-02-14 | aliens 4k vs blu ray | 30 | 25 | — | Aliens: 4K vs Blu-ray Compared | Formats | todo |
 | 116 | 2027-02-15 | dvd profiler | 260 | 34 | dvd profiler alternative, export movies | DVD Profiler in 2027: Still Usable? What Collectors Switch To | Guides | todo |
 | 117 | 2027-02-16 | shout factory blu ray | 1600 | 31 | — | Shout! Factory and Scream Factory: A Collector's Guide | Collecting | todo |
@@ -142,7 +142,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 129 | 2027-02-28 | aspect ratios on disc *(long-tail)* | — | — | — | Open Matte, Widescreen and IMAX: Aspect Ratios on Disc | Formats | todo |
 | 130 | 2027-03-01 | best picture winners on 4k *(long-tail)* | — | — | — | Every Best Picture Winner on 4K: A Collector's Checklist | Collecting | todo |
 | 131 | 2027-03-02 | blu ray or hd dvd | 720 | 28 | blu ray vs hd dvd, hd dvd | Blu-ray vs HD DVD: How the Format War Was Won | Formats | todo |
-| 132 | 2027-03-03 | multi-format shelf *(long-tail)* | — | — | — | Organizing 4K, Blu-ray and DVD on the Same Shelf | Organizing | todo |
+| 132 | 2027-03-03 | multi-format shelf *(long-tail)* | — | — | — | Organizing 4K, Blu-ray and DVD on the Same Shelf | Organizing | skipped – covered by how-to-organize-dvd-collection |
 | 133 | 2027-03-04 | mel brooks blu ray collection | 210 | 26 | — | Mel Brooks on Blu-ray: The Collections Compared | Collecting | todo |
 | 134 | 2027-03-05 | lord of the rings 4k vs blu ray | 70 | 49 | lotr 4k vs blu ray | The Lord of the Rings: 4K vs Blu-ray Compared | Formats | todo |
 | 135 | 2027-03-06 | japanese blu rays *(long-tail)* | — | — | — | Japanese Blu-rays for Collectors: Regions, Pricing and Extras | Collecting | todo |

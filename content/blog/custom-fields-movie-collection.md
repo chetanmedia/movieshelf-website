@@ -3,7 +3,7 @@ title: "Custom Fields for Movie Collectors: What to Track"
 seoTitle: "Custom Fields for a Movie Collection: What's Worth Tracking"
 description: "The custom fields worth adding to a movie collection catalog: region, spine number, HDR, condition, price paid and more, with example values and naming rules."
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Organizing
 tags: [custom fields, movie collection, catalog dvd collection, collection tracking, blu-ray collection]
@@ -20,8 +20,8 @@ faq:
     a: "It's worth it if you insure the collection, sell discs or want to know what you spend in a year. Record the price in one currency, as a plain number, so it can be totaled later."
   - q: "What's the difference between a custom field and a folder?"
     a: "A folder groups whole titles, such as Criterion, Steelbooks or Christmas. A custom field stores one fact about one edition, such as Region: B or Spine: 1043. Use folders for groups you browse and fields for details you look up."
-  - q: "Does Movieshelf have custom fields on the free plan?"
-    a: "Yes. The free plan includes 3 custom fields along with unlimited collection folders, for up to 25 titles in total. Movieshelf Pro unlocks unlimited custom fields and unlimited titles."
+  - q: "Does Movieshelf have custom fields?"
+    a: "Yes. You can add 3 of your own titles to try Movieshelf, then Movieshelf Pro unlocks unlimited custom fields and unlimited titles. Pro is $2.99 a month, $14.99 a year (new subscribers get a 3-day free trial on the yearly plan) or $44.99 once."
 ---
 
 The custom fields worth adding to a movie collection are the details your catalog doesn't already store and that you'll actually look up: **region** for imports, **condition** or sealed status, **price paid**, **spine number** for boutique labels, **HDR format** for 4K discs and **slipcover** status are the ones most collectors end up using. Start with three that match how you collect, fill them in for every disc, and give each field a fixed set of values so search keeps working.
@@ -108,8 +108,8 @@ Pick the trio that matches how you actually collect. You can always add a fourth
 
 If insurance or selling is the reason, our guide to [what a DVD collection is worth](/blog/are-dvds-worth-anything/) explains why the replacement value an insurer needs is so different from what discs fetch when you sell them, and our guide to [inventorying a movie collection for insurance](/blog/inventory-movie-collection-for-insurance/) shows how to turn these fields into a claim-ready list.
 
-:::tip Three on the free plan
-Movieshelf's free plan includes **3 custom fields**, which is exactly one of the starter sets above. If you want more, [Pro](/#pricing) unlocks unlimited custom fields along with unlimited titles, collection analytics and bulk CSV import and export.
+:::tip Start with three
+Three fields is exactly one of the starter sets above. In Movieshelf you can try the app with 3 of your own titles, then [Pro](/#pricing) unlocks unlimited custom fields along with unlimited titles, collection analytics and bulk CSV import and export.
 :::
 
 ## How should you name custom fields and their values?

@@ -3,7 +3,7 @@ title: "How to Catalog Your Movie Collection in a Weekend"
 seoTitle: "Catalog Your Movie Collection in a Weekend: A New Year Plan"
 description: "Catalog your movie collection in a weekend: an hour-by-hour plan for Friday to Sunday, with batch barcode scanning, shelf addresses and box set rules."
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-30
 author: Chetan Nagaraja
 category: Guides
 tags: [catalog movie collection, new year project, catalog dvd collection, barcode scanning, organize blu-ray collection]
@@ -21,7 +21,7 @@ faq:
   - q: "Should I catalog box sets as one entry or separately?"
     a: "Store the set as one package and list each film inside it, so searching for any title still finds the set and your counts stay accurate. Scan the barcode on the outer box rather than on individual discs."
   - q: "Do I need Movieshelf Pro to catalog my whole collection?"
-    a: "The free plan covers up to 25 titles, which is enough to test the workflow on one shelf. A full collection needs Movieshelf Pro, which costs $2.99 a month, $14.99 a year or $44.99 once. There is no free trial."
+    a: "Yes. You can add 3 of your own titles to test the scanning workflow first. A full collection needs Movieshelf Pro, which costs $2.99 a month, $14.99 a year (new subscribers get a 3-day free trial on the yearly plan) or $44.99 once."
   - q: "What if I don't finish in one weekend?"
     a: "Catalog the shelves you browse most first, so the partial catalog is useful straight away. Then do one shelf a night during the week; scanning in small batches keeps the momentum going without burning a second weekend."
 ---
@@ -162,15 +162,15 @@ After the weekend, one habit keeps the catalog alive: **new disc, new entry, sam
 
 No app is required. A spreadsheet works, but you type every title, year and format by hand, and that easily takes several minutes a disc instead of seconds. For a weekend project, barcode scanning is what makes the schedule realistic.
 
-With Movieshelf, the free plan covers up to 25 titles in total, which is enough for your Friday test run. Cataloging a full collection needs **Movieshelf Pro**: $2.99 a month, $14.99 a year, or $44.99 once for lifetime access. There's no free trial, so the 25-title free plan is the way to try the workflow first. See [pricing](/#pricing) for what Pro unlocks, including bulk CSV import and export.
+With Movieshelf, you can add 3 of your own titles for your Friday test run. Cataloging a full collection needs **Movieshelf Pro**: $2.99 a month, $14.99 a year (new subscribers get a 3-day free trial on the yearly plan), or $44.99 once for lifetime access. Movieshelf runs on iPhone and Android. See [pricing](/#pricing) for what Pro unlocks, including bulk CSV import and export.
 
-| | Spreadsheet | Movieshelf free | Movieshelf Pro |
+| | Spreadsheet | Movieshelf (try it) | Movieshelf Pro |
 |---|---|---|---|
-| Barcode scanning | No | Yes, up to 25 titles | Unlimited |
+| Barcode scanning | No | Yes, 3 titles to try | Unlimited |
 | Shelf location | Your own column | Yes | Yes |
 | Box sets as one package | Manual | Yes | Yes |
 | CSV import and export | Yes | No | Yes |
-| Cost | Free | Free | $2.99/mo, $14.99/yr or $44.99 once |
+| Cost | Free | Free to try | $2.99/mo, $14.99/yr (3-day trial) or $44.99 once |
 
 For the full list of fields worth recording, from editions to audio formats, see our step-by-step guide on [how to catalog a DVD and Blu-ray collection](/blog/how-to-catalog-dvd-blu-ray-collection/).
 
