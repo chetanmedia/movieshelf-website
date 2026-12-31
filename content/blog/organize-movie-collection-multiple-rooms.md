@@ -182,7 +182,7 @@ Rooms drift the same way shelves do: one disc at a time. A disc gets watched in 
 - One room gets a quick audit against the catalog every few months
 :::
 
-When a room fills up, don't start a "misc" shelf in another room. Move a whole category out instead, such as all TV seasons to the bedroom, and update those locations in one sitting. If the whole house is running out of space, our roundup of [DVD storage ideas](/blog/dvd-storage-ideas/) compares furniture by capacity.
+When a room fills up, don't start a "misc" shelf in another room. Move a whole category out instead, such as all TV seasons to the bedroom, and update those locations in one sitting. If the whole house is running out of space, our roundup of [DVD storage ideas](/blog/dvd-storage-ideas/) compares furniture by capacity. And if you are moving to a new home altogether, our guide to [packing DVDs for moving](/blog/how-to-pack-dvds-for-moving/) shows how to box each room in shelf order so the zones survive the trip.
 
 {{phone:collection|One library, every room|Browse the whole collection in one place, then filter and search to find a title, wherever in the house it lives.}}
 

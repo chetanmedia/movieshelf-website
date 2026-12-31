@@ -79,7 +79,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 66 | 2026-12-27 | how much to sell dvds for at yard sale | 70 | 25 | — | How to Price DVDs and Blu-rays at a Yard Sale | Collecting | done 2026-12-28 (slug yard-sale-dvd-prices) |
 | 84 | 2026-12-28 | director's cut vs extended edition *(long-tail)* | — | — | — | Theatrical, Director's Cut or Extended? Tracking Movie Versions | Formats | done 2026-12-29 (slug directors-cut-vs-extended-edition) |
 | 68 | 2026-12-29 | anime blu ray collection | 90 | 26 | anime blu ray, 4k anime blu ray, anime dvd collection | Starting an Anime Blu-ray Collection | Collecting | done 2026-12-30 |
-| 114 | 2026-12-30 | move house with disc collection *(long-tail)* | — | — | — | How to Move House With a Big Disc Collection | Organizing | todo |
+| 114 | 2026-12-30 | how to pack dvds for moving *(re-targeted 2026-12-31 from "move house with disc collection": same intent, the phrasing people search; SERP is mover blogs with no collector angle)* | — | — | move house with disc collection, pack blu-rays for moving, how many dvds fit in a box | How to Pack DVDs for Moving (and Keep Your Shelf Order) | Organizing | done 2026-12-31 (slug how-to-pack-dvds-for-moving) |
 | 70 | 2026-12-31 | nightmare on elm street blu ray collection | 260 | 23 | — | A Nightmare on Elm Street on Blu-ray: Collections Compared | Collecting | todo |
 | 71 | 2027-01-01 | 4k uhd blu ray discs | 1900 | 10 | blu ray 4k uhd movies | How to Tell a 4K UHD Disc From a Blu-ray | Formats | todo |
 | 61 | 2027-01-02 | ps5 blu ray region free | 30 | 26 | — | Is the PS5 Region-Free for Blu-ray and DVD? | Gear | todo |

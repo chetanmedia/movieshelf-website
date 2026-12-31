@@ -139,7 +139,7 @@ If you haven't cataloged your collection yet, do both jobs in one pass. Our step
 Boxes, binders and loans are where a location system pays for itself, because you can't browse them.
 
 ### Storage boxes
-Treat each box as a unit with one shelf: *Hall closet · Box 4*. Keep the box contents roughly alphabetical too, so finding a disc inside takes seconds once you've opened the right one.
+Treat each box as a unit with one shelf: *Hall closet · Box 4*. Keep the box contents roughly alphabetical too, so finding a disc inside takes seconds once you've opened the right one. Boxing up the whole collection for a house move? Our guide to [how to pack DVDs for moving](/blog/how-to-pack-dvds-for-moving/) covers numbering boxes in shelf order so unpacking is a refill, not a re-sort.
 
 ### Binders and sleeves
 Address binders down to the page: *Binder 2 · Page 18*. This is the one case where the finest level is worth recording, because binders don't get new pages inserted in the middle as often as shelves get new discs.

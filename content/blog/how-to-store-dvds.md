@@ -143,7 +143,7 @@ Most of the same rules apply, with a few format-specific habits:
 
 ## How do you pack DVDs for long-term storage or a move?
 
-Boxing discs for a move, a storage unit or a spare room is where good collections quietly get ruined. Run through this before you seal the first box:
+Boxing discs for a move, a storage unit or a spare room is where good collections quietly get ruined. If it's a house move, our guide to [packing DVDs for moving](/blog/how-to-pack-dvds-for-moving/) adds box sizes, how many cases fit in each and how to keep your shelf order. Otherwise, run through this before you seal the first box:
 
 :::checklist Packing discs for storage
 - Use **small, sturdy boxes or lidded plastic bins**. A full box of DVDs is heavy, so don't oversize.
