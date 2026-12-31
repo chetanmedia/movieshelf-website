@@ -363,3 +363,8 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 @media (max-width: 520px) { .stats { grid-template-columns: 1fr 1fr } .stat:last-child:nth-child(odd) { grid-column: 1 / -1 } }
 .sh-row { position: relative }
 .store b { color: #000 !important } .store small { color: #3b3f4a !important } .store svg { color: #000 }
+
+/* Desktop sees "Open app" (web app), phones and tablets see "Get the app" (class set in <head>) */
+.desk-only { display: none !important }
+html.is-desktop .desk-only { display: inline-flex !important }
+html.is-desktop .touch-only { display: none !important }

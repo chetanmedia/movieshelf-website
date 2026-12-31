@@ -98,6 +98,7 @@ function head({ title, description, url, image, imageAlt, type = 'website', json
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>(function(){var u=navigator.userAgent,m=/iPhone|iPad|iPod|Android/i.test(u)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);document.documentElement.classList.add(m?"is-touch":"is-desktop")})()</script>
 <script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
@@ -138,7 +139,8 @@ ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replac
 const nav = active => `<header class="nav"><div class="nav-in">
   <a class="logo" href="/" aria-label="Movieshelf home">${LOGO}movieshelf</a>
   <nav aria-label="Primary"><a href="/#scan">Scanning</a><a href="/#organize">Organize</a><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="/tools/"${active === 'tools' ? ' aria-current="page"' : ''}>Free tools</a><a href="/blog/"${active === true ? ' aria-current="page"' : ''}>Blog</a></nav>
-  <a class="btn btn-accent" href="${SITE.appStoreUrl}?ct=blog-nav&amp;mt=8" target="_blank" rel="noopener">Get the app</a>
+  <a class="btn btn-accent desk-only" href="https://app.getmovieshelf.app/?utm_source=website&amp;utm_medium=blog-nav" data-as-goal="nav-web-app">Open app</a>
+  <a class="btn btn-accent touch-only" href="${SITE.appStoreUrl}?ct=blog-nav&amp;mt=8" target="_blank" rel="noopener">Get the app</a>
 </div></header>`;
 
 const footer = cats => `<footer class="foot"><div class="wrap">
