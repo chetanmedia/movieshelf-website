@@ -346,3 +346,12 @@ footer a:hover { color: var(--fg) }
 .compare .dash { color: var(--dim) }
 .pro-pill { display: inline-block; padding: 5px 14px; border-radius: 99px; background: var(--accent); color: #fff; font-size: 14px }
 @media (max-width: 560px) { .compare th, .compare td { padding: 12px 12px } .compare table { font-size: 14px } .compare td { width: 24% } }
+
+/* Desktop gets the web app plus store links; phones and tablets get the store button (class set in <head>) */
+.desk-only { display: none !important }
+html.is-desktop .desk-only { display: inline-flex !important }
+html.is-desktop .touch-only { display: none !important }
+.hero-stores { align-items: center; gap: 8px; flex-wrap: wrap }
+.hero-stores a { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 14px; border-radius: 99px; border: 1px solid rgba(206, 216, 255, .22); background: rgba(255, 255, 255, .05); color: #eef0f8; font-size: 14px; font-weight: 600; text-decoration: none; transition: background .2s, border-color .2s }
+.hero-stores a:hover { background: rgba(255, 255, 255, .1); border-color: rgba(206, 216, 255, .4) }
+.hero-stores svg { width: 15px; height: 15px }

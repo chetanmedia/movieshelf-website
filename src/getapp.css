@@ -35,6 +35,10 @@
 .ga-badge.fallback { gap: 10px; padding: 0 18px 0 14px; min-width: 168px; justify-content: flex-start }
 .ga-fb { display: flex; flex-direction: column; line-height: 1.05; text-align: left }
 .ga-fb small { font-size: 11px; font-weight: 500 } .ga-fb b { font-size: 20px; font-weight: 600; letter-spacing: -.01em }
+.ga-web { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; margin-top: 6px; padding: 0 24px; border-radius: 99px; background: #6b8aff; color: #fff; font: 700 16px 'Figtree', system-ui, sans-serif; text-decoration: none; box-shadow: 0 14px 30px -14px #6b8aff; transition: background .2s }
+.ga-web:hover { background: #7d98ff }
+.ga-web:focus-visible { outline: 2px solid #a3b4ff; outline-offset: 3px }
+.ga-or { margin: 14px 0 -2px !important; color: #969cb2 !important; font-size: 13px !important; text-transform: uppercase; letter-spacing: .1em }
 .ga-note { display: flex; flex-wrap: wrap; gap: 8px 18px; color: #969cb2; font-size: 14px }
 .ga-note span { display: inline-flex; align-items: center; gap: 7px }
 .ga-note svg { width: 16px; height: 16px; color: #2fd15b }

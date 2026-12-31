@@ -38,10 +38,12 @@ function build() {
     <button class="ga-x" type="button" aria-label="Close" data-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     <div class="ga-stage" aria-hidden="true"><div class="ga-halo"></div><div class="ga-phone"></div></div>
     <div class="ga-copy">
-      <span class="ga-eyebrow"><i></i>Movieshelf · iPhone &amp; Android</span>
+      <span class="ga-eyebrow"><i></i>Movieshelf · ${isDesktop ? 'Web, iPhone &amp; Android' : 'iPhone &amp; Android'}</span>
       <h2 id="ga-title">Your shelf, <em>in your pocket.</em></h2>
       <p>Scan barcodes ten at a time, track every edition and format, and always know which shelf a disc is on.</p>
-      ${isDesktop ? `<div class="ga-desk">
+      ${isDesktop ? `<a class="ga-web" href="https://app.getmovieshelf.app/?utm_source=website&amp;utm_medium=popup" data-as-goal="popup-web-app">Open Movieshelf in your browser <span aria-hidden="true">→</span></a>
+      <p class="ga-or">or get it on your phone</p>
+      <div class="ga-desk">
         <div class="ga-qr"><img src="/get-qr.svg" alt="QR code to get Movieshelf on your phone" width="132" height="132" onerror="this.parentNode.parentNode.classList.add('noqr')"><span class="ga-qr-logo"><img src="/icon-192.png" alt="" width="30" height="30"></span></div>
         <div class="ga-desk-copy">
           <b class="ga-qr-t">Scan with your phone to get Movieshelf</b>
@@ -100,7 +102,7 @@ function open() {
   document.documentElement.classList.add('ga-lock');
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !stopDemo) stopDemo = playDemo(modal.querySelector('.ga-phone'), 'latest');
   if (isDesktop) ev('Get App QR Shown', { page: location.pathname });
-  setTimeout(() => modal.querySelector('.ga-badge, .ga-btn')?.focus({ preventScroll: true }), 60);
+  setTimeout(() => modal.querySelector('.ga-web, .ga-badge, .ga-btn')?.focus({ preventScroll: true }), 60);
 }
 
 function close() {
@@ -112,7 +114,7 @@ function close() {
 
 document.addEventListener('click', e => {
   const a = e.target.closest?.('a[href*="apps.apple.com"]');
-  if (!a || a.closest('.ga-modal') || e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
+  if (!a || a.closest('.ga-modal') || a.hasAttribute('data-direct') || e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
   e.preventDefault();
   open();
 });

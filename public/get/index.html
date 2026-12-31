@@ -16,6 +16,7 @@
   p { margin: 0 0 22px; color: #b8bdd0 }
   .stores { display: flex; flex-direction: column; gap: 12px; align-items: center }
   .stores a { display: inline-flex; align-items: center; justify-content: center; min-width: 220px; min-height: 52px; padding: 0 22px; border-radius: 14px; background: #fff; color: #0e1017; font-weight: 700; text-decoration: none }
+  .stores a[hidden], [data-web][hidden] { display: none }
   .stores a + a { background: transparent; color: #eef0f8; border: 1px solid rgba(206, 216, 255, .3) }
   .back { display: inline-block; margin-top: 26px; color: #969cb2; font-size: 14px }
 </style>
@@ -29,6 +30,7 @@
     <a data-store="ios" href="https://apps.apple.com/us/app/movieshelf-media-organizer/id6760224869?ct=website-qr&amp;mt=8">Download on the App Store</a>
     <a data-store="android" href="https://play.google.com/store/apps/details?id=com.movieshelf.app&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dqr">Get it on Google Play</a>
   </div>
+  <p data-web hidden style="margin:20px 0 0">On a computer? <a href="https://app.getmovieshelf.app/?utm_source=website&amp;utm_medium=get" style="color:#c5d0ff">Open Movieshelf in your browser</a></p>
   <a class="back" href="/">Back to getmovieshelf.app</a>
 </main>
 <script>
@@ -44,14 +46,23 @@
     fetch('https://plausible.io/api/event', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain' },
       body: JSON.stringify({ name: 'Get Link Visit', url: location.href, domain: 'getmovieshelf.app', referrer: document.referrer || null, props: { src: src, os: os } }) });
   } catch (e) {}
-  var a = document.querySelector('[data-store="' + os + '"]');
-  if (a) {
-    var href = a.href.replace('website-qr', 'website-' + src).replace('medium%3Dqr', 'medium%3D' + encodeURIComponent(src));
-    document.querySelector('[data-msg]').textContent = 'Opening the store…';
-    var go = function () { location.replace(href); };
-    if (document.readyState === 'complete') setTimeout(go, 400); else addEventListener('load', function () { setTimeout(go, 400); });
-    setTimeout(go, 2500); // never wait longer than this
-  }
+  var msg = document.querySelector('[data-msg]');
+  var apple = document.querySelector('[data-store="ios"]'), play = document.querySelector('[data-store="android"]');
+  apple.href = apple.href.replace('website-qr', 'website-' + src);
+  play.href = play.href.replace('medium%3Dqr', 'medium%3D' + encodeURIComponent(src));
+  if (!ios && !android) { document.querySelector('[data-web]').hidden = false; return; }
+  // On a phone or tablet, show just that device's store as one big button.
+  if (ios) { play.hidden = true; apple.textContent = 'Open in the App Store'; }
+  if (android) { apple.hidden = true; play.textContent = 'Open in Google Play'; }
+  msg.textContent = 'Opening the ' + (ios ? 'App Store' : 'Play Store') + '…';
+  // A page redirect to apps.apple.com only shows Apple's web page in Safari, so iPhone uses the App Store's own
+  // link (itms-apps://), which opens the App Store app. Android hands play.google.com links to the Play Store app.
+  var target = ios ? 'itms-apps://apps.apple.com/app/id6760224869?ct=website-' + encodeURIComponent(src) + '&mt=8' : play.href;
+  var done = false;
+  var go = function () { if (done) return; done = true; location.href = target;
+    setTimeout(function () { msg.textContent = 'If the store didn’t open, tap the button below.'; }, 1500); };
+  if (document.readyState === 'complete') setTimeout(go, 300); else addEventListener('load', function () { setTimeout(go, 300); });
+  setTimeout(go, 2000); // never wait longer than this
 })();
 </script>
 </body>
