@@ -47,7 +47,7 @@ That's the short answer. Below is what each set actually contains, which films a
 
 ## Why is there no single Friday the 13th collection on 4K?
 
-The franchise is split between two studios. Paramount released the first eight films (1980 to 1989). New Line Cinema, now part of Warner Bros., made *Jason Goes to Hell* (1993), *Jason X*, *Freddy vs. Jason* (2003), and co-produced the 2009 remake with Paramount. You can see the split in the [franchise history on Wikipedia](https://en.wikipedia.org/wiki/Friday_the_13th_(franchise)).
+The franchise is split between two studios. Paramount released the first eight films (1980 to 1989). New Line Cinema, now part of Warner Bros., made *Jason Goes to Hell* (1993), *Jason X*, *Freddy vs. Jason* (2003), and co-produced the 2009 remake with Paramount. You can see the split in the [franchise history on Wikipedia](https://en.wikipedia.org/wiki/Friday_the_13th_(franchise)). Freddy's films never had that split, which is why a [complete Nightmare on Elm Street Blu-ray collection](/blog/nightmare-on-elm-street-blu-ray-collection/) is much simpler to buy.
 
 That split explains almost everything about buying these films on disc:
 

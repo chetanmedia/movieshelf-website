@@ -107,7 +107,7 @@ Your shelf is a better menu than any streaming carousel, and nothing on it leave
 
 ## What are good horror movie marathon themes for adults?
 
-A marathon works best with a thread that connects the films, so the second and third picks feel like a continuation instead of a reset.
+A marathon works best with a thread that connects the films, so the second and third picks feel like a continuation instead of a reset. If Freddy is your thread, our guide to the [Nightmare on Elm Street Blu-ray collections](/blog/nightmare-on-elm-street-blu-ray-collection/) shows which box set holds all seven films.
 
 | # | Theme | The lineup |
 |---|---|---|
