@@ -1,14 +1,14 @@
 ---
 title: "DVD, Blu-ray & 4K Case Dimensions"
-seoTitle: "DVD & Blu-ray Case Dimensions: Every Case Size (mm and in)"
+seoTitle: "DVD Case Dimensions: How Tall Is a DVD or Blu-ray Case?"
 short: "Case dimensions"
 h1: "How big is a <em>DVD or Blu-ray case?</em>"
 dek: "Pick a case and get its exact height, width and thickness in inches and millimetres, the cover insert size, and how many fit on a foot of shelf."
-description: "DVD and Blu-ray case dimensions in mm and inches: DVD 190 × 135 × 14 mm, Blu-ray 171.5 × 135 × 12 mm, plus 4K UHD, slim, multi-disc and CD cases."
+description: "A DVD case is 7.5 in (190 mm) tall, 5.3 in wide and 0.55 in thick; a Blu-ray case is 6.75 in (171.5 mm) tall. Plus 4K UHD, slim, multi-disc and CD cases."
 summary: "Exact height, width and thickness of DVD, Blu-ray, 4K UHD, slim and CD cases, with cover insert sizes."
 
 order: 7
-updated: 2026-11-23
+updated: 2027-01-01
 faq:
   - q: "What are the dimensions of a DVD case?"
     a: "A standard DVD keep case is 190 mm tall, 135 mm wide and 14 mm thick, or about 7.5 × 5.3 × 0.55 inches. Some cases are 15 mm thick. Slim DVD cases keep the same height and width but are 7 to 9 mm thick."

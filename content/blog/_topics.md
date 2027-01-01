@@ -81,7 +81,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 68 | 2026-12-29 | anime blu ray collection | 90 | 26 | anime blu ray, 4k anime blu ray, anime dvd collection | Starting an Anime Blu-ray Collection | Collecting | done 2026-12-30 |
 | 114 | 2026-12-30 | how to pack dvds for moving *(re-targeted 2026-12-31 from "move house with disc collection": same intent, the phrasing people search; SERP is mover blogs with no collector angle)* | — | — | move house with disc collection, pack blu-rays for moving, how many dvds fit in a box | How to Pack DVDs for Moving (and Keep Your Shelf Order) | Organizing | done 2026-12-31 (slug how-to-pack-dvds-for-moving) |
 | 70 | 2026-12-31 | nightmare on elm street blu ray collection | 260 | 23 | — | A Nightmare on Elm Street on Blu-ray: Collections Compared | Collecting | done 2027-01-01 (slug nightmare-on-elm-street-blu-ray-collection) |
-| 71 | 2027-01-01 | 4k uhd blu ray discs | 1900 | 10 | blu ray 4k uhd movies | How to Tell a 4K UHD Disc From a Blu-ray | Formats | todo |
+| 118 | 2027-01-01 | downsize movie collection *(long-tail)* | — | — | — | How to Downsize a Movie Collection Without Regret | Organizing | todo |
 | 61 | 2027-01-02 | ps5 blu ray region free | 30 | 26 | — | Is the PS5 Region-Free for Blu-ray and DVD? | Gear | todo |
 | 73 | 2027-01-03 | is disc rot inevitable | 40 | 18 | dvd shelf life, blu ray shelf life, how long does disc rot take | How Long Do DVDs and Blu-rays Last? | Collecting | todo |
 | 74 | 2027-01-04 | 4k blu ray collection | 140 | 28 | — | How to Start a 4K Blu-ray Collection on a Budget | Collecting | todo |
@@ -128,7 +128,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 115 | 2027-02-14 | aliens 4k vs blu ray | 30 | 25 | — | Aliens: 4K vs Blu-ray Compared | Formats | todo |
 | 116 | 2027-02-15 | dvd profiler | 260 | 34 | dvd profiler alternative, export movies | DVD Profiler in 2027: Still Usable? What Collectors Switch To | Guides | todo |
 | 117 | 2027-02-16 | shout factory blu ray | 1600 | 31 | — | Shout! Factory and Scream Factory: A Collector's Guide | Collecting | todo |
-| 118 | 2027-02-17 | downsize movie collection *(long-tail)* | — | — | — | How to Downsize a Movie Collection Without Regret | Organizing | todo |
+| 71 | 2027-02-17 | 4k uhd blu ray discs | 1900 | 10 | blu ray 4k uhd movies | How to Tell a 4K UHD Disc From a Blu-ray | Formats | todo |
 | 119 | 2027-02-18 | game of thrones 4k vs blu ray | 50 | 30 | — | Game of Thrones: 4K vs Blu-ray Compared | Formats | todo |
 | 56 | 2027-02-19 | inception 4k vs blu ray | 20 | 5 | — | Inception: 4K vs Blu-ray Compared | Formats | todo |
 | 121 | 2027-02-20 | remaster vs restoration *(long-tail)* | — | — | — | Remastered, Restored, 4K Scan: What Disc Labels Really Mean | Formats | todo |

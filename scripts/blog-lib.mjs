@@ -425,6 +425,7 @@ Movieshelf is an iPhone (iOS 15.1 or later) and Android app for people who colle
 - Movieshelf Pro: $2.99/month, $14.99/year (3-day free trial for new subscribers) or $44.99 lifetime (US prices). Unlocks unlimited search, add and barcode scanning, unlimited custom fields, collection analytics, custom posters and backdrops, bulk CSV import and export, and priority support.
 - Download for iPhone: ${SITE.appStoreUrl}
 - Download for Android: ${SITE.playStoreUrl}
+- Web app for computers: https://app.getmovieshelf.app/ (open Movieshelf in a browser; the same account as the phone app).
 
 ## Pages
 
