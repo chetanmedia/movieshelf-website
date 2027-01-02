@@ -90,7 +90,7 @@ Use the table in the next section to match each pile to the place that pays best
 
 {{phone:scan|Scan a shelf in minutes|Movieshelf reads up to 10 barcodes in one pass and records the format and edition for each disc, so you have a full list of what you own before you sell anything.}}
 
-You don't need anything fancy for this. Even if you plan to sell most of it, a full list keeps you from underpricing the handful of discs that matter. It also gives you a record of what you sold.
+You don't need anything fancy for this. Even if you plan to sell most of it, a full list keeps you from underpricing the handful of discs that matter. It also gives you a record of what you sold. If you're selling mainly to free up space, our guide to [downsizing a movie collection without regret](/blog/downsize-movie-collection/) helps you decide which discs should go first.
 
 {{app-cta}}
 

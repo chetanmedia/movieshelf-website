@@ -81,7 +81,7 @@ Strategy: months 1–2 favour low-difficulty wins (SD ≤ 25) and core collectio
 | 68 | 2026-12-29 | anime blu ray collection | 90 | 26 | anime blu ray, 4k anime blu ray, anime dvd collection | Starting an Anime Blu-ray Collection | Collecting | done 2026-12-30 |
 | 114 | 2026-12-30 | how to pack dvds for moving *(re-targeted 2026-12-31 from "move house with disc collection": same intent, the phrasing people search; SERP is mover blogs with no collector angle)* | — | — | move house with disc collection, pack blu-rays for moving, how many dvds fit in a box | How to Pack DVDs for Moving (and Keep Your Shelf Order) | Organizing | done 2026-12-31 (slug how-to-pack-dvds-for-moving) |
 | 70 | 2026-12-31 | nightmare on elm street blu ray collection | 260 | 23 | — | A Nightmare on Elm Street on Blu-ray: Collections Compared | Collecting | done 2027-01-01 (slug nightmare-on-elm-street-blu-ray-collection) |
-| 118 | 2027-01-01 | downsize movie collection *(long-tail)* | — | — | — | How to Downsize a Movie Collection Without Regret | Organizing | todo |
+| 118 | 2027-01-01 | downsize movie collection *(long-tail)* | — | — | — | How to Downsize a Movie Collection Without Regret | Organizing | done 2027-01-02 (slug downsize-movie-collection) |
 | 61 | 2027-01-02 | ps5 blu ray region free | 30 | 26 | — | Is the PS5 Region-Free for Blu-ray and DVD? | Gear | todo |
 | 73 | 2027-01-03 | is disc rot inevitable | 40 | 18 | dvd shelf life, blu ray shelf life, how long does disc rot take | How Long Do DVDs and Blu-rays Last? | Collecting | todo |
 | 74 | 2027-01-04 | 4k blu ray collection | 140 | 28 | — | How to Start a 4K Blu-ray Collection on a Budget | Collecting | todo |

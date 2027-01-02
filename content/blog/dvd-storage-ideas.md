@@ -59,7 +59,7 @@ With a little slack between cases, that works out to roughly:
 - Blu-ray or 4K case | 23 | ~23
 :::
 
-So 300 DVDs need about 15 feet of shelf, and 1,000 need about 50. Two depth rules matter just as much. A case is 13.5 cm wide, so anything deeper than about 15 cm wastes space unless you double-row. And a DVD needs a shelf opening of about 21 cm, a Blu-ray about 19 cm. Furniture with fixed 30 cm gaps loses a third of its height to air.
+So 300 DVDs need about 15 feet of shelf, and 1,000 need about 50. If that is more wall than you have, [downsizing the collection](/blog/downsize-movie-collection/) first can be easier than buying more furniture. Two depth rules matter just as much. A case is 13.5 cm wide, so anything deeper than about 15 cm wastes space unless you double-row. And a DVD needs a shelf opening of about 21 cm, a Blu-ray about 19 cm. Furniture with fixed 30 cm gaps loses a third of its height to air.
 
 :::tip Measure before you shop
 Count your discs by format, multiply by the per-foot figure above, then add 25% for growth. That single number rules out half the furniture in any store.

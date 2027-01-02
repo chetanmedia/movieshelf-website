@@ -66,7 +66,7 @@ Cardboard slips dent at the corners the moment a box is dropped or something hea
 Packed in random handfuls, a sorted collection becomes a pile. Re-sorting 500 discs takes far longer than packing them did.
 :::
 
-The fixes for the first three are padding and orientation. The fix for the fourth is deciding the order before you pack, which is where most guides stay silent.
+The fixes for the first three are padding and orientation. The fix for the fourth is deciding the order before you pack, which is where most guides stay silent. And if you'd rather move fewer boxes, it's worth [downsizing your movie collection](/blog/downsize-movie-collection/) before the packing starts.
 
 ## What size box should you use for DVDs and Blu-rays?
 
